@@ -48,7 +48,7 @@ public partial class UnitController
         {
             attackDamage *= 1f + 0.08f * Level("DEMON_ATK");
             maxHP *= 1f + 0.08f * Level("DEMON_HP");
-            if (Has("BLOOD_PACT")) maxHP *= 0.9f;
+            if (Has("BLOOD_PACT")) maxHP *= 0.975f;
         }
         else
         {
@@ -59,7 +59,6 @@ public partial class UnitController
                 attackRange = Mathf.Max(attackRange, 8.5f);
                 detectRange = Mathf.Max(detectRange, 8.5f);
             }
-            if (Has("RETURN_LIGHT") && IsRetreating()) moveSpeed *= 1.2f;
         }
     }
 
@@ -122,7 +121,7 @@ public partial class UnitController
     {
         if (currentShield >= maxShield) return;
         float delay = Has("SHIELD_CYCLE") ? 3f : 5f;
-        bool returning = Has("RETURN_LIGHT") && IsRetreating();
+        bool returning = Has("RETURN_LIGHT") && RetreatOrdered;
         if (!returning && Time.time - lastDamageTime < delay) return;
 
         float rate = SHIELD_REGEN_RATE;

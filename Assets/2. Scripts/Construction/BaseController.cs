@@ -192,6 +192,7 @@ public class BaseController : MonoBehaviour
 
         this.baseName = data.unitName;
         this.maxHP = data.hp;
+        armor = data.defense;
         baseShield = data.race == UnitRace.Angelic ? data.shield : 0f;
         if (isConstructed) currentShield = MaxShield;
         this.constructionTime = data.constructionTime; 
@@ -430,6 +431,7 @@ public class BaseController : MonoBehaviour
         if (!garrisonedUnits.Contains(unit))
         {
             garrisonedUnits.Add(unit);
+            unit.MarkShelter();
             unit.shelterTime = 0f;
             unit.sheltered = true;
             unit.gameObject.SetActive(false);
@@ -520,7 +522,7 @@ public class BaseController : MonoBehaviour
     }
 
     private float crackedUntil;
-    public bool Cracked => Time.time < crackedUntil; // 성벽 균열: 수리와 회복이 안 된다
+    public bool Cracked => Time.time < crackedUntil || Challenge.Sealed(this); // 성벽 균열: 수리와 회복이 안 된다
     public void Crack(float seconds) => crackedUntil = Time.time + seconds;
 
     public void Repair(float amount)
@@ -568,7 +570,7 @@ public class BaseController : MonoBehaviour
         }
         if (!shieldRaised) { shieldRaised = true; currentShield = MaxShield; return; }
         float wait = UnitController.Researched("SHIELD_CYCLE", tag) ? 3f : 5f;
-        if (Time.time - shieldHit < wait) return;
+        if (Time.time - shieldHit < wait || Challenge.Sealed(this)) return;
         // 성역: 건물은 거점 자신이 6칸 안이라 늘 2배다.
         float rate = UnitController.Researched("SANCTUARY", tag) ? 20f : 10f;
         currentShield = Mathf.Min(MaxShield, currentShield + rate * Time.deltaTime);
@@ -582,6 +584,10 @@ public class BaseController : MonoBehaviour
         return damage - absorbed;
     }
 
+    private float armor; // 자료의 방어력. 유닛과 같은 식으로 피해를 줄인다.
+    public float Armor => armor + (isOutpost && UnitController.Researched("FIELD_WORKS", tag) ? FIELD_WORKS_ARMOR : 0f);
+    private const float FIELD_WORKS_ARMOR = 20f;
+
     public void TakeDamage(float damage)
     {
         if (isDestroyed) return;
@@ -589,7 +595,7 @@ public class BaseController : MonoBehaviour
 
         // 20분이 지나면 성채(본진)가 점점 약해져 긴 경기가 끝나게 된다.
         if (!isOutpost && SpawnManager.I != null) damage *= GameRules.CastleDamageMultiplier(SpawnManager.I.MatchSeconds);
-        if (isOutpost && UnitController.Researched("FIELD_WORKS", tag)) damage *= 50f / 60f;
+        damage *= 50f / (50f + Armor);
         damage = Cover(damage);
         if (damage > 0f) struckAt = Time.time;
         MatchStats.Damage(tag, Mathf.Min(damage, currentHP));

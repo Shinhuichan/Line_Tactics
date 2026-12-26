@@ -107,8 +107,8 @@ public static class RoadWorks
     {
         if (data[0] != null) return;
         data[0] = Make(UnitRace.Humanic, UnitType.Palisade, "목책", "적의 지상 유닛이 길목을 지나지 못합니다(짓는 중에도). 부숴야 지나갑니다. 붙은 거점에서 수리 명령을 내리면 일꾼이 고칩니다.", 1100f, 10f, 0f, 0f);
-        data[1] = Make(UnitRace.Demonic, UnitType.Turret, "포탑", $"범위 {TURRET_RANGE} 안의 적을 쏩니다. 공중 유닛도 공격합니다.", 500f, 5f, 14f, TURRET_RANGE);
-        data[2] = Make(UnitRace.Angelic, UnitType.Shrine, "신전", $"범위 {SHRINE_RADIUS} 안의 엔젤릭 유닛 보호막을 채웁니다.", 700f, 5f, 0f, 0f);
+        data[1] = Make(UnitRace.Demonic, UnitType.Turret, "포탑", $"사거리 {TURRET_RANGE} 안의 적을 쏩니다. 공중 유닛도 공격합니다.", 500f, 5f, 14f, TURRET_RANGE);
+        data[2] = Make(UnitRace.Angelic, UnitType.Shrine, "신전", $"사거리 {SHRINE_RADIUS} 안의 엔젤릭 유닛 보호막을 채웁니다.", 700f, 5f, 0f, 0f);
         string[] icons = { "Palisade", "Turret", "Shrine" };
         for (int i = 0; i < data.Length; i++) data[i].icon = Resources.Load<Sprite>("LTArt/Icons/Building_" + icons[i]);
     }
@@ -132,7 +132,7 @@ public static class RoadWorks
         return false;
     }
 
-    public static bool CanBuild(string team, Segment seg) => !seg.Occupied && (Owns(team, seg.a) || Owns(team, seg.b));
+    public static bool CanBuild(string team, Segment seg) => !Challenge.NoWorks(team) && !seg.Occupied && (Owns(team, seg.a) || Owns(team, seg.b));
 
     // 적 병력이 올라선 길목에는 짓지 못한다. 짓던 것은 그대로 둔다. 숨은 적은 세지 않는다(위치가 드러나지 않게).
     public const float BLOCK_RANGE = 4f;
@@ -170,6 +170,22 @@ public static class RoadWorks
         MatchStats.Of(team).works++;
         if (Versus.Human(team)) Versus.Cue(team, Signals.Kind.Construct, seg.at);
         return true;
+    }
+
+    // 다 지어진 건물을 값 없이 세운다(도전 과제의 BOT 혜택).
+    public static void Grant(string team, Segment seg, UnitData unitData)
+    {
+        if (seg == null || seg.Occupied || unitData == null || PoolManager.I == null) return;
+        var go = PoolManager.I.Get(unitData.type);
+        if (go == null) return;
+        go.transform.position = seg.at;
+        go.transform.rotation = Quaternion.identity;
+        var unit = go.GetComponent<UnitController>();
+        unit.Initialize(unitData, team);
+        unit.BeginWork(seg);
+        unit.CompleteWork();
+        seg.work = unit;
+        seg.builder = null;
     }
 
     // 사람이 고른 길목에 짓는다. 못 짓는 까닭을 그 사람에게 알려 준다.
@@ -210,6 +226,11 @@ public static class RoadWorks
     public static void BeginPlacing()
     {
         if (Placing) { Placing = false; return; }
+        if (Challenge.NoWorks("Player"))
+        {
+            if (UIManager.I != null) UIManager.I.ShowToast("이 도전에서는 길목 건물을 지을 수 없습니다");
+            return;
+        }
         bool own = Segments.Exists(s => s.Occupied && s.work.CompareTag("Player"));
         if (!Affordable("Player") && !own)
         {

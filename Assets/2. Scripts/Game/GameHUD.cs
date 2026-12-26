@@ -1422,7 +1422,7 @@ public class GameHUD : MonoBehaviour
             "5~8 분대 전진   Shift+5~8 분대 후퇴\n" +
             $"{Hotkeys.Name(Hotkeys.Act.Castle)} 수비병 배치   {Hotkeys.Name(Hotkeys.Act.Work)} 길목 건물 (Shift+클릭: 연속)\n" +
             "건물 안 병력은 무적   중앙 거점은 자원 2배\n" +
-            "감시탑(" + Hotkeys.Name(Hotkeys.Act.Tower) + "): 중앙 거점을 지으면 연결 길이 열림. 차지하면 18칸이 보임 (오른쪽 클릭: 생산 병력 집결)\n" +
+            "감시탑(" + Hotkeys.Name(Hotkeys.Act.Tower) + "): 중앙 거점을 지으면 연결 길이 열림. 차지하면 사거리 18 안이 보임 (오른쪽 클릭: 생산 병력 집결)\n" +
             "수리(휴머닉, Z 일꾼 창): 거점 먼저, 다음 붙은 길목 건물. 다시 누르면 중지\n" +
             "화면 가장자리로도 카메라 이동\n" +
             "B 본진   H 적 본진   Esc 창 닫기   알림 누르기: 보고 닫기\n" +
@@ -1523,7 +1523,7 @@ public class GameHUD : MonoBehaviour
             : !watched && StrategyDex.Fresh.Length > 0 ? StrategyDex.Fresh
             : watched && Forecast.Fresh.Length > 0 ? Forecast.Fresh
             : Practice.Completed && Practice.Current + 1 < Practice.All.Length ? $"다음 장: {Practice.All[Practice.Current + 1].name}"
-            : Challenge.Active && !win ? $"도전 규칙: {Challenge.All[Challenge.Current].rule}. 다시 시작하면 같은 도전입니다."
+            : Challenge.Active && !win ? $"시련: {Challenge.All[Challenge.Current].trial}. 다시 시작하면 같은 도전입니다."
             : tip != null ? "다음에 해 볼 것: " + tip : null;
         if (note != null) GUI.Label(new Rect(box.x + 10f, box.y + 702f, box.width - 20f, 30f), note, Fit(Tinted(cell, new Color(0.05f, 0.3f, 0.75f)), note, box.width - 20f));
         if (resultView == 1) { DrawArmyGraph(box, a, b); DrawResultButtons(box); return; }

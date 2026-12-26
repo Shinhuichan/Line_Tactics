@@ -39,6 +39,29 @@ public partial class UnitController
         return true;
     }
 
+    // 전진 명령을 받은 병력인가. 사람은 분대·전체의 전진 명령, BOT은 분대 공격(총공격) 명령이 같은 뜻이다.
+    public bool Advancing
+    {
+        get
+        {
+            if (isDead || IsStaticUnit || UnitKinds.IsWorker(unitType)) return false;
+            var slot = SquadOrder();
+            if (slot != null) return slot.order == ArmySquads.Order.Advance;
+            var command = Commander;
+            if (command != null)
+                return !Rallying() && !command.retreating && !command.watching &&
+                       (command.advancing && command.currentState != TacticalState.Siege || command.currentState == TacticalState.Attack);
+            if (isAttackMoving) return true;
+            if (!BotLed) return false;
+            if (botSquad >= 0)
+            {
+                var task = BotSquads.Get(CompareTag("Enemy") ? 1 : 0, botSquad).task;
+                if (task != BotSquads.Task.None) return task == BotSquads.Task.Attack;
+            }
+            return TeamBot.StateOf(tag) == TacticalState.Attack;
+        }
+    }
+
     // 이 유닛을 지휘하는 사람의 전체 명령. 봇이 지휘하는 적이면 null
     private TacticalCommandManager Commander =>
         mate ? MySeat?.command : CompareTag("Player") ? PlayerBot.AutoPlaying ? null : TacticalCommandManager.I : Versus.RivalHuman && CompareTag("Enemy") ? TacticalCommandManager.Of("Enemy") : null;
@@ -72,6 +95,19 @@ public partial class UnitController
         // 버티던 거점이 부서졌으면 명령을 거둔다.
         if (slot.order == ArmySquads.Order.Hold && slot.target == null) { slot.order = ArmySquads.Order.None; return null; }
         return slot;
+    }
+
+    // 후퇴 명령을 받고 돌아가는 중인가(연구 효과용). BOT의 분대 후퇴도 사람의 후퇴 명령과 같다.
+    private bool RetreatOrdered
+    {
+        get
+        {
+            if (IsRetreating()) return true;
+            if (!BotLed || botSquad < 0 || SquadOrder() != null) return false;
+            var squad = BotSquads.Get(CompareTag("Enemy") ? 1 : 0, botSquad);
+            return squad.task == BotSquads.Task.Retreat && squad.target != null &&
+                   Vector3.Distance(transform.position, squad.target.transform.position) > ArriveRange(squad.target.transform.position);
+        }
     }
 
     // 후퇴 중에는 목적지에 거의 다 올 때까지 싸우지 않는다.

@@ -638,7 +638,7 @@ public partial class UnitController : MonoBehaviour
         TickSecond();
         if (Lab.Active) { TickLab(); return; }
 
-        if (monarch && protectRole < 0) { TickMonarch(); return; } // 마지막 공세의 적 군주는 여느 적처럼 쳐들어온다.
+        if (monarch && protectRole < 0 && Protect.Active) { TickMonarch(); return; } // 마지막 공세의 적 군주는 여느 적처럼 쳐들어온다.
 
         // 3. 농성(Siege) 명령 최우선 처리
         if (TickRecovery()) return;

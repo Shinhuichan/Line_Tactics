@@ -114,12 +114,15 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         watching = false;
     }
 
+    [System.NonSerialized] public bool advancing; // 마지막 이동 명령이 전진이었는가
+
     // ▶ [UI 버튼] 전진
     public void OrderAdvance()
     {
         if (this == I) FirstGuide.Advanced = true; // 더 갈 곳이 없어도 누른 것으로 친다(튜토리얼)
         if (ConstructionManager.I == null || Versus.Relay(NetCommand.Kind.Advance)) return;
         LeaveTower();
+        advancing = true;
         
         if (currentRallyIndex < Points.Count - 1)
         {
@@ -143,6 +146,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     {
         if (Versus.Relay(NetCommand.Kind.Retreat)) return;
         LeaveTower();
+        advancing = false;
         if (currentRallyIndex > 0)
         {
             currentRallyIndex--;
@@ -188,6 +192,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
     {
         if (Versus.Relay(NetCommand.Kind.Siege)) return;
         watching = false;
+        advancing = false;
         if (currentState == TacticalState.Defend || currentState == TacticalState.Attack)
         {
             currentState = TacticalState.Siege;
@@ -212,6 +217,7 @@ public class TacticalCommandManager : SingletonBehaviour<TacticalCommandManager>
         // 이미 거기가 목표라면 무시 (중복 명령 방지)
         if (currentRallyIndex == index) return;
 
+        advancing = index > currentRallyIndex && currentRallyIndex >= 0;
         currentRallyIndex = index;
         retreating = false;
         // 봇은 이동 시 기본적으로 Defend(진형 유지 이동) 상태를 유지

@@ -268,8 +268,9 @@ public class LobbyUI : MonoBehaviour
         Mode(panel, 5, Modes.Running ? $"원정 이어하기 {Modes.Step + 1}/{Modes.STAGES}" : "원정", Ltk.Card, () => Go(Screens.Expedition));
         Mode(panel, 6, "나를 지켜라!", Ltk.Card, () => Go(Screens.Protect));
         Mode(panel, 7, "유닛 실험실", Ltk.Card, () => Go(Screens.Lab));
-        RewardAd.Make(panel, 1140f, 120f, 530f, 320f, RewardAd.Kind.Christmas, "원정", "한 종족으로 원정 완료", ChristmasProgress(), ChristmasCount() == 3);
-        RewardAd.Make(panel, 1140f, 464f, 530f, 320f, RewardAd.Kind.NewYear, "나를 지켜라!", "20분의 마지막 공세 막아내기", NewYearProgress(), NewYearCount() == 3);
+        RewardAd.Make(panel, 1140f, 100f, 530f, 232f, RewardAd.Kind.Christmas, "원정", "한 종족으로 원정 완료", ChristmasProgress(), ChristmasCount() == 3);
+        RewardAd.Make(panel, 1140f, 344f, 530f, 232f, RewardAd.Kind.NewYear, "나를 지켜라!", "20분의 마지막 공세 막아내기", NewYearProgress(), NewYearCount() == 3);
+        RewardAd.Make(panel, 1140f, 588f, 530f, 232f, RewardAd.Kind.Summer, "업적", "모든 업적 달성하기", $"달성한 업적 {Achievements.Count}/{Achievements.All.Length}", Achievements.SummerEarned);
         Size(Ltk.Button(panel, 40f, 756f, 205f, 72f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 30f), 30f);
     }
 
@@ -813,20 +814,21 @@ public class LobbyUI : MonoBehaviour
 
     private void DrawChallenges()
     {
-        var panel = Column(260f, 140f, 1400f, 660f);
+        var panel = Column(260f, 110f, 1400f, 850f);
         Ltk.Text(panel, 20f, 20f, 1360f, 50f, $"도전 과제  {Challenge.Cleared}/{Challenge.All.Length}", 40f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 20f, 76f, 1360f, 30f, $"고른 뒤 종족 카드를 누르면 시작합니다. 난이도는 시작 화면 위쪽에서 고릅니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
         for (int i = 0; i < Challenge.All.Length; i++)
         {
             int index = i;
-            var row = Ltk.Button(panel, 30f + (i / 5) * 675f, 120f + (i % 5) * 92f, 665f, 84f, "", Challenge.Best(i) > 0 ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            var row = Ltk.Button(panel, 30f + (i / 5) * 675f, 118f + (i % 5) * 128f, 665f, 120f, "", Challenge.Best(i) > 0 ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                                  () => { Go(Screens.Solo); Challenge.Select(index); }).transform;
-            float left = ModeStage.Art(row, 10f, 8f, 68f, 68f, "Icons/Challenge_" + i) ? 90f : 18f;
+            float left = ModeStage.Art(row, 10f, 26f, 68f, 68f, "Icons/Challenge_" + i) ? 90f : 18f;
             Ltk.Text(row, left, 8f, 430f - left, 36f, Challenge.All[i].name, 28f, Ltk.Ink);
-            Ltk.Text(row, left, 46f, 648f - left, 32f, Challenge.All[i].rule, 20f, Ltk.Ink);
+            Ltk.Text(row, left, 48f, 650f - left, 32f, "시련: " + Challenge.All[i].trial, 22f, Ltk.Ink);
+            Ltk.Text(row, left, 82f, 650f - left, 32f, "BOT: " + Challenge.All[i].boon, 22f, Ltk.Purple);
             Ltk.Text(row, 455f, 10f, 190f, 32f, Challenge.BestLabel(i), 22f, Ltk.Ink, TextAlignmentOptions.Right);
         }
-        Ltk.Button(panel, 550f, 582f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+        Ltk.Button(panel, 550f, 766f, 300f, 64f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
     }
 
     private void DrawCourses()

@@ -15,12 +15,21 @@ public partial class UnitController
     public static bool Researched(string key, string team) => UpgradeManager.I != null && UpgradeManager.I.IsAbilityActive(key, team);
 
     // 버티기에서 막 나온 병력
-    public void MarkSortie() => phalanxUntil = Time.time + 10f;
+    // 방진: 거점 안에 3초 넘게 머물렀다가 나온 유닛만 받는다.
+    private const float PHALANX_STAY = 3f;
+    private float shelteredAt = float.MaxValue;
+    public void MarkShelter() => shelteredAt = Time.time;
+    public void MarkSortie()
+    {
+        if (Time.time - shelteredAt >= PHALANX_STAY) phalanxUntil = Time.time + 30f;
+        shelteredAt = float.MaxValue;
+    }
 
-    private void ResetDoctrine() { phalanxUntil = comradeUntil = feastReady = 0f; comrades = 0; ResetSecond(); }
+    private void ResetDoctrine() { shelteredAt = float.MaxValue; phalanxUntil = comradeUntil = feastReady = 0f; comrades = 0; ResetSecond(); }
 
     private float DoctrineSpeed() =>
-        (unitRace == UnitRace.Humanic && isAttackMoving && Has("DOCTRINE_MARCH") ? 1.15f : 1f) * (Time.time < speedBuffUntil ? 1f + speedBuff : 1f);
+        (unitRace == UnitRace.Humanic && Has("DOCTRINE_MARCH") && Advancing ? 1.15f : 1f) * (Time.time < speedBuffUntil ? 1f + speedBuff : 1f) *
+        (unitRace == UnitRace.Angelic && Has("RETURN_LIGHT") && RetreatOrdered ? 1.2f : 1f); // 귀환의 빛: 명령이 바뀌는 즉시 걸리게 여기서 본다
 
     private float DoctrineCooldown()
     {

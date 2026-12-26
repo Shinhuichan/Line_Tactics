@@ -43,6 +43,12 @@ public partial class UnitController
         currentHP = maxHP * 0.3f;
     }
 
+    public void CompleteWork()
+    {
+        workAge = RoadWorks.BUILD_SECONDS;
+        currentHP = maxHP;
+    }
+
     private void ResetWork()
     {
         roadWork = null;

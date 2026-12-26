@@ -47,12 +47,12 @@ public partial class SpawnManager
     {
         int used = 0;
         foreach (var unit in UnitController.activeUnits)
-            if (unit != null && !unit.isDead && !unit.isDecoy && !unit.mate && !unit.monarch && unit.CompareTag(teamTag)) used += GameRules.Population(unit.unitType);
+            if (unit != null && !unit.isDead && !unit.isDecoy && !unit.mate && !unit.monarch && !unit.bonus && unit.CompareTag(teamTag)) used += GameRules.Population(unit.unitType);
         // 거점 안에 들어간 병력도 인구를 차지한다.
         foreach (var b in BaseController.activeBases)
             if (b != null && b.CompareTag(teamTag))
                 foreach (var unit in b.garrisonedUnits)
-                    if (unit != null && !unit.isDead && !unit.mate) used += GameRules.Population(unit.unitType);
+                    if (unit != null && !unit.isDead && !unit.mate && !unit.bonus) used += GameRules.Population(unit.unitType);
         foreach (var order in Orders(teamTag)) used += GameRules.Population(order.data.type);
         return used;
     }
@@ -70,7 +70,7 @@ public partial class SpawnManager
     {
         int used = UsedPopulation(teamTag);
         foreach (var unit in UnitController.activeUnits)
-            if (unit != null && !unit.isDead && !unit.mate && unit.CompareTag(teamTag) && IsWorker(unit.unitType)) used -= GameRules.Population(unit.unitType);
+            if (unit != null && !unit.isDead && !unit.mate && !unit.bonus && unit.CompareTag(teamTag) && IsWorker(unit.unitType)) used -= GameRules.Population(unit.unitType);
         foreach (var order in Orders(teamTag))
             if (IsWorker(order.data.type)) used -= GameRules.Population(order.data.type);
         return used;
@@ -82,7 +82,7 @@ public partial class SpawnManager
     {
         if ((teamTag == "Enemy" && !Versus.Human("Enemy") || Arena.Enabled || Versus.BotPlayer) && !IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Difficulty.ArmyPopulationLimit(teamTag == "Enemy" ? 1 : 0))
             return true;
-        if (!IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Challenge.ArmyLimit) return true;
+        if (!IsWorker(type) && ArmyPopulation(teamTag) + GameRules.Population(type) > Challenge.ArmyLimit(teamTag)) return true;
         return UsedPopulation(teamTag) + GameRules.Population(type) > PopulationCap(teamTag);
     }
 
@@ -108,6 +108,7 @@ public partial class SpawnManager
         }
 
         float seconds = GameRules.BuildSeconds(data.type);
+        if (!isPlayer && !UnitKinds.IsWorker(data.type)) seconds *= Challenge.BotBuildScale;
         if (UnitController.Researched("LOGISTICS", teamTag)) seconds *= 0.85f;
         if (UnitController.Researched("BLOOD_PACT", teamTag)) seconds *= 0.75f;
         orders.Add(new Order { data = data, total = seconds, remaining = seconds, iron = data.ironCost, oil = data.oilCost });
@@ -184,6 +185,21 @@ public partial class SpawnManager
         RepairCare.Tick();
         Produce(playerOrders, "Player");
         Produce(enemyOrders, "Enemy");
+    }
+
+    // 값과 인구 없이 본진 앞에 바로 내놓는다(도전 과제의 BOT 혜택).
+    public UnitController Grant(UnitData data, string teamTag, int place)
+    {
+        if (playerSpawnPoint == null || enemySpawnPoint == null) FindSpawnPoints();
+        Transform point = teamTag == "Player" ? playerSpawnPoint : enemySpawnPoint;
+        if (data == null || point == null || PoolManager.I == null) return null;
+        var unitObj = PoolManager.I.Get(data.type);
+        if (unitObj == null) return null;
+        unitObj.transform.position = point.position + new Vector3((place % 5 - 2) * 0.8f, (place / 5) * 0.8f, 0f);
+        unitObj.transform.rotation = teamTag == "Player" ? Quaternion.identity : Quaternion.Euler(0, 0, 180);
+        var unit = unitObj.GetComponent<UnitController>();
+        if (unit != null) unit.Initialize(data, teamTag);
+        return unit;
     }
 
     // 대기열의 맨 앞 하나만 만든다.

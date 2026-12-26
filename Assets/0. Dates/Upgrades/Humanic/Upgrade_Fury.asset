@@ -15,9 +15,7 @@ MonoBehaviour:
   id: UP_Fury
   upgradeName: "\uACA9\uB178"
   icon: {fileID: 21300000, guid: 4b53caf3680153444b9b448e4280f629, type: 3}
-  description: "\uB300\uAC80\uBCD1\uC774 \uCCB4\uB825\uC744 \uC18C\uBAA8\uD558\uC5EC
-    \uC804\uD22C \uB2A5\uB825\uC744 \uB300\uD3ED \uAC15\uD654\uD569\uB2C8\uB2E4.\\n(\uC870\uAC74:
-    \uCCB4\uB825 25% \uC774\uC0C1 + \uC801 \uBC1C\uACAC)"
+  description: "\uB300\uAC80\uBCD1\uC774 \uCCB4\uB825\uC744 \uC368\uC11C \uD06C\uAC8C \uAC15\uD574\uC9D0 (\uCCB4\uB825 25% \uC774\uC0C1, \uC801 \uBC1C\uACAC \uC2DC)"
   raceRequirement: 0
   isCommonUpgrade: 0
   ironCost: 100

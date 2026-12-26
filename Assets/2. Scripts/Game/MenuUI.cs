@@ -77,7 +77,8 @@ public class MenuUI : MonoBehaviour
     {
         CaptureKey();
         // 휴대폰에서 위쪽 단추가 커지면 그만큼 아래로 내려 겹치지 않게 한다.
-        if (cornerBar != null) cornerBar.anchoredPosition = new Vector2(-10f, -(TouchInput.Active ? 70f : 56f) * ScreenFit.Boost); // 손가락용 단추는 더 높다
+        if (cornerBar != null) cornerBar.anchoredPosition = new Vector2(-10f, Replay.Playing ? -108f : -(TouchInput.Active ? 70f : 56f) * ScreenFit.Boost); // 손가락용 단추는 더 높다
+        // 다시 보기는 위에 단추가 두 줄(아래 줄은 98까지)이라 그 밑에 둔다.
         if (cornerBar != null) cornerBar.gameObject.SetActive(!GameSettings.WindowOpen &&
             (GameManager.I == null || GameManager.I.isGameStarted || LobbyUI.Current == LobbyUI.Screens.Solo));
         if (canvas != null && Input.GetKeyDown(KeyCode.I) && !LobbyUI.Typing) Toggle(Page.Codex);
@@ -248,7 +249,7 @@ public class MenuUI : MonoBehaviour
             ? "엔젤릭의 유닛과 건물은 체력 앞에 보호막이 있습니다. 보호막이 먼저 깎이고, 한동안 맞지 않으면 다시 찹니다.\n\n" +
               "유닛\n5초 동안 맞지 않으면 초당 10씩 찹니다.\n\n" +
               "건물\n유닛과 같습니다. 5초 동안 맞지 않으면 초당 10씩 찹니다. 20분이 지난 본진도 계속 찹니다.\n\n" +
-              "연구\n성광 순환: 대기 시간 3초. 짙은 성막: 최대 보호막 +20/40/60%.\n성역: 아군 거점 6칸 안의 유닛과 건물은 2배로 참. 교리와 귀환의 빛은 유닛에게만 적용됩니다.\n\n" +
+              "연구\n성광 순환: 대기 시간 3초. 짙은 성막: 최대 보호막 +20/40/60%.\n성역: 아군 거점에서 사거리 6 안의 유닛과 건물은 2배로 참. 교리와 귀환의 빛은 유닛에게만 적용됩니다.\n\n" +
               "장점\n물러났다 다시 싸우면 보호막이 온전히 돌아옵니다.\n\n" +
               "단점\n보호막만 저절로 차고, 깎인 체력은 이 특성으로 돌아오지 않습니다. 계속 맞으면 차지 않습니다."
             : "휴머닉은 저절로 회복하는 특성이나 보호막이 없습니다.\n\n건물은 일꾼에게 수리를 직접 명령해야 고쳐지고, 유닛은 치유병이 치료합니다.";
