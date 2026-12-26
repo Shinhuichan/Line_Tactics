@@ -137,7 +137,8 @@ namespace LineTacticsArt
                 frames = null;
                 if (tex != null)
                 {
-                    int count = Library.Frames[(int)anim], w = tex.width / count;
+                    int count = Library.Frames[(int)anim];
+                    float w = (float)tex.width / count;
                     float ortho = sheet.ortho * FrontMargin;
                     var pivot = new Vector2(0.5f, 0.5f - sheet.centerZ * Mathf.Cos(FrontElevation * Mathf.Deg2Rad) / ortho);
                     frames = new Sprite[count];

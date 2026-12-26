@@ -23,7 +23,7 @@ namespace LineTacticsArt
             frames = null;
             if (tex != null)
             {
-                int w = tex.width / count;
+                float w = (float)tex.width / count;
                 frames = new Sprite[count];
                 for (int i = 0; i < count; i++)
                     frames[i] = Sprite.Create(tex, new Rect(i * w, 0, w, tex.height), new Vector2(0.5f, 0.5f), w, 0, SpriteMeshType.FullRect);

@@ -55,7 +55,7 @@ namespace LineTacticsArt
                 frames = null;
                 if (tex != null)
                 {
-                    int w = tex.width / columns, h = tex.height / rows;
+                    float w = (float)tex.width / columns, h = (float)tex.height / rows;
                     frames = new Sprite[columns * rows];
                     for (int i = 0; i < frames.Length; i++)
                         frames[i] = Sprite.Create(tex, new Rect(i % columns * w, tex.height - (i / columns + 1) * h, w, h),

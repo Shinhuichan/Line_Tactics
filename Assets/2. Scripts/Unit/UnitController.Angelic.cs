@@ -298,21 +298,41 @@ public partial class UnitController
         wingUnits.Add(wing);
     }
 
+    private GameObject arkAim;   // 방주가 지금 겨누는 대상
+    private float arkAimTime;
+
+    private void MarkArkTarget(GameObject target)
+    {
+        arkAim = target;
+        arkAimTime = Time.time;
+    }
+
+    // 방주가 겨누는 대상이 있으면 빛날개는 그것부터 친다. 석화한 적은 피해를 받지 않으므로 평소처럼 고른다.
+    private GameObject ArkTarget()
+    {
+        var aim = ark.arkAim;
+        if (aim == null || !aim.activeInHierarchy || aim.CompareTag(tag) || Time.time - ark.arkAimTime > 0.1f + Time.deltaTime * 2f) return null;
+        var unit = aim.GetComponent<UnitController>();
+        return unit != null && (unit.isDead || unit.isStealthed || unit.isPetrified || !CanHit(unit)) ? null : aim;
+    }
+
     private void TickWingUnit()
     {
         if (ark == null || ark.isDead || ark.life != arkLife) { FinishDeath(); return; }
         const float LEASH = 7f; // 방주에서 이보다 멀리 쫓아가지 않는다
         Vector3 home = ark.transform.position;
+        GameObject aimed = ArkTarget();
         UnitController foe = null;
         float near = float.MaxValue;
         foreach (var u in activeUnits)
         {
+            if (aimed != null) break;
             if (u == null || u.isDead || u.CompareTag(tag) || u.isStealthed || !CanHit(u) || !FogOfWar.Sees(tag, u.transform.position) ||
                 (u.transform.position - home).sqrMagnitude > LEASH * LEASH) continue;
             float d = (u.transform.position - transform.position).sqrMagnitude;
             if (d < near) { near = d; foe = u; }
         }
-        GameObject target = foe != null ? foe.gameObject : null;
+        GameObject target = aimed != null ? aimed : foe != null ? foe.gameObject : null;
         if (target == null)
             foreach (var b in BaseController.activeBases)
                 if (b != null && !b.CompareTag(tag) && (b.transform.position - transform.position).sqrMagnitude <= attackRange * attackRange) { target = b.gameObject; break; }

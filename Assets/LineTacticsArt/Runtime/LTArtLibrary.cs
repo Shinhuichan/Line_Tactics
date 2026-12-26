@@ -29,8 +29,8 @@ namespace LineTacticsArt
             Texture2D tex = Resources.Load<Texture2D>(path);
             if (tex != null)
             {
-                int w = tex.width / columns;
-                int h = tex.height / rows;
+                float w = (float)tex.width / columns; // 줄여서 가져온 시트는 칸이 정수로 나뉘지 않는다
+                float h = (float)tex.height / rows;
                 // 발밑(바닥 원점)이 pivot 이 되도록 계산
                 Vector2 pivot = new Vector2(0.5f, 0.5f - centerZ * Mathf.Cos(Elevation * Mathf.Deg2Rad) / ortho);
                 float pixelsPerUnit = w / ortho;    // 스프라이트 1 유닛 = 모형 1 유닛
