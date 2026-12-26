@@ -28,7 +28,7 @@ public partial class UnitController
     private void ResetDoctrine() { shelteredAt = float.MaxValue; phalanxUntil = comradeUntil = feastReady = 0f; comrades = 0; ResetSecond(); }
 
     private float DoctrineSpeed() =>
-        (unitRace == UnitRace.Humanic && isAttackMoving && Has("DOCTRINE_MARCH") ? 1.15f : 1f) * (Time.time < speedBuffUntil ? 1f + speedBuff : 1f);
+        (unitRace == UnitRace.Humanic && Has("DOCTRINE_MARCH") && Advancing ? 1.15f : 1f) * (Time.time < speedBuffUntil ? 1f + speedBuff : 1f);
 
     private float DoctrineCooldown()
     {

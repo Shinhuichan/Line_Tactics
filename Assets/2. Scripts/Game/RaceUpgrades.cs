@@ -71,7 +71,7 @@ public static class RaceUpgrades
         Add(m, "BLOOD_PACT", "피의 계약", "유닛 생산 시간 -25%, 최대 체력 -2.5%", UnitRace.Demonic, 100, 50, null, null, false);
         Add(m, "BONE_WALL", "뼈의 성벽", "왕성 체력 절반(한 번)·움막 파괴 때 해골병 6기", UnitRace.Demonic, 100, 50, null, null, false);
         Add(m, "DOCTRINE_PHALANX", "교리: 방진", "거점에 3초 이상 머물다 나오면 30초간 받는 피해 -20%", UnitRace.Humanic, 200, 150, null, null, true);
-        Add(m, "DOCTRINE_MARCH", "교리: 진격", "공격 명령을 받은 병력의 이동 속도 +15%", UnitRace.Humanic, 200, 150, null, null, true);
+        Add(m, "DOCTRINE_MARCH", "교리: 진격", "전진 명령을 받은 병력의 이동 속도 +15%", UnitRace.Humanic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_RAMPAGE", "교리: 폭주", "체력 40% 아래에서 공격 속도 +25%", UnitRace.Demonic, 200, 150, null, null, true);
         Add(m, "DOCTRINE_UNDYING", "교리: 불사", "쓰러진 유닛의 20%가 15초 뒤 해골병으로 일어남", UnitRace.Demonic, 200, 150, null, null, true);
         Add(m, "CLEAVE", "베어 넘기기", "적을 처치하면 최대 체력의 15% 회복 (소환체 제외)", UnitRace.Humanic, 100, 75, "Upgrade_Fury", "Swordsman", false);
@@ -94,7 +94,7 @@ public static class RaceUpgrades
         Add(m, "SKELETON_ARCHER", "해골 궁수", "해골병의 절반이 궁수가 됨", UnitRace.Demonic, 100, 125, "Upgrade_SkeletonMastery", "Necromancer", false);
         Add(m, "STONE_AFTERMATH", "돌의 후유증", "석상이 부서지면 주변 적이 느려짐", UnitRace.Demonic, 75, 100, "Upgrade_ViperVenom", "Medusa", false);
         Add(m, "DIVE", "급강하", "전투의 첫 공격이 범위에 35 추가 피해", UnitRace.Demonic, 100, 75, "Upgrade_CrystalShatter", "Gargoyle", false);
-        Add(m, "CHARGE_HORN", "돌격 나팔", "공격에 나서면 주변 아군 이동 속도 +30% (30초에 한 번)", UnitRace.Demonic, 75, 75, "Upgrade_SlaughterHorn", "Trumpeter", false);
+        Add(m, "CHARGE_HORN", "돌격 나팔", "전진 명령을 받으면 주변 아군 이동 속도 +30% (30초에 한 번)", UnitRace.Demonic, 75, 75, "Upgrade_SlaughterHorn", "Trumpeter", false);
         Add(m, "ROCK_THROW", "바위 던지기", "8초마다 멀리 있는 적에게 60 범위 피해", UnitRace.Demonic, 200, 100, "Upgrade_GiantGrowth_1", "Giant", false);
         Add(m, "WHIP", "채찍질", "채굴 시간 -20%, 최대 체력 -15%", UnitRace.Demonic, 100, 0, null, "Slave", false);
         Add(m, "STORE_1", "창고 증축 1", "철재·기름 보관량 +25%", UnitRace.Humanic, 150, 50, null, null, false, true);

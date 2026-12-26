@@ -100,7 +100,7 @@ public partial class UnitController
                 }
                 break;
             case UnitType.Trumpeter:
-                if (Has("CHARGE_HORN") && Time.time >= skillReady && activeUnits.Exists(u => u != null && u.CompareTag(tag) && u.isAttackMoving))
+                if (Has("CHARGE_HORN") && Time.time >= skillReady && activeUnits.Exists(u => u != null && u.CompareTag(tag) && u.Advancing))
                 {
                     skillReady = Time.time + 30f;
                     foreach (var u in activeUnits)
