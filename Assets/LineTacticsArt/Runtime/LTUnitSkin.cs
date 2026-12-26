@@ -34,6 +34,7 @@ namespace LineTacticsArt
         bool builtArcher, builtLord;
         float skillWait;
         string builtSkin;
+        Material plain;
 
         // 2대2의 팀원 병력은 원래 모습이다.
         string WantSkin => LaneMap.Team && unit.mate ? "" : Skins.Worn(gameObject.tag, unit.unitRace);
@@ -105,6 +106,7 @@ namespace LineTacticsArt
             if (body == null)
             {
                 body = NewRenderer("LTSkin");
+                plain = body.sharedMaterial;
                 ring = NewRenderer("LTTeamRing");
                 ring.sprite = Ring();
                 // 체력바가 그림에 가려지지 않게 한다.
@@ -403,6 +405,8 @@ namespace LineTacticsArt
             body.enabled = ring.enabled = sprite != null;
             if (sprite == null) return;
             body.sprite = sprite;
+            Material team = TeamLook.For(unit.unitRace, sheet.name.IndexOf('/') >= 0, gameObject.CompareTag("Enemy"));
+            body.sharedMaterial = team != null ? team : plain; // 색약 설정이 판 도중에 바뀌어도 따라간다
 
             Place();
             if (cheering && LTMotion.Enabled)
@@ -746,6 +750,7 @@ namespace LineTacticsArt
             corpse.transform.localScale = body.transform.lossyScale;
             var renderer = corpse.AddComponent<SpriteRenderer>();
             renderer.sprite = body.sprite;
+            renderer.sharedMaterial = body.sharedMaterial;
             renderer.sortingOrder = body.sortingOrder - 1;
             corpse.AddComponent<Corpse>().Init(sheet, direction, DeathAnim(), unit.isFlyingUnit);
         }

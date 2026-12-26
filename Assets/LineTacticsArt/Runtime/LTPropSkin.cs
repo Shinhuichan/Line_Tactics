@@ -6,6 +6,7 @@ namespace LineTacticsArt
     public sealed class PropSkin : MonoBehaviour
     {
         SpriteRenderer original, body, team;
+        Material plain;
         BaseController building;
         PropSheet sheet;
         float worldPerModel, offset, startScale;
@@ -36,6 +37,7 @@ namespace LineTacticsArt
             var child = new GameObject("LTSkin");
             child.transform.SetParent(transform, false);
             body = child.AddComponent<SpriteRenderer>();
+            plain = body.sharedMaterial;
             worldPerModel = width * 1.5f;
 
             // 건물 발밑의 고리로 아군(파랑)과 적(빨강)을 구분한다.
@@ -95,6 +97,11 @@ namespace LineTacticsArt
             if (team != null) team.enabled = sprite != null;
             if (sprite == null) return;
             body.sprite = sprite;
+            if (building != null)
+            {
+                Material paint = TeamLook.For(building.buildingRace, false, gameObject.CompareTag("Enemy"));
+                body.sharedMaterial = paint != null ? paint : plain;
+            }
 
             // 그림의 바닥 원반은 칸 너비의 약 85% 를 차지한다.
             float world = worldPerModel * grown / (sheet.ortho * 0.85f);

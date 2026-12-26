@@ -80,3 +80,6 @@
 
 ## 앱 아이콘
 `AppIcon/`(기본, 둥근, 적응형 배경·앞). 굽기 `ArtSource/appicon.py`. `Editor/LTAppIcon.cs`가 기본 아이콘이 비어 있으면 Player Settings 에 넣는다(메뉴 LineTactics Art > 앱 아이콘 적용).
+
+## 팀 색
+내 편 파랑, 상대 빨강(색약 모드 주황). `Runtime/LTTeam.cs`(TeamLook)와 `Resources/LTArt/Team/LTTeam.shader`가 그림의 정해 둔 색상만 바꾼다. 원래 모습은 종족 대표 색(휴머닉 파랑, 엔젤릭 하늘, 데모닉 빨강)과 `team` 색(#2f45ff), 스킨은 `team` 색 부분만. 새 그림은 팀이 드러날 곳을 `team` 색으로 칠할 것.
