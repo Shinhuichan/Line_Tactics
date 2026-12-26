@@ -74,6 +74,28 @@ public static class ArmyPower
         return value;
     }
 
+    // 봇의 판단에 쓰는 한 명의 값. 성채 유닛 같은 고정 화력은 체력이 아니라 공격력으로만 센다(10이면 검사 한 명).
+    public static float Judged(UnitController u, float enemyAir)
+    {
+        if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType) || UnitKinds.IsDrone(u.unitType)) return 0f;
+        if (u.IsStaticUnit || UnitKinds.IsFixed(u.unitType) || UnitKinds.IsCastle(u.unitType)) return u.attackDamage * 10f;
+        return Of(u, enemyAir);
+    }
+
+    // 그 편 병력 중 공중의 몫. 상대 편을 볼 때는 viewer 가 안개 속에서 본 것만 센다.
+    public static float Air(string tag, int viewer = -1)
+    {
+        float all = 0f, air = 0f;
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (!Counts(u) || !u.CompareTag(tag) || viewer >= 0 && !FogOfWar.Remembers(viewer, u)) continue;
+            float value = Base(u.unitType);
+            all += value;
+            if (u.isFlyingUnit) air += value;
+        }
+        return all > 0f ? air / all : 0f;
+    }
+
     private static readonly List<UnitController> members = new List<UnitController>();
 
     // 한 편의 전투력 합. seenOnly: 안개 속에서는 본 적 병력만 센다(내 편 값을 잴 때의 상대 공중 비중도 마찬가지).

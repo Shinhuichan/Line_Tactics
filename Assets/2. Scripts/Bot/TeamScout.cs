@@ -38,13 +38,14 @@ public abstract class TeamScout : MonoBehaviour
     {
         ResetData();
 
-        // 1. 유닛 분석
+        // 1. 유닛 분석. 전투력은 안개 속에서 본 병력만 센다.
+        float myAir = ArmyPower.Air(brain.myTeamTag);
         foreach (var unit in UnitController.activeUnits)
         {
             if (unit.CompareTag(Foe) && !unit.isDead)
             {
                 enemyUnitCount++;
-                enemyTotalPower += CalculateUnitPower(unit);
+                if (ArmyPower.Counts(unit) && FogOfWar.Remembers(brain.Team, unit)) enemyTotalPower += ArmyPower.Of(unit, myAir);
             }
         }
 
@@ -83,19 +84,6 @@ public abstract class TeamScout : MonoBehaviour
             UnitController closestUnit = GetNearestEnemyUnit(myMainBasePos);
             if (closestUnit != null) primaryTargetPos = closestUnit.transform.position;
         }
-    }
-
-    // ⚡ [수정] 성채 유닛(장궁병, 시체병)은 형세 판단에서 완전히 제외 (0점 처리)
-    float CalculateUnitPower(UnitController unit)
-    {
-        if (UnitKinds.IsFixed(unit.unitType))
-        {
-            return 0f; // 전력 계산에 포함하지 않음
-        }
-
-        float power = unit.currentHP * 0.1f + unit.attackDamage;
-        if (unit.attackCooldown > 0) power += (1.0f / unit.attackCooldown) * 10f;
-        return power;
     }
 
     UnitController GetNearestEnemyUnit(Vector3 fromPos)

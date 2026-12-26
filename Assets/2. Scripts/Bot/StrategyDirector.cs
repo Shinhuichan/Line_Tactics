@@ -60,7 +60,7 @@ public class StrategyDirector : MonoBehaviour
     {
         float sum = 0f;
         foreach (var u in UnitController.activeUnits)
-            if (u != null && u.CompareTag(side == 1 ? "Enemy" : "Player")) sum += Power(u);
+            if (u != null && u.CompareTag(side == 1 ? "Enemy" : "Player")) sum += Power(u, 0f); // 내 병력끼리의 앞뒤 비교라 상성은 보지 않는다
         return sum;
     }
 
@@ -170,9 +170,11 @@ public class StrategyDirector : MonoBehaviour
         Vector3 front = Vector3.zero;
         int fighting = 0, army = 0;
         float mine = 0f, theirs = 0f;
+        string foe = team == 1 ? "Player" : "Enemy";
+        float theirAir = ArmyPower.Air(foe, team), myAir = ArmyPower.Air(MyTag);
         foreach (var u in UnitController.activeUnits)
         {
-            float power = Power(u);
+            float power = Power(u, u != null && u.CompareTag(MyTag) ? theirAir : myAir);
             if (power <= 0f) continue;
             if (!u.CompareTag(MyTag)) { if (FogOfWar.Remembers(team, u)) theirs += power; continue; }
             mine += power;
@@ -190,8 +192,8 @@ public class StrategyDirector : MonoBehaviour
                 if (u == null || u.isDead || u.isDecoy || UnitKinds.IsWorker(u.unitType)) continue;
                 if (Vector3.Distance(u.transform.position, front) > 12f) continue;
                 if (!u.CompareTag(MyTag) && !FogOfWar.Sees(team, u.transform.position)) continue;
-                // 성채 유닛은 체력이 사실상 끝이 없어 체력으로 세면 하나만 있어도 크게 밀리는 것으로 보고 바로 달아났다. 공격력으로만 센다.
-                float power = u.IsStaticUnit ? u.attackDamage * 2f : u.currentHP * 0.1f + u.attackDamage;
+                // 성채 유닛은 체력이 사실상 끝이 없어 공격력으로만 센다(ArmyPower.Judged).
+                float power = ArmyPower.Judged(u, u.CompareTag(MyTag) ? theirAir : myAir);
                 if (u.CompareTag(MyTag)) here += power; else there += power;
             }
             // 거의 부순 본진 앞에서는 물러나지 않는다.
@@ -239,14 +241,15 @@ public class StrategyDirector : MonoBehaviour
         return best != null ? best : home;
     }
 
-    private static float Power(UnitController u) =>
-        u == null || u.isDead || u.IsStaticUnit || u.isDecoy || UnitKinds.IsWorker(u.unitType)
-            ? 0f : u.currentHP * 0.1f + u.attackDamage;
+    // 대공과 상성까지 본 전투력. 고정 화력은 여기서 세지 않는다.
+    private static float Power(UnitController u, float enemyAir) =>
+        u == null || u.IsStaticUnit ? 0f : ArmyPower.Judged(u, enemyAir);
 
     // 거점마다 따로 판단한다: 둘레 전력이 상대의 절반 아래면 그 거점만 버틴다. 상대가 물러나면 푼다.
     private void DecideHold()
     {
         bool allowed = Level != Difficulty.Level.Easy && brain.State != TacticalState.Attack;
+        float theirAir = ArmyPower.Air(team == 1 ? "Player" : "Enemy", team), myAir = ArmyPower.Air(MyTag);
         foreach (var home in BaseController.activeBases)
         {
             if (home == null || !home.isConstructed || !home.CompareTag(MyTag)) continue;
@@ -260,9 +263,9 @@ public class StrategyDirector : MonoBehaviour
                 {
                     if (u == null || Vector3.Distance(u.transform.position, home.transform.position) > 10f) continue;
                     if (walled && u.IsStaticUnit) continue;
-                    if (u.CompareTag(MyTag)) mine += Power(u); else theirs += Power(u);
+                    if (u.CompareTag(MyTag)) mine += Power(u, theirAir); else theirs += Power(u, myAir);
                 }
-                foreach (var u in home.garrisonedUnits) if (!UnitKinds.IsWorker(u.unitType)) mine += Power(u);
+                foreach (var u in home.garrisonedUnits) if (!UnitKinds.IsWorker(u.unitType)) mine += Power(u, theirAir);
                 // 숨길 병력이 없으면 버티지 않는다. 버티면 일꾼만 들어가 철이 끊기고 막을 병력도 못 뽑는다.
                 hold = mine > 0f && (LaneHold.IsHeld(home) ? theirs > mine * 0.8f : theirs > mine * (walled ? 1.1f : 2f));
             }
@@ -395,8 +398,13 @@ public class StrategyDirector : MonoBehaviour
     {
         CountOpponent(out _, out _, out int flying);
         if (flying < 2 || brain.Queued > 4) return;
-        var type = race == UnitRace.Demonic ? UnitType.Medusa : race == UnitRace.Angelic ? UnitType.Radiant
-                 : flying >= 3 && Random.value < 0.35f ? UnitType.Ballista : UnitType.Archer; // 비행이 많으면 노포병도 섞는다
-        brain.Enqueue(new BuildStep { stepType = BuildStepType.Unit, unitType = type, count = 1, weight = 50f });
+        // 본 비행 둘마다 대공 하나 (한 번에 여섯까지)
+        int want = Mathf.Clamp((flying + 1) / 2, 1, 6);
+        for (int i = 0; i < want; i++)
+        {
+            var type = race == UnitRace.Demonic ? UnitType.Medusa : race == UnitRace.Angelic ? UnitType.Radiant
+                     : flying >= 3 && Random.value < 0.35f ? UnitType.Ballista : UnitType.Archer; // 비행이 많으면 노포병도 섞는다
+            brain.Enqueue(new BuildStep { stepType = BuildStepType.Unit, unitType = type, count = 1, weight = 50f });
+        }
     }
 }

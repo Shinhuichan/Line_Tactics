@@ -191,7 +191,10 @@ public abstract class TeamTactics : MonoBehaviour
 
     protected void RecordWave(float retreatThreshold)
     {
-        initialWavePower = CalculateMyCombatPower();
+        expedition.Clear();
+        foreach (var u in UnitController.activeUnits)
+            if (ArmyPower.Counts(u) && u.CompareTag(brain.myTeamTag) && !u.mate) expedition.Add(u);
+        initialWavePower = ExpeditionPower();
         currentRetreatThreshold = retreatThreshold;
     }
 
@@ -230,7 +233,7 @@ public abstract class TeamTactics : MonoBehaviour
 
         if (current == TacticalState.Attack)
         {
-            float currentPower = CalculateMyCombatPower();
+            float currentPower = ExpeditionPower();
             
             // 🏳️ [신규] 전력 손실 비율 계산 및 후퇴 판단
             // 초기 전력이 0이었다면(오류 등) 0으로 처리, 아니면 현재 비율 계산
@@ -295,17 +298,34 @@ public abstract class TeamTactics : MonoBehaviour
         return power;
     }
 
+    // 원정에 나선 병력. 집에 새로 생긴 병력은 그 싸움의 힘이 아니다.
+    private readonly HashSet<UnitController> expedition = new HashSet<UnitController>();
+    private const float HOME_RANGE = 15f;
+
+    // 나설 때 함께한 병력과, 뒤에 따라나서 거점을 벗어난 병력. 회복하러 빠진 병력은 뺀다.
+    private float ExpeditionPower()
+    {
+        float total = 0f, air = ArmyPower.Air(Foe, brain.Team);
+        foreach (var u in UnitController.activeUnits)
+        {
+            if (!ArmyPower.Counts(u) || !u.CompareTag(brain.myTeamTag) || u.mate || u.recovering) continue;
+            if (expedition.Contains(u) || !NearHome(u.transform.position)) total += ArmyPower.Of(u, air);
+        }
+        return total;
+    }
+
+    private bool NearHome(Vector3 at)
+    {
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.CompareTag(brain.myTeamTag) && (b.transform.position - at).sqrMagnitude < HOME_RANGE * HOME_RANGE) return true;
+        return false;
+    }
+
     public float CalculateMyCombatPower()
     {
-        float total = 0f;
+        float total = 0f, air = ArmyPower.Air(Foe, brain.Team);
         foreach (var unit in UnitController.activeUnits)
-        {
-            if (unit.CompareTag(brain.myTeamTag) && !unit.mate && !unit.isDead)
-            {
-                if (UnitKinds.IsWorker(unit.unitType)) continue;
-                total += GetUnitPower(unit);
-            }
-        }
+            if (ArmyPower.Counts(unit) && unit.CompareTag(brain.myTeamTag) && !unit.mate) total += ArmyPower.Of(unit, air);
         return total;
     }
 
