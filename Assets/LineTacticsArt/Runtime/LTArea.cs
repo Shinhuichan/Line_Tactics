@@ -13,7 +13,7 @@ namespace LineTacticsArt
         const float Round = 1.022f; // 원 그림의 가장자리가 칸 끝에서 살짝 안쪽이라 그만큼 키운다
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-        static void Reset() => sheets.Clear();
+        internal static void Reset() => sheets.Clear();
 
         /// <summary>가로 한 줄 시트를 자른 그림. 한 장의 너비가 1 이다. 없으면 null.</summary>
         public static Sprite[] Frames(string name, int count)
