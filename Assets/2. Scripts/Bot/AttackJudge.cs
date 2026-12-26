@@ -2,11 +2,11 @@ using System.Collections.Generic;
 using UnityEngine;
 
 // 공격 판단(보통·어려움). 안개 속에서 본 거점만 목표로 하고, 못 본 적도 서서히 줄여 가며 기억한다(Parts 8, 16 = 켜 둠).
-// 출발을 미루는 판단(1 전력 비교, 2 핵심 유닛·연구, 4 상대 왕성 앞 정찰)은 모의전에서 이득이 없어 꺼 둔다. 켜도 MAX_WAIT 넘게 미루지 않는다. 유닛이 스스로 하는 행동은 바꾸지 않는다. 두 편이 같은 규칙이다.
+// 출발을 미루는 판단(1 전력 비교, 2 핵심 유닛·연구, 4 상대 왕성 앞 정찰)은 사용자 결정(12-26)으로 켠다. MAX_WAIT 넘게 미루지 않는다. 유닛이 스스로 하는 행동은 바꾸지 않는다. 두 편이 같은 규칙이다.
 public static class AttackJudge
 {
     public static int Teams = 3; // 모의 시험에서 한쪽만 켜서 비교한다. 1 = 내 편, 2 = 적
-    public static int Parts = 8 | 16; // 1 전력, 2 핵심, 4 정찰, 8 목표, 16 기억
+    public static int Parts = 1 | 2 | 4 | 8 | 16; // 1 전력, 2 핵심, 4 정찰, 8 목표, 16 기억
     public static float MAX_WAIT = 15f, ENOUGH = 0.6f;
     public const float SCOUT_LEAD = 25f, FRESH = 60f, HALF_LIFE = 120f;
 
