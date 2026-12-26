@@ -263,7 +263,7 @@ public class UILayout : MonoBehaviour
             var rect = (RectTransform)portrait;
             rect.anchorMin = new Vector2(0f, 0f);
             rect.anchorMax = new Vector2(1f, 1f);
-            rect.offsetMin = new Vector2(8f, 34f); // 아래 34px는 이름과 가격 자리
+            rect.offsetMin = new Vector2(8f, ScreenFit.Phone ? 44f : 34f); // 아래는 이름과 가격 자리
             rect.offsetMax = new Vector2(-8f, -4f);
             if (slot.icon != null) slot.icon.preserveAspect = true;
         }
@@ -275,8 +275,8 @@ public class UILayout : MonoBehaviour
         area.anchorMin = new Vector2(0f, 0f);
         area.anchorMax = new Vector2(1f, 0f);
         area.pivot = new Vector2(0.5f, 0f);
-        area.anchoredPosition = new Vector2(0f, 3f);
-        area.sizeDelta = new Vector2(-6f, 32f);
+        area.anchoredPosition = new Vector2(0f, ScreenFit.Phone ? 2f : 3f);
+        area.sizeDelta = ScreenFit.Phone ? new Vector2(-2f, 42f) : new Vector2(-6f, 32f);
 
         slot.label = go.GetComponent<TextMeshProUGUI>();
         if (slot.label == null) slot.label = go.AddComponent<TextMeshProUGUI>();
@@ -284,7 +284,8 @@ public class UILayout : MonoBehaviour
         slot.label.alignment = TextAlignmentOptions.Center;
         slot.label.enableAutoSizing = true;
         slot.label.fontSizeMin = 9f;
-        slot.label.fontSizeMax = FONT_SMALL;
+        slot.label.fontSizeMax = ScreenFit.Phone ? 20f : FONT_SMALL;
+        slot.label.lineSpacing = ScreenFit.Phone ? -12f : 0f;
         slot.label.color = new Color32(36, 34, 44, 255);
         slot.label.raycastTarget = false;
 

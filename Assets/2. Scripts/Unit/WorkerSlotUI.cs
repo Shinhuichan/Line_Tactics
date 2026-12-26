@@ -219,7 +219,8 @@ public class WorkerSlotUI : MonoBehaviour
     {
         if (targetBase == null) return;
 
-        baseNameText.text = $"{BaseNames.Of(targetBase)}\n<size=80%><color=#8A6A50>칸에 일꾼을 끌기</color></size>";
+        if (ScreenFit.Phone) { baseNameText.enableAutoSizing = true; baseNameText.fontSizeMin = 14f; baseNameText.fontSizeMax = 26f; }
+        baseNameText.text = $"{BaseNames.Of(targetBase)}\n<size={(ScreenFit.Phone ? 95 : 80)}%><color=#8A6A50>칸에 일꾼을 끌기</color></size>";
 
     }
 }

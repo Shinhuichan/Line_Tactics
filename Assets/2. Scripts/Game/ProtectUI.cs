@@ -78,8 +78,9 @@ public class ProtectUI : MonoBehaviour
         var root = Ltk.Area(canvas.transform, 0f, 0f, 0f, 0f);
         root.anchorMin = root.anchorMax = root.pivot = new Vector2(0.5f, 1f);
         root.anchoredPosition = new Vector2(0f, -112f);
-        root.sizeDelta = new Vector2(760f, 232f);
-        var box = Ltk.Box(root, 0f, 0f, 760f, 124f, Ltk.Paper);
+        float more = ScreenFit.Phone ? 28f : 0f; // 휴대폰은 기술 설명을 두 줄로 크게 적는다
+        root.sizeDelta = new Vector2(760f, 232f + more);
+        var box = Ltk.Box(root, 0f, 0f, 760f, 124f + more, Ltk.Paper);
         panel = box.gameObject;
         status = Ltk.Text(box.transform, 18f, 8f, 480f, 36f, "", 24f, Ltk.Ink);
         plan = Ltk.Text(box.transform, 18f, 48f, 480f, 36f, "", 24f, Ltk.Purple);
@@ -88,12 +89,13 @@ public class ProtectUI : MonoBehaviour
 
         var race = GameManager.I.playerRace;
         string about = $"{Protect.SkillName(race)}: {Protect.SkillText(race)}";
-        var hint = Ltk.Text(box.transform, 18f, 86f, 724f, 32f, about, 20f, Ltk.Ink);
+        var hint = Ltk.Text(box.transform, 18f, 86f, 724f, 32f + more, about, 20f, Ltk.Ink);
         hint.fontSizeMax = 20f;
         hint.fontSizeMin = 14f;
         hint.enableAutoSizing = true;
+        if (ScreenFit.Phone) { hint.textWrappingMode = TextWrappingModes.Normal; hint.fontSizeMax = 24f; hint.fontSizeMin = 18f; }
 
-        var card = Ltk.Box(root, 0f, 132f, 760f, 96f, Ltk.Card);
+        var card = Ltk.Box(root, 0f, 132f + more, 760f, 96f, Ltk.Card);
         supports = card.gameObject;
         Ltk.Text(card.transform, 16f, 4f, 728f, 30f, "대장을 잡았습니다. 지원 하나를 고르세요", 20f, Ltk.Ink, TextAlignmentOptions.Center);
         for (int i = 0; i < Protect.Supports.Length; i++)

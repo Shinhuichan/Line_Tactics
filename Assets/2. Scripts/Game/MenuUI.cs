@@ -65,9 +65,10 @@ public class MenuUI : MonoBehaviour
         var corner = cornerBar = Ltk.Area(root, 0f, 0f, 0f, 0f);
         corner.anchorMin = corner.anchorMax = corner.pivot = new Vector2(1f, 1f);
         corner.anchoredPosition = new Vector2(-10f, -56f);
-        corner.sizeDelta = new Vector2(306f, 40f);
-        Ltk.Button(corner, 0f, 0f, 160f, 40f, "백과사전" + Hotkeys.Key("I"), Ltk.Paper, Ltk.Ink, () => Toggle(Page.Codex), 18f);
-        Ltk.Button(corner, 166f, 0f, 140f, 40f, "설정" + Hotkeys.Key("Esc"), Ltk.Paper, Ltk.Ink, () => Toggle(Page.Settings), 18f);
+        float high = TouchInput.Active ? 52f : 40f, size = TouchInput.Active ? 22f : 18f; // 손가락으로 누를 단추는 크게
+        corner.sizeDelta = new Vector2(306f, high);
+        Ltk.Button(corner, 0f, 0f, 160f, high, "백과사전" + Hotkeys.Key("I"), Ltk.Paper, Ltk.Ink, () => Toggle(Page.Codex), size);
+        Ltk.Button(corner, 166f, 0f, 140f, high, "설정" + Hotkeys.Key("Esc"), Ltk.Paper, Ltk.Ink, () => Toggle(Page.Settings), size);
     }
 
     private void OnDestroy() => GameSettings.MenuOpen = false;

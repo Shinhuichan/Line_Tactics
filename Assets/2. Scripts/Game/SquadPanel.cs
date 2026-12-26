@@ -116,6 +116,7 @@ public class SquadPanel : MonoBehaviour
             card.title = Text(root, 4f, HEIGHT - 30f, CARD - 70f, 26f, 20f);
             var turn = Box("SquadCommand", root, CARD - 62f, HEIGHT - 31f, 56f, 28f, true);
             turn.gameObject.AddComponent<Button>().onClick.AddListener(() => { ArmySquads.SwitchLane(index); Refresh(); });
+            Finger(turn, 6f, 8f);
             card.lane = Text(turn, 0f, 0f, 56f, 28f, 18f);
             for (int c = 0; c < CHIPS; c++)
             {
@@ -469,9 +470,17 @@ public class SquadPanel : MonoBehaviour
 
     private void Command(Transform parent, float x, string label, UnityEngine.Events.UnityAction action)
     {
-        var rect = Box("SquadCommand", parent, x, 5f, 56f, 34f, true);
+        float high = ScreenFit.Phone ? 38f : 34f;
+        var rect = Box("SquadCommand", parent, x, ScreenFit.Phone ? 3f : 5f, 56f, high, true);
         rect.gameObject.AddComponent<Button>().onClick.AddListener(action);
-        Text(rect, 0f, 0f, 56f, 34f, 20f).text = label;
+        Finger(rect, 1f, 5f);
+        Text(rect, 0f, 0f, 56f, high, 20f).text = label;
+    }
+
+    // 휴대폰: 보이는 크기보다 넓게 눌리게 한다(이웃 단추와는 겹치지 않을 만큼).
+    private static void Finger(RectTransform rect, float x, float y)
+    {
+        if (ScreenFit.Phone) rect.GetComponent<Image>().raycastPadding = new Vector4(-x, -y, -x, -y);
     }
 }
 
