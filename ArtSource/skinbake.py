@@ -58,6 +58,8 @@ def bake(n,only_variants):
     kinds=[] if only_variants else list(units.ANIM.items())
     kinds+=[(v,c) for v,c in variants.N.items() if os.path.exists(f'{BASE}/{n}_{v}.png')]
     for a,m in kinds:
+        out=f'{xmas.R}/{n}_{a}.png'
+        if os.path.exists(out) and os.path.getmtime(out)>os.path.getmtime('/home/user/art/stamp'): continue   # resumable per sheet
         s=Image.new('RGBA',(z*m,z*8))
         for y,d in enumerate(units.DIRS):
             for f in range(m):
