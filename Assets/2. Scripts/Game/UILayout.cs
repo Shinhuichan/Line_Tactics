@@ -522,7 +522,7 @@ public class UILayout : MonoBehaviour
         if (upgrades != null)
             foreach (var u in upgrades.allUpgrades)
                 if (u != null && upgrades.IsResearching(u, "Player")) left = Mathf.Min(left, upgrades.ResearchRemaining(u, "Player"));
-        upgradeLabel.text = left < float.MaxValue ? $"{upgradeText}\n<size=75%>연구 {Mathf.CeilToInt(left)}초</size>" : upgradeText;
+        upgradeLabel.text = left < float.MaxValue ? $"{upgradeText}\n연구 {Mathf.CeilToInt(left)}초" : upgradeText;
     }
 
     private readonly Image[] dots = new Image[4];
@@ -615,9 +615,29 @@ public class UILayout : MonoBehaviour
             holder.SetParent(bar.parent, false);
             Place(holder, MARGIN, SIDE_Y + 152f, 180f, 70f);
             Ltk.Button(holder, 0f, 0f, 180f, 70f, $"{RoadWorks.NameOf(GameManager.I.playerRace)}\n철 {RoadWorks.Price}", Ltk.Gold, Ltk.Ink,
-                       () => { if (!Spectator.Locked) RoadWorks.BeginPlacing(); }, 22f);
+                       () => { if (!Spectator.Locked) RoadWorks.BeginPlacing(); }, SIDE_FONT);
             Track(holder);
         }
+        // 왼쪽 단추 셋은 이름과 값을 모두 같은 크기로 적는다.
+        foreach (var side in new[] { outpost, upgrade, bar.parent.Find("LtkRoadWork") as RectTransform })
+        {
+            var label = side != null ? side.GetComponentInChildren<TextMeshProUGUI>(true) : null;
+            if (label != null) SideText(label);
+        }
+    }
+
+    public const float SIDE_FONT = 24f;
+
+    // 크기를 정해 두고 자동 맞춤을 끈다. 자동 맞춤이면 글 길이마다 크기가 달라진다.
+    public static void SideText(TMP_Text label)
+    {
+        label.enableAutoSizing = false;
+        label.fontSize = SIDE_FONT;
+        label.fontStyle = FontStyles.Bold;
+        label.textWrappingMode = TextWrappingModes.NoWrap;
+        label.overflowMode = TextOverflowModes.Overflow;
+        label.lineSpacing = 0f;
+        label.margin = Vector4.zero;
     }
 
     // 유닛 정보 창은 원래 화면 아래로 벗어나 있었다. 생산 버튼 바로 위에 둔다.
@@ -875,7 +895,14 @@ public class UILayout : MonoBehaviour
             if (name == "SquadText" || name == "NameTag" || name == "CostLabel" || name == "CountLabel" || name == "TimeLabel" || name == "QueueText" || name == "PopulationText") continue;
 
             if (font != null && text.font != font) text.font = font;
-            bool inButton = text.GetComponentInParent<Button>(true) != null;
+            var host = text.GetComponentInParent<Button>(true);
+            bool inButton = host != null;
+            // 왼쪽 단추(거점, 업그레이드)는 고정 크기다. 업그레이드 창 안의 같은 이름 단추는 뺀다.
+            if (host != null && (host.name == "Btn_Outpost" || host.name == "Btn_Upgrade") && text.GetComponentInParent<UpgradeSlot>(true) == null)
+            {
+                SideText(text);
+                continue;
+            }
             float size = FONT_NORMAL;
             if (text.GetComponentInParent<UpgradeSlot>(true) != null) size = name == "Txt_Name" ? 26f : name == "Txt_Cost" ? 23f : 22f;
             else if (text.GetComponentInParent<WorkerSlotUI>(true) != null) size = inButton ? FONT_SMALL : FONT_NORMAL;

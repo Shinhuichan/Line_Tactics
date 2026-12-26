@@ -288,6 +288,25 @@ public class WorkerAbility : UnitAbility
         WorkerPost.TryRepair(this);
     }
 
+    // 사람이 다루는 일꾼인가. 사람 편의 BOT 팀원 일꾼은 아니다.
+    private bool HandLed => WorkerPost.Manual(owner.tag) && (!owner.mate || Seats.Mate(owner.tag) != null);
+
+    // 캐던 자원이 거점에서 바닥났는가. 피난 중인 일꾼은 돌아갈 곳이 있어 그대로 둔다.
+    private bool RanOut(ResourceType type) =>
+        HandLed && evacuatedFrom == null && assignedBase != null && assignedBase.isConstructed &&
+        SpawnManager.I != null && SpawnManager.I.MatchSeconds > 3f && assignedBase.Exhausted(type);
+
+    // 대기열로 돌아간다.
+    private void LeavePost()
+    {
+        assignedBase.assignedWorkers.Remove(this);
+        assignedBase = null;
+        job = 0;
+        lent = false;
+        pendingResourceType = null;
+        SetStateToIdle();
+    }
+
     // 소속 거점이 채굴 중인데 손을 놓고 있으면 다시 일하러 간다.
     private void ResumeWork()
     {
@@ -298,6 +317,7 @@ public class WorkerAbility : UnitAbility
 
         ResourceType wanted = Order == BaseTask.Oil ? ResourceType.Oil : ResourceType.Iron;
         ResourceType other = wanted == ResourceType.Iron ? ResourceType.Oil : ResourceType.Iron;
+        if (RanOut(wanted)) { LeavePost(); return; }
         if (assignedBase.GetAvailableResource(wanted) != null) SetStateToMine(wanted);
         else if (assignedBase.GetAvailableResource(other) != null) SetStateToMine(other);
     }
@@ -446,7 +466,7 @@ public class WorkerAbility : UnitAbility
         foreach (var hit in hits)
         {
             ResourceNode node = hit.GetComponent<ResourceNode>();
-            if (node != null && node.resourceType == targetResourceType)
+            if (node != null && node.resourceType == targetResourceType && node.currentAmount > 0)
             {
                 float d = Vector3.Distance(transform.position, node.transform.position);
                 if (d < closestDist)
@@ -624,6 +644,8 @@ public class WorkerAbility : UnitAbility
             }
         }
 
+        if (RanOut(targetResourceType)) { LeavePost(); return; }
+
         // 갈 곳도 없으면 Idle
         SetStateToIdle();
     }
@@ -730,6 +752,7 @@ public class WorkerAbility : UnitAbility
         pendingResourceType = null;
 
         if (assignedBase == null) { SetStateToIdle(); return; }
+        if (RanOut(type)) { LeavePost(); return; }
 
         // 2. 현재 소속 기지 주변 검색 (Local Search)
         ResourceNode node = assignedBase.GetAvailableResource(type);

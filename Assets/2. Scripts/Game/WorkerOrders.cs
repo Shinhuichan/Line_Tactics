@@ -106,6 +106,7 @@ public static class WorkerOrders
         {
             if (!w.CompareTag(team) || w.IsMate || w.currentState == WorkerState.Building || w.owner.squadSlot >= 0) continue;
             if (what == 2) w.SetStateToAttack();
+            else if (w.assignedBase != null && w.assignedBase.Exhausted(what == 0 ? ResourceType.Iron : ResourceType.Oil)) continue; // 다 캔 자원으로는 보내지 않는다
             else w.SetStateToMine(what == 0 ? ResourceType.Iron : ResourceType.Oil);
         }
         return true;

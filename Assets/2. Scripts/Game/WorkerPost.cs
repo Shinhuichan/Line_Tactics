@@ -24,6 +24,17 @@ public static class WorkerPost
         if (team == "Player" && Versus.Relay(NetCommand.Kind.WorkerPost, NetPlace.Of(home.transform.position), (int)type * 8 + job * 2 + (all ? 1 : 0))) return 0;
         if (job == 3 && TeamMate.Owns(home)) { Versus.Toast(team, "아군 거점은 아군이 수리합니다"); return 0; }
         if (job == 3 && (home.buildingRace != UnitRace.Humanic || !RepairCare.Needs(home, team))) { Versus.Toast(team, "고칠 것이 없습니다"); return 0; }
+        if (job != 3)
+        {
+            // 다 캔 자원의 칸에는 넣지 않는다. 거점 줄에 놓았으면 남은 자원을 맡긴다.
+            var wanted = job == 2 || job == 0 && home.currentTask == BaseTask.Oil ? ResourceType.Oil : ResourceType.Iron;
+            if (home.Exhausted(wanted))
+            {
+                var other = wanted == ResourceType.Iron ? ResourceType.Oil : ResourceType.Iron;
+                if (job != 0 || home.Exhausted(other)) { Versus.Toast(team, "이 자원은 다 캤습니다"); return 0; }
+                job = other == ResourceType.Oil ? 2 : 1;
+            }
+        }
         var list = Waiters(type, team, home.transform.position);
         int moved = 0;
         foreach (var w in list)

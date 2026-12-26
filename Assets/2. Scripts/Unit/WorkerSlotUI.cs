@@ -37,7 +37,10 @@ public class WorkerSlotUI : MonoBehaviour
 
     // 단추 자리에는 일꾼을 끌어다 놓는 큰 칸 [철] [기름] [수리]를 둔다. 인원 수도 칸에 적는다.
     private class Box { public RectTransform rect; public Image back; public Outline line; public TextMeshProUGUI text; public bool over;
-        public readonly System.Collections.Generic.List<Image> icons = new System.Collections.Generic.List<Image>(); }
+        public readonly System.Collections.Generic.List<Image> icons = new System.Collections.Generic.List<Image>(); public Image boards; }
+    private static Sprite boards; // 다 캔 자원의 칸을 막는 나무판자
+    private readonly bool[] closed = new bool[2];
+    private float nextLook;
     private const int ICONS = 12;            // 칸에 그리는 일꾼 그림의 최대 수 (숫자는 그대로 적는다)
     private const float ROW_HEIGHT = 84f;    // 칸에 이름과 그림 두 줄이 들어가는 줄 높이
     private readonly Box[] boxes = new Box[3];
@@ -65,6 +68,12 @@ public class WorkerSlotUI : MonoBehaviour
         int shown = targetBase.buildingRace == UnitRace.Humanic ? 3 : 2; // 수리는 휴머닉 전용
         float gap = 8f, width = (right - low.x - gap * (shown - 1)) / shown;
         bool holding = SquadPanel.HoldingWorker;
+        if (Time.unscaledTime >= nextLook)
+        {
+            nextLook = Time.unscaledTime + 0.5f;
+            closed[0] = targetBase.Exhausted(ResourceType.Iron);
+            closed[1] = targetBase.Exhausted(ResourceType.Oil);
+        }
         for (int i = 0; i < 3; i++)
         {
             var box = boxes[i];
@@ -77,7 +86,32 @@ public class WorkerSlotUI : MonoBehaviour
             box.line.effectDistance = holding ? new Vector2(3f, -3f) : new Vector2(2f, -2f);
             box.text.text = $"{BoxNames[i]} {Count(i + 1)}";
             ShowIcons(box, i + 1, width, height);
+            Board(box, i < 2 && closed[i]);
         }
+    }
+
+    private static void Board(Box box, bool on)
+    {
+        if (box.boards == null)
+        {
+            if (!on) return;
+            if (boards == null)
+            {
+                var art = Resources.Load<Texture2D>("LTArt/UI/slot_boards");
+                if (art == null) return;
+                boards = Sprite.Create(art, new Rect(0f, 0f, art.width, art.height), new Vector2(0.5f, 0.5f));
+            }
+            var cover = box.boards = new GameObject("SlotBoards", typeof(RectTransform), typeof(Image)).GetComponent<Image>();
+            var rect = (RectTransform)cover.transform;
+            rect.SetParent(box.rect, false);
+            rect.anchorMin = Vector2.zero;
+            rect.anchorMax = Vector2.one;
+            rect.offsetMin = rect.offsetMax = Vector2.zero;
+            cover.sprite = boards;
+            cover.raycastTarget = false; // 누르거나 놓는 것은 칸이 받아 "다 캤습니다"를 알린다
+        }
+        box.boards.gameObject.SetActive(on);
+        if (on) box.boards.transform.SetAsLastSibling();
     }
 
     // 칸의 일꾼을 한 명씩 그림으로. 왼쪽부터 나란히 놓고, 넘치면 겹쳐서 칸 안에 담는다.
