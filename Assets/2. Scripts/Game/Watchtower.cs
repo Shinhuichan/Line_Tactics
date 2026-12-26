@@ -41,6 +41,8 @@ public static class Watchtower
             {
                 if (u == null || u.isDead || u.isDecoy || u.IsStaticUnit || UnitKinds.IsDrone(u.unitType) || UnitKinds.IsWorker(u.unitType)) continue;
                 if (((Vector2)(u.transform.position - at)).sqrMagnitude > RADIUS * RADIUS) continue;
+                // "나를 지켜라!"는 길이 탑 자리를 지나므로, 중앙 거점이 없으면 지나가도 차지하지 못한다.
+                if (Protect.Active && !u.CompareTag("Enemy") && !RoadPath.CrossOpen("Player")) continue;
                 if (u.CompareTag("Enemy")) theirs++; else mine++;
             }
             if (mine > 0 && theirs > 0) continue; // 다투는 동안은 그대로

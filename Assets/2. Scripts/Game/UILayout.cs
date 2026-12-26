@@ -16,9 +16,13 @@ public class UILayout : MonoBehaviour
     private const float FONT_SMALL = 15f, FONT_NORMAL = 20f, FONT_LARGE = 26f;
     private const float QUEUE_Y = BAR_HEIGHT + 8f;
     // 휴대폰은 화면이 작아 대기열 칸과 글씨를 키운다.
-    private static float QUEUE_SLOT => ScreenFit.Phone ? 64f : 52f;
+    private static float QUEUE_SLOT => ScreenFit.Phone ? 72f : 60f;
+    // 만들고 있는 첫 칸은 훨씬 크게 두고, 남은 시간은 그림 아래 띠에 적는다.
+    private static float QUEUE_HEAD => ScreenFit.Phone ? 120f : 100f;
+    private static float QUEUE_STRIP => ScreenFit.Phone ? 32f : 26f;
+    private static float QueueX(int index) => index == 0 ? 0f : QUEUE_HEAD + 8f + (index - 1) * (QUEUE_SLOT + 4f);
     private static float TIME_FONT => ScreenFit.Phone ? 26f : 19f;
-    private static float SIDE_Y => QUEUE_Y + QUEUE_SLOT + 10f;
+    private static float SIDE_Y => QUEUE_Y + QUEUE_HEAD + 10f;
     private const float MARGIN = 10f;
     private const float BAR_HEIGHT = 220f;
     private const float CELL = 100f, GAP = 5f;
@@ -56,6 +60,7 @@ public class UILayout : MonoBehaviour
     private class QueueSlot
     {
         public Image background, icon;
+        public GameObject cancel; // 누르면 취소된다는 ×
         public TextMeshProUGUI text;
         public RectTransform fill;
     }
@@ -660,7 +665,7 @@ public class UILayout : MonoBehaviour
         var view = scroller.GetComponent<Camera>();
         if (view == null || !view.orthographic || Mathf.Abs(view.transform.eulerAngles.z) > 1f) return; // 가로 화면은 지도 전체가 보인다
         float canvasHeight = Screen.height / Mathf.Min(Screen.width / Reference.x, Screen.height / Reference.y);
-        scroller.minY -= view.orthographicSize * 2f * (BAR_HEIGHT + QUEUE_SLOT) / canvasHeight;
+        scroller.minY -= view.orthographicSize * 2f * (BAR_HEIGHT + QUEUE_HEAD) / canvasHeight;
         // 위쪽도 정보창 높이만큼 더 올라가서 적 본진이 창 아래로 보이게 한다.
         scroller.maxY += view.orthographicSize * 2f * TOP_HUD / canvasHeight;
     }
@@ -672,7 +677,7 @@ public class UILayout : MonoBehaviour
         var root = (RectTransform)new GameObject("QueueBar", typeof(RectTransform)).transform;
         root.SetParent(bar.parent, false);
         root.SetSiblingIndex(bar.GetSiblingIndex() + 1); // 업그레이드 창보다는 뒤에 있어야 한다
-        Place(root, MARGIN, QUEUE_Y, GameRules.QUEUE_LIMIT * (QUEUE_SLOT + 4f) + 240f, QUEUE_SLOT);
+        Place(root, MARGIN, QUEUE_Y, QueueX(GameRules.QUEUE_LIMIT) + 240f, QUEUE_HEAD);
         Track(root);
 
         for (int i = 0; i < GameRules.QUEUE_LIMIT; i++)
@@ -680,7 +685,8 @@ public class UILayout : MonoBehaviour
             int index = i;
             var go = new GameObject("QueueSlot" + i, typeof(RectTransform), typeof(Image), typeof(Button));
             go.transform.SetParent(root, false);
-            Place((RectTransform)go.transform, i * (QUEUE_SLOT + 4f), 0f, QUEUE_SLOT, QUEUE_SLOT);
+            float size = i == 0 ? QUEUE_HEAD : QUEUE_SLOT;
+            Place((RectTransform)go.transform, QueueX(i), 0f, size, size);
             go.GetComponent<Button>().onClick.AddListener(() =>
             {
                 if (SpawnManager.I != null) SpawnManager.I.CancelOrder("Player", index);
@@ -689,23 +695,24 @@ public class UILayout : MonoBehaviour
             var slot = new QueueSlot { background = go.GetComponent<Image>() };
             var icon = new GameObject("QueueIcon", typeof(RectTransform), typeof(Image));
             icon.transform.SetParent(go.transform, false);
-            Place((RectTransform)icon.transform, 5f, 7f, QUEUE_SLOT - 10f, QUEUE_SLOT - 10f);
+            if (i == 0) Place((RectTransform)icon.transform, 6f, QUEUE_STRIP + 8f, size - 12f, size - QUEUE_STRIP - 12f);
+            else Place((RectTransform)icon.transform, 4f, 7f, size - 8f, size - 11f);
             slot.icon = icon.GetComponent<Image>();
             slot.icon.preserveAspect = true;
             slot.icon.raycastTarget = false;
 
-            if (i == 0) // 남은 초는 어두운 바탕에 크게 적어 그림 위에서도 읽히게 한다.
+            if (i == 0) // 남은 초는 그림을 가리지 않게 아래 띠에 적는다.
             {
                 var shade = new GameObject("QueueTimeBack", typeof(RectTransform), typeof(Image));
                 shade.transform.SetParent(go.transform, false);
-                Place((RectTransform)shade.transform, 2f, (QUEUE_SLOT - TIME_FONT - 8f) * 0.5f, QUEUE_SLOT - 4f, TIME_FONT + 8f);
+                Place((RectTransform)shade.transform, 3f, 7f, size - 6f, QUEUE_STRIP);
                 timeBack = shade.GetComponent<Image>();
                 timeBack.color = new Color32(26, 26, 34, 215);
                 timeBack.raycastTarget = false;
             }
             slot.text = ChildText(go.transform, "QueueText");
-            if (i == 0) Place((RectTransform)slot.text.transform, 0f, (QUEUE_SLOT - TIME_FONT - 8f) * 0.5f, QUEUE_SLOT, TIME_FONT + 8f);
-            else Place((RectTransform)slot.text.transform, 0f, 0f, QUEUE_SLOT, 22f);
+            if (i == 0) Place((RectTransform)slot.text.transform, 0f, 7f, size, QUEUE_STRIP);
+            else Place((RectTransform)slot.text.transform, 0f, 0f, size, 22f);
             slot.text.alignment = TextAlignmentOptions.Center;
             slot.text.fontSize = i == 0 ? TIME_FONT : FONT_SMALL;
             slot.text.textWrappingMode = TextWrappingModes.NoWrap;
@@ -718,12 +725,27 @@ public class UILayout : MonoBehaviour
             var paint = fill.GetComponent<Image>();
             paint.color = new Color32(70, 170, 80, 255);
             paint.raycastTarget = false;
+            // 누르면 취소된다는 표시. 누르는 자리는 칸 전체다.
+            float badge = i == 0 ? 32f : 24f;
+            var cross = new GameObject("QueueCancel", typeof(RectTransform), typeof(Image));
+            cross.transform.SetParent(go.transform, false);
+            Place((RectTransform)cross.transform, size - badge + 2f, size - badge + 2f, badge, badge);
+            var red = cross.GetComponent<Image>();
+            red.color = new Color32(200, 55, 45, 255);
+            red.raycastTarget = false;
+            var mark = ChildText(cross.transform, "QueueText");
+            Place((RectTransform)mark.transform, 0f, 0f, badge, badge);
+            mark.alignment = TextAlignmentOptions.Center;
+            mark.fontSize = badge - 4f;
+            mark.color = Color.white;
+            mark.text = "×";
+            slot.cancel = cross;
             queue.Add(slot);
         }
 
         var box = new GameObject("PopulationBox", typeof(RectTransform), typeof(Image));
         box.transform.SetParent(root, false);
-        Place((RectTransform)box.transform, 10 * (QUEUE_SLOT + 4f) + 6f, 6f, 230f, 40f);
+        Place((RectTransform)box.transform, QueueX(GameRules.QUEUE_LIMIT) + 6f, 6f, 230f, 40f);
         population = ChildText(box.transform, "PopulationText");
         Place((RectTransform)population.transform, 0f, 0f, 230f, 40f);
         population.alignment = TextAlignmentOptions.Center;
@@ -810,12 +832,14 @@ public class UILayout : MonoBehaviour
             var slot = queue[i];
             bool filled = i < orders.Count;
             var order = filled ? orders[i] : null;
-            slot.background.color = filled ? Color.white : new Color(1f, 1f, 1f, 0.35f);
+            // 만들고 있는 칸은 금색 바탕이라 기다리는 칸과 바로 구별된다.
+            slot.background.color = !filled ? new Color(1f, 1f, 1f, 0.35f) : i == 0 ? (Color)new Color32(255, 214, 92, 255) : Color.white;
             slot.icon.enabled = filled && order.data.icon != null;
+            slot.cancel.SetActive(filled);
             if (slot.icon.enabled) slot.icon.sprite = order.data.icon;
             if (i == 0 && timeBack != null) timeBack.enabled = filled;
             slot.text.text = !filled ? "" : i == 0 ? $"<b>{Mathf.CeilToInt(order.remaining)}초</b>" : order.data.icon == null ? order.data.unitName : "";
-            slot.fill.sizeDelta = new Vector2(filled && i == 0 ? QUEUE_SLOT * order.Progress : 0f, 5f);
+            slot.fill.sizeDelta = new Vector2(filled && i == 0 ? QUEUE_HEAD * order.Progress : 0f, 6f);
         }
 
         if (population != null)

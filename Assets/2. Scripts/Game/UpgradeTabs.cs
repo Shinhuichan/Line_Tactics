@@ -112,16 +112,21 @@ public class UpgradeTabs : MonoBehaviour
             timer = 0f;
         });
 
+        // 그림을 크게: 세 줄이면 100, 줄이 더 많으면 76
+        float size = height >= 230f ? 100f : 76f;
         if (data.icon != null)
         {
-            var icon = Ltk.Box(card, 14f, 14f, 52f, 52f, Color.white, false);
+            var icon = Ltk.Box(card, 12f, 10f, size, size, Color.white, false);
             icon.sprite = data.icon;
             icon.preserveAspect = true;
             icon.raycastTarget = false;
         }
-        var name = Ltk.Text(card, 76f, 14f, width - 88f, 52f, data.upgradeName, 24f, Ltk.Ink);
+        var name = Ltk.Text(card, size + 22f, 10f, width - size - 30f, size, data.upgradeName, 24f, Ltk.Ink);
         name.textWrappingMode = TextWrappingModes.Normal;
-        var about = Ltk.Text(card, 16f, 74f, width - 32f, height - 140f, data.description, 20f, Ltk.Ink, TextAlignmentOptions.Center);
+        var about = Ltk.Text(card, 12f, size + 14f, width - 24f, height - size - 76f, data.description, 20f, Ltk.Ink, TextAlignmentOptions.Center);
+        about.enableAutoSizing = true;
+        about.fontSizeMin = 14f;
+        about.fontSizeMax = 20f;
         about.textWrappingMode = TextWrappingModes.Normal;
 
         cell.state = Ltk.Box(card, 12f, height - 58f, width - 24f, 46f, Ltk.Gold);
