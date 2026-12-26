@@ -1758,16 +1758,10 @@ public class GameHUD : MonoBehaviour
         var actions = new System.Collections.Generic.List<System.Action>();
         if (NextMatch.Expedition && Modes.Running)
         {
+            // 졌으면 같은 곳에 다시, 이겼으면 지도에서 전리품과 갈 곳을 고른다.
             bool retry = !GameManager.I.PlayerWon;
-            var choices = retry ? null : Modes.Choices(Modes.Step);
-            if (choices == null) { labels.Add(retry ? "다시 도전" : "다음 판 이어하기"); actions.Add(() => NextMatch.Battle()); }
-            else
-                foreach (int rule in choices)
-                {
-                    int picked = rule;
-                    labels.Add("다음 판: " + Challenge.All[rule].name);
-                    actions.Add(() => NextMatch.Battle(picked));
-                }
+            labels.Add(retry ? "다시 도전" : "원정 지도로");
+            actions.Add(retry ? () => NextMatch.Battle() : (System.Action)NextMatch.Map);
         }
         if (NextMatch.HasLesson) { labels.Add("다음 장 이어하기"); actions.Add(NextMatch.Chapter); }
         labels.Add("로비로" + Hotkeys.Key("L"));

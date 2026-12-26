@@ -321,6 +321,7 @@ public partial class UnitController : MonoBehaviour
         holding = false;
         botLane = -1;
         raised = false;
+        roaming = false;
         botSquad = -1;
         botTower = false;
         scoutPoint = null;
@@ -667,6 +668,7 @@ public partial class UnitController : MonoBehaviour
     void ProcessMainBehavior()
     {
         if (raised) { Charge(); return; }
+        if (roaming) { Roam(); return; }
         if (MateBehave()) return;
 
         // A. 특수 유닛 이동 (전투 안 함)
@@ -2085,6 +2087,24 @@ public partial class UnitController : MonoBehaviour
             if (d < best) { best = d; goal = b; }
         }
         if (goal != null) MoveToPosition(goal.transform.position);
+        else StopMoving();
+    }
+
+    // 원정의 "적 군주 사냥": 정해 준 자리를 돌아다니고, 사거리에 온 적만 친다.
+    [System.NonSerialized] public bool roaming;
+    [System.NonSerialized] public Vector3 roamPoint;
+
+    private void Roam()
+    {
+        var target = FindBestTarget();
+        if (target != null)
+        {
+            RotateTowards(target.transform.position);
+            Aim(target);
+            AttemptAttack(target);
+            StopMoving();
+        }
+        else if (Vector3.Distance(transform.position, roamPoint) > 1f) MoveToPosition(roamPoint);
         else StopMoving();
     }
 

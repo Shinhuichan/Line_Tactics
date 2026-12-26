@@ -189,9 +189,10 @@ public class ModeStage : MonoBehaviour
         else if (Modes.Active && Modes.Current == Modes.Kind.Expedition)
         {
             bool final = Modes.Stage == Modes.STAGES - 1;
-            string rule = Modes.Rule < 0 ? "규칙 없음" : Challenge.All[Modes.Rule].rule;
+            var node = Expedition.Now;
+            string goal = Expedition.Goals[(int)node.field];
             if (final) Show("밤의 결전", $"{Lord(foe)}: {Taunt(foe)}", foe);
-            else Show($"원정 {Modes.Stage + 1}/{Modes.STAGES}", $"{Modes.RaceName((int)foe)} 토벌 · {rule}", foe);
+            else Show($"원정 {Modes.Stage + 1}/{Modes.STAGES} {Expedition.FieldNames[(int)node.field]}", $"{node.General} · {goal}", foe);
         }
         else if (Modes.Active) Show("오늘의 전장", Modes.Rule < 0 ? "적 본진을 부수세요" : Challenge.All[Modes.Rule].rule, foe);
         else if (Watching)

@@ -73,7 +73,7 @@ public class Challenge : MonoBehaviour
     public static int AttackArmy(int needed) => Rule == ELITE && !Active ? Mathf.Min(needed, ELITE_ATTACK) : needed;
 
     // BOT의 병력 생산 시간에 곱한다. 길목 장인의 2배는 나에게만 걸린다.
-    public static float BotBuildScale => !Active ? 1f : Current == TWIN ? 0.75f : Current == ROADS ? 0.5f : 1f;
+    public static float BotBuildScale => !Active ? Expedition.BotBuildScale : Current == TWIN ? 0.75f : Current == ROADS ? 0.5f : 1f;
     public static bool NoWorks(string team) => Active && Current == FIRST && team == "Player";
     public static bool Sealed(BaseController b) => Active && Current == SURVIVE && !b.isOutpost && b.CompareTag("Player");
 
@@ -81,6 +81,7 @@ public class Challenge : MonoBehaviour
     private static readonly float[] carry = new float[2];
     public static int Gathered(string team, int load)
     {
+        if (!Active && Expedition.Active && team == "Player") return Expedition.Gathered(load);
         if (!Active || Current != POOR) return load;
         int side = team == "Player" ? 0 : 1;
         float amount = load * (side == 0 ? 0.7f : 1.2f) + carry[side];
@@ -139,7 +140,7 @@ public class Challenge : MonoBehaviour
     {
         get
         {
-            if (!Active) return Modes.Line;
+            if (!Active) return Expedition.Active ? Expedition.Line : Modes.Line;
             string head = "도전 · " + Name + "   ";
             if (Current == SURVIVE) return head + "남은 시간 " + Clock(SURVIVE_SECONDS - shownPlayed);
             if (Current == RUSH) return head + "남은 시간 " + Clock(RUSH_SECONDS - shownPlayed);
@@ -175,6 +176,7 @@ public class Challenge : MonoBehaviour
         if (!begun && played >= 1f) Begin();
         if (!begun) return;
 
+        if (Expedition.Active) { Expedition.Tick(passed); return; }
         if (!Active) return;
         if (Current == CENTER) HoldCenter(passed);
         else if (Current == SURVIVE) { Remind(SURVIVE_SECONDS, "버티기"); if (played >= SURVIVE_SECONDS) game.OnGameEnd(true); }
@@ -240,6 +242,7 @@ public class Challenge : MonoBehaviour
     {
         begun = true;
         if (Active) Boon();
+        if (Expedition.Active) Expedition.Begin();
         if (Rule == POOR && !Active)
             foreach (var node in Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None))
             {

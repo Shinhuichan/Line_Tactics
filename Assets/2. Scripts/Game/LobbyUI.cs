@@ -81,6 +81,7 @@ public class LobbyUI : MonoBehaviour
         if (guide != null) guide.gameObject.SetActive(!game.isGameStarted && !GameSettings.MenuOpen);
         if (game.isGameStarted || Current != Screens.Versus) LeaveList();
         if (game.isGameStarted) { ModeGuide.Close(); return; }
+        if (NextMatch.ToMap) { NextMatch.ToMap = false; Go(Screens.Expedition); edits++; }
         // 이어하기: 장면의 다른 것들이 자리를 잡은 다음 틀에 바로 시작한다.
         if (NextMatch.Race != null)
         {
@@ -371,7 +372,7 @@ public class LobbyUI : MonoBehaviour
         Ltk.Text(panel, 30f, 20f, 1040f, 56f, "원정", 44f, Ltk.Ink, TextAlignmentOptions.Center);
         if (!Modes.Running)
         {
-            Ltk.Text(panel, 30f, 100f, 1040f, 34f, "종족을 하나 골라 여섯 판을 이어서 이깁니다. 지면 원정 전체에서 한 번만 다시 할 수 있습니다.", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(panel, 30f, 100f, 1040f, 34f, "종족을 골라 여섯 판을 갑니다. 갈림길을 고르고 전리품을 모으세요. 재도전은 한 번입니다.", 22f, Ltk.Ink, TextAlignmentOptions.Center);
             for (int i = 0; i < 3; i++)
             {
                 int race = i;
@@ -382,36 +383,85 @@ public class LobbyUI : MonoBehaviour
             return;
         }
         int step = Modes.Step;
-        Ltk.Text(panel, 30f, 84f, 1040f, 34f, $"{Modes.RaceName(Modes.Race)} · 남은 재도전 {Modes.Retries}번", 26f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 30f, 78f, 1040f, 34f, $"{Modes.RaceName(Modes.Race)} · 남은 재도전 {Modes.Retries}번 · 왕성 상처 {Mathf.RoundToInt(Expedition.Wound * 100f)}%", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        if (Expedition.Picks > 0) { DrawLoot(panel); return; }
+        if (Expedition.Offered >= 0) { DrawEvent(panel); return; }
         DrawCampaignMap(panel, step);
-        var now = Modes.Choices(step);
-        if (now != null)
-            for (int i = 0; i < now.Length; i++)
-            {
-                int rule = now[i];
-                Ltk.Button(panel, 110f + i * 450f, 540f, 430f, 64f, (Modes.StepRule(step) == rule ? "▶ " : "") + Challenge.All[rule].name,
-                           Modes.StepRule(step) == rule ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { Modes.Choose(step, rule); edits++; }, 26f);
-            }
-        Ltk.Text(panel, 30f, 612f, 1040f, 34f, Modes.StepRule(step) < 0 ? "이번 판은 규칙 없이 싸웁니다" : Challenge.All[Modes.StepRule(step)].rule, 22f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Button(panel, 300f, 652f, 500f, 70f, $"{step + 1}전 시작", Ltk.Gold, Ltk.Ink, () => { if (Modes.StartExpedition()) StartMode(); else edits++; }, 32f);
-        Ltk.Button(panel, 200f, 736f, 300f, 60f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
-        Ltk.Button(panel, 600f, 736f, 300f, 60f, "새 원정 (종족 바꾸기)", Ltk.Shade, Ltk.Ink, () => { PlayerPrefs.SetInt("lt.exp.race", -1); PlayerPrefs.Save(); edits++; }, 22f);
+        DrawCarried(panel);
+        int ways = Expedition.Ways(step);
+        for (int i = 0; i < ways; i++)
+        {
+            int pick = i;
+            var node = Expedition.At(step, i);
+            bool chosen = Expedition.Pick == i;
+            float width = ways == 1 ? 700f : 505f, x = ways == 1 ? 200f : 40f + i * 515f;
+            var card = Ltk.Button(panel, x, 514f, width, 150f, "", chosen ? Ltk.Gold : Ltk.Card, Ltk.Ink, () => { Expedition.Choose(pick); edits++; }).transform;
+            string road = ways == 1 ? "" : node.hard ? "험한 길 · " : "평탄한 길 · ";
+            Ltk.Text(card, 10f, 8f, width - 20f, 34f, $"{(chosen ? "▶ " : "")}{road}{Expedition.FieldNames[(int)node.field]}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 46f, width - 20f, 30f, $"{node.General} ({Expedition.TraitNames[(int)node.trait]})", 20f, Ltk.Purple, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 78f, width - 20f, 30f, Expedition.Goals[(int)node.field], 20f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(card, 10f, 112f, width - 20f, 30f, node.hard ? "페널티 1개를 안고, 전리품 2개" : "전리품 1개", 20f, Ltk.Ink, TextAlignmentOptions.Center);
+        }
+        if (Expedition.Event >= 0)
+            Ltk.Text(panel, 30f, 668f, 1040f, 30f, "이번 판 사건: " + Expedition.Events[Expedition.Event].name, 22f, Ltk.Red, TextAlignmentOptions.Center);
+        Ltk.Button(panel, 300f, 700f, 500f, 56f, $"{step + 1}전 시작", Ltk.Gold, Ltk.Ink, () => { if (Modes.StartExpedition()) StartMode(); else edits++; }, 32f);
+        Ltk.Button(panel, 200f, 764f, 300f, 46f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 24f);
+        Ltk.Button(panel, 600f, 764f, 300f, 46f, "새 원정 (종족 바꾸기)", Ltk.Shade, Ltk.Ink, () => { PlayerPrefs.SetInt("lt.exp.race", -1); PlayerPrefs.Save(); edits++; }, 20f);
+    }
+
+    // 지닌 전리품과 페널티. 지도 아래 두 줄
+    private void DrawCarried(Transform panel)
+    {
+        var loot = Expedition.Loot;
+        var pen = Expedition.Penalty;
+        string mine = loot.Count == 0 ? "없음" : string.Join(", ", loot.ConvertAll(i => Expedition.Loots[i].name));
+        string bad = pen.Count == 0 ? "없음" : string.Join(", ", pen.ConvertAll(i => $"{Expedition.Penalties[i].name}({Expedition.Penalties[i].text})"));
+        Ltk.Text(panel, 30f, 450f, 1040f, 30f, "전리품: " + mine, 20f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 30f, 480f, 1040f, 30f, "페널티: " + bad, 20f, pen.Count == 0 ? Ltk.Ink : Ltk.Red, TextAlignmentOptions.Center);
+    }
+
+    private void DrawLoot(Transform panel)
+    {
+        Ltk.Text(panel, 30f, 150f, 1040f, 44f, $"전리품을 고르세요 (남은 선택 {Expedition.Picks}번)", 34f, Ltk.Ink, TextAlignmentOptions.Center);
+        var offer = Expedition.Offer;
+        for (int i = 0; i < offer.Count; i++)
+        {
+            int loot = offer[i];
+            var card = Ltk.Button(panel, 40f + i * 345f, 240f, 330f, 250f, "", Ltk.Card, Ltk.Ink, () => { Expedition.Take(loot); edits++; }).transform;
+            Ltk.Text(card, 10f, 30f, 310f, 44f, Expedition.Loots[loot].name, 32f, Ltk.Ink, TextAlignmentOptions.Center);
+            var about = Ltk.Text(card, 16f, 100f, 298f, 120f, Expedition.Loots[loot].text, 24f, Ltk.Purple, TextAlignmentOptions.Center);
+            about.textWrappingMode = TextWrappingModes.Normal;
+        }
+        DrawCarried(panel);
+        Ltk.Button(panel, 400f, 736f, 300f, 60f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
+    }
+
+    private void DrawEvent(Transform panel)
+    {
+        var happening = Expedition.Events[Expedition.Offered];
+        Ltk.Text(panel, 30f, 150f, 1040f, 44f, "사건: " + happening.name, 36f, Ltk.Red, TextAlignmentOptions.Center);
+        var about = Ltk.Text(panel, 80f, 230f, 940f, 170f, happening.text, 26f, Ltk.Ink, TextAlignmentOptions.Center);
+        about.textWrappingMode = TextWrappingModes.Normal;
+        DrawCarried(panel);
+        Ltk.Button(panel, 90f, 560f, 440f, 90f, "받아들인다", Ltk.Gold, Ltk.Ink, () => { Expedition.Answer(true); edits++; }, 32f);
+        Ltk.Button(panel, 570f, 560f, 440f, 90f, "지나친다", Ltk.Card, Ltk.Ink, () => { Expedition.Answer(false); edits++; }, 32f);
+        Ltk.Button(panel, 400f, 736f, 300f, 60f, "← 뒤로", Ltk.Card, Ltk.Ink, () => Back(), 26f);
     }
 
     // 원정 지도: 여섯 지점을 길 따라 걸어간다. 지난 곳에는 승리 도장, 지금 갈 곳에는 내 군주가 서 있다.
     private void DrawCampaignMap(Transform panel, int step)
     {
-        var map = Ltk.Box(panel, 30f, 124f, 1040f, 402f, new Color32(214, 196, 150, 255)).transform;
+        var map = Ltk.Box(panel, 30f, 116f, 1040f, 328f, new Color32(214, 196, 150, 255)).transform;
         var art = Resources.Load<Texture2D>("LTArt/Expedition/map"); // 그림이 있으면 바탕으로 쓴다
         if (art != null)
         {
-            var image = Ltk.Area(map, 6f, 6f, 1028f, 390f).gameObject.AddComponent<RawImage>();
+            var image = Ltk.Area(map, 6f, 6f, 1028f, 316f).gameObject.AddComponent<RawImage>();
             image.texture = art;
             image.raycastTarget = false;
         }
-        else Ltk.Box(map, 6f, 6f, 1028f, 390f, new Color32(236, 222, 180, 255));
-        var spots = new[] { new Vector2(95f, 240f), new Vector2(260f, 165f), new Vector2(425f, 250f),
-                            new Vector2(590f, 170f), new Vector2(755f, 245f), new Vector2(935f, 180f) };
+        else Ltk.Box(map, 6f, 6f, 1028f, 316f, new Color32(236, 222, 180, 255));
+        var spots = new[] { new Vector2(95f, 200f), new Vector2(260f, 150f), new Vector2(425f, 205f),
+                            new Vector2(590f, 150f), new Vector2(755f, 205f), new Vector2(935f, 155f) };
         for (int i = 0; i + 1 < spots.Length; i++) // 점선 길
             for (int k = 1; k < 8; k++)
             {
@@ -422,29 +472,27 @@ public class LobbyUI : MonoBehaviour
         {
             var at = spots[i];
             bool final = i == Modes.STAGES - 1;
-            float size = final ? 108f : 88f;
+            float size = final ? 96f : 76f;
             Color fill = i == step ? Ltk.Gold : i < step ? Ltk.Shade : final ? Ltk.Purple : Ltk.Card;
             Ltk.Box(map, at.x - size / 2f - 5f, at.y - size / 2f - 5f, size + 10f, size + 10f, Ltk.Ink);
             var node = Ltk.Box(map, at.x - size / 2f, at.y - size / 2f, size, size, fill).transform;
-            ProfileUI.Picture(node, 10f, 10f, size - 20f, Profile.Lord((UnitRace)Modes.StepEnemy(i)));
-            if (i < step && !ModeStage.Art(map, at.x - 40f, at.y - 40f, 80f, 80f, "Icons/Stamp_Win"))
+            ProfileUI.Picture(node, 8f, 8f, size - 16f, Profile.Lord((UnitRace)Modes.StepEnemy(i)));
+            if (i < step && !ModeStage.Art(map, at.x - 36f, at.y - 36f, 72f, 72f, "Icons/Stamp_Win"))
             {
                 var stamp = Ltk.Box(map, at.x - 34f, at.y - 24f, 68f, 48f, Ltk.Red).rectTransform;
                 Ltk.Text(stamp, 0f, 6f, 68f, 36f, "승", 36f, Ltk.Cream, TextAlignmentOptions.Center);
                 stamp.localRotation = Quaternion.Euler(0f, 0f, 12f);
             }
-            var choices = Modes.Choices(i);
-            string rule = choices != null && i > step ? "규칙 선택" : Modes.StepRule(i) < 0 ? "규칙 없음" : Challenge.All[Modes.StepRule(i)].name;
-            var sign = Ltk.Box(map, at.x - 80f, at.y + 64f, 160f, 74f, i == step ? Ltk.Gold : Ltk.Card).transform;
-            Ltk.Text(sign, 4f, 4f, 152f, 34f, $"{(final ? "결전" : $"{i + 1}전")} {Difficulty.Name(Modes.StepLevel(i))}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
-            Ltk.Text(sign, 4f, 40f, 152f, 28f, rule, 20f, Ltk.Ink, TextAlignmentOptions.Center);
+            string field = i < step || Expedition.Ways(i) == 1 ? Expedition.FieldNames[(int)Expedition.At(i, 0).field]
+                         : i == step ? Expedition.FieldNames[(int)Expedition.At(i, Expedition.Pick).field] : "갈림길";
+            var sign = Ltk.Box(map, at.x - 75f, at.y + 52f, 150f, 66f, i == step ? Ltk.Gold : Ltk.Card).transform;
+            Ltk.Text(sign, 4f, 4f, 142f, 30f, $"{(final ? "결전" : $"{i + 1}전")} {Difficulty.Name(Modes.StepLevel(i))}", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+            Ltk.Text(sign, 4f, 34f, 142f, 28f, field, 20f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         // 지금 갈 곳 위의 내 군주
         var here = spots[step];
-        Ltk.Box(map, here.x - 42f, here.y - 140f, 84f, 84f, Ltk.Blue);
-        ProfileUI.Picture(map, here.x - 36f, here.y - 134f, 72f, Profile.Lord((UnitRace)Modes.Race));
-        string[] scenes = { "맑은 낮", "맑은 낮", "노을", "노을", "눈 내리는 벌판", "깊은 밤" };
-        Ltk.Text(map, 24f, 14f, 500f, 34f, $"다음 전장: {scenes[step]} · 상대 {Modes.RaceName(Modes.StepEnemy(step))}", 24f, Ltk.Ink);
+        Ltk.Box(map, here.x - 36f, here.y - 122f, 72f, 72f, Ltk.Blue);
+        ProfileUI.Picture(map, here.x - 31f, here.y - 117f, 62f, Profile.Lord((UnitRace)Modes.Race));
     }
 
     // ───────── 함께 하기: 방 만들기, 참가, 대기실 ─────────
