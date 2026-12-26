@@ -18,7 +18,7 @@ public partial class UnitController
         if (order != null && order.order == ArmySquads.Order.Hold) shelter = order.target;
         else
         {
-            bool fighter = Soldier || (CompareTag("Enemy") && !isDead && !IsStaticUnit && !UnitKinds.IsWorker(unitType));
+            bool fighter = Soldier || (BotLed && !isDead && !IsStaticUnit && !UnitKinds.IsWorker(unitType));
             holdBase = fighter ? LaneHold.ShelterFor(this, holdBase) : null;
             holding = holdBase != null;
             shelter = holdBase;
@@ -41,7 +41,10 @@ public partial class UnitController
 
     // 이 유닛을 지휘하는 사람의 전체 명령. 봇이 지휘하는 적이면 null
     private TacticalCommandManager Commander =>
-        mate ? MySeat?.command : CompareTag("Player") ? TacticalCommandManager.I : Versus.RivalHuman && CompareTag("Enemy") ? TacticalCommandManager.Of("Enemy") : null;
+        mate ? MySeat?.command : CompareTag("Player") ? PlayerBot.AutoPlaying ? null : TacticalCommandManager.I : Versus.RivalHuman && CompareTag("Enemy") ? TacticalCommandManager.Of("Enemy") : null;
+
+    // 전체 명령 대신 편의 봇이 움직이는 병력인가. 두 편이 같은 길을 탄다.
+    private bool BotLed => CompareTag("Enemy") || CompareTag("Player") && PlayerBot.AutoPlaying;
 
     // 사람이 지휘하는 병력인가 (일꾼, 성채 유닛, 소환물 제외)
     private bool Soldier => mate ? !isDead && !isDecoy && !IsStaticUnit && !UnitKinds.IsDrone(unitType) && !UnitKinds.IsWorker(unitType) && MySeat != null

@@ -689,8 +689,8 @@ public partial class UnitController : MonoBehaviour
         bool isSiegeMode = false;
         if (command != null)
              isSiegeMode = (command.currentState == TacticalState.Siege);
-        else if (gameObject.CompareTag("Enemy"))
-             isSiegeMode = (EnemyBot.enemyState == TacticalState.Siege);
+        else if (BotLed)
+             isSiegeMode = (TeamBot.StateOf(tag) == TacticalState.Siege);
 
         // 치유병 로직
         if (unitType == UnitType.Healer)
@@ -910,13 +910,10 @@ public partial class UnitController : MonoBehaviour
         {
             isSiege = (command.currentState == TacticalState.Siege);
         }
-        // 적군(AI) 확인
-        else if (CompareTag("Enemy"))
+        // 봇이 움직이는 병력
+        else if (BotLed)
         {
-            // EnemyBot 스크립트에 접근 가능하다고 가정 (static이거나 싱글톤)
-            // 컴파일 에러 방지를 위해 실제 프로젝트 구조에 맞춰주세요.
-            // 여기서는 기존 코드 스타일을 따릅니다.
-             isSiege = (EnemyBot.enemyState == TacticalState.Siege);
+             isSiege = (TeamBot.StateOf(tag) == TacticalState.Siege);
         }
 
         if (isSiege)
@@ -1720,8 +1717,8 @@ public partial class UnitController : MonoBehaviour
         var command = Commander;
         if (command != null)
              isSiege = (command.currentState == TacticalState.Siege);
-        else if (gameObject.CompareTag("Enemy"))
-             isSiege = (EnemyBot.enemyState == TacticalState.Siege);
+        else if (BotLed)
+             isSiege = (TeamBot.StateOf(tag) == TacticalState.Siege);
 
         // 노동병 로직
         // 분대의 일꾼은 병사처럼 움직인다. 그 밖의 일꾼은 제자리에 있는다.
@@ -1731,29 +1728,30 @@ public partial class UnitController : MonoBehaviour
         }
 
         // --------------------------------------------------------
-        // 🤖 적군(AI) 로직 - 🌟 [핵심 수정: Player의 RallyPoint 시스템과 동일화]
+        // 🤖 봇이 움직이는 병력 (두 편 공통)
         // --------------------------------------------------------
-        if (command == null && gameObject.CompareTag("Enemy"))
+        if (command == null && BotLed)
         {
-            if (EnemyBot.enemyState == TacticalState.Attack) 
+            TacticalState botState = TeamBot.StateOf(tag);
+            if (botState == TacticalState.Attack) 
             {
                 var via = StrategyDirector.Waypoint(this);
                 if (via.HasValue) MoveToPosition(via.Value);
                 else MoveToEnemy();
             }
-            else if (EnemyBot.enemyState == TacticalState.Siege) 
+            else if (botState == TacticalState.Siege) 
             {
-                // 적군 전선(최전방 기지) 근처라면 Garrison 진입 시도
-                float distToFront = Vector3.Distance(transform.position, EnemyBot.enemyFrontLinePos);
+                // 전선(최전방 기지) 근처라면 Garrison 진입 시도
+                float distToFront = Vector3.Distance(transform.position, TeamBot.FrontPosOf(tag));
                 
                 if (distToFront < 20.0f)
                 {
-                    TryEnterGarrison(EnemyBot.enemyFrontLinePos); 
+                    TryEnterGarrison(TeamBot.FrontPosOf(tag)); 
                 }
                 else
                 {
                     // 전선이 멀면 일단 그쪽으로 이동
-                    BaseController frontBase = EnemyBot.enemyFrontLineBase;
+                    BaseController frontBase = TeamBot.FrontBaseOf(tag);
                     if (frontBase != null) MoveToRallyPoint(frontBase.transform);
                     else MoveToBase(); // fallback
                 }
@@ -1764,9 +1762,11 @@ public partial class UnitController : MonoBehaviour
 
                 // 🛑 [수정] 기존 MoveToBase() 제거 -> TacticsManager가 찍어준 전선 기지로 집결
                 // 건설 중인 Outpost도 TacticsManager가 frontBase로 지정하므로, 모든 유닛이 거기로 몰려갑니다.
-                BaseController targetBase = EnemyBot.enemyFrontLineBase;
+                BaseController targetBase = TeamBot.FrontBaseOf(tag);
                 if (targetBase != null)
                 {
+                    // 지키는 거점을 감지 범위 밖에서 치고 있으면 마중 나간다.
+                    if (DefendPost(targetBase.transform.position)) return;
                     MoveToRallyPoint(targetBase.transform);
                 }
                 else
@@ -1811,10 +1811,7 @@ public partial class UnitController : MonoBehaviour
         // PlayerBot이 웨이브를 발동하여 상태를 Attack으로 바꾸면, 집결지를 무시하고 적을 찾아 진격합니다.
         if (command.currentState == TacticalState.Attack)
         {
-            // 관전에서 아래쪽 봇도 위쪽 봇처럼 고른 갈래를 먼저 지난다.
-            var via = PlayerBot.AutoPlaying ? StrategyDirector.Waypoint(this) : null;
-            if (via.HasValue) MoveToPosition(via.Value);
-            else MoveToEnemy(); // 전역에서 가장 가까운 적을 찾아 이동
+            MoveToEnemy(); // 전역에서 가장 가까운 적을 찾아 이동
             return;
         }
 
