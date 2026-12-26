@@ -14,6 +14,55 @@ public abstract class TeamTactics : MonoBehaviour
 
     public TacticalState currentState => brain != null ? brain.State : TacticalState.Defend;
 
+    // ───── 회군 ─────
+    // 공격 중에 성채가 위험하면 후퇴 명령으로 돌아온다. 사람이 누르는 후퇴와 같은 명령이고 유닛 행동은 바꾸지 않는다.
+    // 새/옛 BOT 대전으로 더 강한 것이 확인되기 전까지 꺼 둔다. 1 = 내 편, 2 = 적
+    public static int RecallTeams = 0;
+    public static readonly int[] Recalls = new int[2]; // 모의 시험 확인용
+    private const float CASTLE_RANGE = 15f, DANGER = 150f, MARGIN = 1.2f, FINISH_RANGE = 12f;
+    private bool recalled;
+
+    // 방금 물러난 것이 회군이었는지 한 번만 알려 준다(공격 실패로 세지 않는다).
+    public bool TakeRecall()
+    {
+        bool was = recalled;
+        recalled = false;
+        return was;
+    }
+
+    private bool CastleInDanger()
+    {
+        if ((RecallTeams & (1 << brain.Team)) == 0 || Difficulty.Of(brain.Team) == Difficulty.Level.Easy) return false;
+        float air = ArmyPower.Air(Foe, brain.Team);
+        foreach (var castle in BaseController.activeBases)
+        {
+            if (castle == null || castle.isOutpost || !castle.CompareTag(brain.myTeamTag)) continue;
+            float theirs = 0f, mine = 0f;
+            foreach (var u in UnitController.activeUnits)
+            {
+                if (!ArmyPower.Counts(u) || (u.transform.position - castle.transform.position).sqrMagnitude > CASTLE_RANGE * CASTLE_RANGE) continue;
+                if (u.CompareTag(brain.myTeamTag)) mine += ArmyPower.Of(u, 0f);
+                else if (FogOfWar.Sees(brain.Team, u.transform.position)) theirs += ArmyPower.Of(u, 0f);
+            }
+            if (theirs >= DANGER && theirs > mine * MARGIN && !AboutToWin(castle)) return true;
+        }
+        return false;
+    }
+
+    // 내 병력이 이미 상대 성채 앞에 있고 그쪽 성채가 더 많이 깎였으면 돌아가지 않고 끝낸다.
+    private bool AboutToWin(BaseController home)
+    {
+        float mine = home.currentHP / home.maxHP;
+        foreach (var castle in BaseController.activeBases)
+        {
+            if (castle == null || castle.isOutpost || !castle.CompareTag(Foe) || castle.currentHP / castle.maxHP >= mine * 0.8f) continue;
+            foreach (var u in UnitController.activeUnits)
+                if (ArmyPower.Counts(u) && u.CompareTag(brain.myTeamTag) && !u.mate &&
+                    (u.transform.position - castle.transform.position).sqrMagnitude < FINISH_RANGE * FINISH_RANGE) return true;
+        }
+        return false;
+    }
+
     [Header("전선 관리")]
     public Vector3 frontLinePos; 
     public BaseController currentFrontBase;
@@ -148,7 +197,7 @@ public abstract class TeamTactics : MonoBehaviour
 
     public bool TryTriggerWave(AttackWave wave)
     {
-        if (!Difficulty.Ready(brain.Team) || StrategyDirector.Regrouping(brain.Team)) return false;
+        if (!Difficulty.Ready(brain.Team) || StrategyDirector.Regrouping(brain.Team) || CastleInDanger()) return false;
         if (wave.requiredArmy > 0)
         {
             int army = 0;
@@ -236,6 +285,14 @@ public abstract class TeamTactics : MonoBehaviour
 
         if (current == TacticalState.Attack)
         {
+            if (CastleInDanger())
+            {
+                recalled = true;
+                Recalls[brain.Team]++;
+                Retreat();
+                return;
+            }
+
             float currentPower = ExpeditionPower();
             
             // 🏳️ [신규] 전력 손실 비율 계산 및 후퇴 판단

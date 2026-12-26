@@ -229,7 +229,8 @@ public abstract class TeamBot : MonoBehaviour, IStrategyBot
             switchReason = "Time Limit Exceeded";
         }
 
-        if (!shouldSwitch && activeStrategy.switchOnAttackFailure)
+        bool recalled = tactics.TakeRecall();
+        if (!shouldSwitch && !recalled && activeStrategy.switchOnAttackFailure)
         {
             if (lastTacticalState == TacticalState.Attack && tactics.currentState == TacticalState.Defend)
             {
