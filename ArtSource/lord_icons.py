@@ -1,7 +1,7 @@
 """Monarch portraits (info panel), one per look: python lord_icons.py"""
 import numpy as np
 import sys
-import kit,units,lords,icons
+import kit,units,lords,icons,skin_bg
 from PIL import Image
 ROOT='/home/user/line_tactics/Assets/LineTacticsArt/Resources/LTArt/Icons'
 BG=dict(King=('#a9cdf2','#3d6db0','#ffffff'),DemonKing=('#e2a0b4','#5b2a4d','#ffd0c0'),SkyGod=('#fff3c4','#c79a3a','#ffffff'))
@@ -25,7 +25,9 @@ for skin in sys.argv[1:] or('base','xmas','seol'):
             for o in un.orb: o.hide_render=True
             un.orb[0].hide_render=False; un.orb[0].location.z-=.45
         out=f"{ROOT}/Lord_{n}{'' if skin=='base' else '_'+skin}.png"
-        icons.frame_icon(icons.shot(sc),*BG[n],path=out); tiles.append(Image.open(out).convert('RGBA'))
+        if skin=='base': icons.frame_icon(icons.shot(sc),*BG[n],path=out)
+        else: skin_bg.frame(skin,icons.shot(sc),out,sum(map(ord,n)))
+        tiles.append(Image.open(out).convert('RGBA'))
 W=Image.new('RGBA',(3*264,(len(tiles)+2)//3*264),'#f7eedc')
 for i,t in enumerate(tiles): W.alpha_composite(t,((i%3)*264+4,(i//3)*264+4))
 W.convert('RGB').save(f"/mnt/project-files/art-samples/ui/lord-portraits{'-'+sys.argv[1] if sys.argv[1:] else ''}.png")

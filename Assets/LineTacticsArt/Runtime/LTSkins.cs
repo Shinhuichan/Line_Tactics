@@ -72,6 +72,23 @@ namespace LineTacticsArt
         static readonly System.Collections.Generic.Dictionary<string, Sprite> portraits = new System.Collections.Generic.Dictionary<string, Sprite>();
 
         /// <summary>군주 초상(정보창, 옷장). 그림이 없으면 null.</summary>
+        /// <summary>정보창에 띄울 스킨 초상. 스킨을 입지 않았거나 그림이 없으면 null(원래 초상을 쓴다).</summary>
+        public static Sprite UnitPortrait(UnitController unit)
+        {
+            if (unit == null || unit.monarch || (LaneMap.Team && unit.mate)) return null;
+            string skin = Worn(unit.tag, unit.unitRace);
+            if (string.IsNullOrEmpty(skin) || !Table.Find(unit.unitType, out UnitSheet sheet)) return null;
+            if (unit.unitType == UnitType.Skeleton && unit.isRangedUnit) sheet = Table.SkeletonArcher;
+            string name = "LTArt/Icons/Unit_" + sheet.name + "_" + skin;
+            if (!portraits.TryGetValue(name, out Sprite sprite) || sprite == null)
+            {
+                Texture2D tex = Resources.Load<Texture2D>(name);
+                if (tex == null) return null;
+                portraits[name] = sprite = Sprite.Create(tex, new Rect(0, 0, tex.width, tex.height), new Vector2(0.5f, 0.5f), 100f);
+            }
+            return sprite;
+        }
+
         public static Sprite MonarchPortrait(UnitRace race, string skin)
         {
             string name = "LTArt/Icons/Lord_" + Table.Lord(race).name + (string.IsNullOrEmpty(skin) ? "" : "_" + skin);
