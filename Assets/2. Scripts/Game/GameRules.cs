@@ -8,7 +8,7 @@ public static class GameRules
     public const int OUTPOST_POPULATION = 15;
     public const int MAX_POPULATION = 120;
     public const float SIEGE_DECAY_START = 20f * 60f;   // 20분
-    public const float SIEGE_DECAY_PER_MINUTE = 0.2f;   // 1분마다 본진이 받는 피해 +20%
+    public const float SIEGE_DECAY_PER_MINUTE = 0.25f;  // 1분마다 본진이 받는 피해 +25%
     public const float OUTPOST_DECAY_PER_MINUTE = 0.1f;  // 1분마다 거점이 받는 피해 +10%
 
     public static float BuildSeconds(UnitType type) => Practice.Active ? LESSON_SECONDS
