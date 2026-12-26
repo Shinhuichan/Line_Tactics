@@ -8,6 +8,13 @@ public abstract class TeamProduction : MonoBehaviour
 {
     private TeamBot brain;
     private Queue<BuildStep> buildQueue = new Queue<BuildStep>();
+
+    // ───── 선행 연구 기다리기 ─────
+    // 선행 연구나 거점이 아직 없는 연구는 버리지 않고 따로 두었다가, 조건이 되면 대기열 맨 앞에 넣는다. 그동안 생산은 계속한다.
+    // 새/옛 BOT 대전으로 더 강한 것이 확인되기 전까지 꺼 둔다. 1 = 내 편, 2 = 적
+    public static int WaitTeams = 0;
+    public static readonly int[] Resumed = new int[2]; // 모의 시험 확인용
+    private readonly List<BuildStep> waiting = new List<BuildStep>();
     
     private float spawnTimer = 0f;
     private int myWorkerId = -1;
@@ -28,6 +35,7 @@ public abstract class TeamProduction : MonoBehaviour
     {
         this.brain = bot;
         buildQueue.Clear();
+        waiting.Clear();
         IdentifyMyWorkerType();
         care = null;
     }
@@ -87,6 +95,7 @@ public abstract class TeamProduction : MonoBehaviour
     public void ClearQueue()
     {
         buildQueue.Clear();
+        waiting.Clear();
         Debug.Log("[BotProduction] 🧹 Build Queue Cleared! (Strategy Switch)");
     }
 
@@ -163,6 +172,8 @@ public abstract class TeamProduction : MonoBehaviour
         spawnTimer += Time.deltaTime;
         if (spawnTimer < Difficulty.Interval(brain.Team) || !Difficulty.Ready(brain.Team)) return; // 난이도별 행동 간격 2/1/0.5초
 
+        ResumeWaiting();
+
         int reservedIron = 0; 
         int reservedOil = 0;
 
@@ -219,6 +230,8 @@ public abstract class TeamProduction : MonoBehaviour
                     // 기존에는 이 체크가 없어서 큐가 막히거나 순서가 꼬임
                     if (!UpgradeManager.I.IsResearchable(nextStep.upgradeData, teamTag))
                     {
+                         if ((WaitTeams & (1 << brain.Team)) != 0 && !Closed(nextStep.upgradeData, teamTag) &&
+                             !waiting.Exists(s => s.upgradeData == nextStep.upgradeData)) waiting.Add(nextStep);
                          buildQueue.Dequeue(); 
                          return;
                     }
@@ -283,6 +296,36 @@ public abstract class TeamProduction : MonoBehaviour
             }
         }
 
+    }
+
+    // 다른 교리를 골랐거나 이 판에서 막힌 연구는 기다려도 열리지 않는다.
+    private static bool Closed(UpgradeData data, string teamTag)
+    {
+        if (LaneMap.ResearchBlocked(teamTag)) return true;
+        if (data.excludes != null)
+            foreach (var other in data.excludes)
+                if (UpgradeManager.I.IsUnlocked(other, teamTag) || UpgradeManager.I.IsResearching(other, teamTag)) return true;
+        return false;
+    }
+
+    private void ResumeWaiting()
+    {
+        for (int i = 0; i < waiting.Count; i++)
+        {
+            var data = waiting[i].upgradeData;
+            string tag = brain.myTeamTag;
+            bool gone = UpgradeManager.I.IsUnlocked(data, tag) || UpgradeManager.I.IsResearching(data, tag) || Closed(data, tag);
+            if (!gone && !UpgradeManager.I.IsResearchable(data, tag)) continue;
+            var step = waiting[i];
+            waiting.RemoveAt(i--);
+            if (gone) continue;
+            var rest = buildQueue.ToArray();
+            buildQueue.Clear();
+            buildQueue.Enqueue(step);
+            foreach (var other in rest) buildQueue.Enqueue(other);
+            Resumed[brain.Team]++;
+            return;
+        }
     }
 
     void CalculateStepCost(BuildStep step, out int iron, out int oil)
