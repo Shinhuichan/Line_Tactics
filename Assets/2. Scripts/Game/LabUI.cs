@@ -162,7 +162,7 @@ public static class LabUI
             Ltk.Button(panel, left, 486f, 96f, 50f, "열기", Lab.Saved(i) ? Ltk.Gold : Ltk.Shade, Ltk.Ink,
                        () => { if (Lab.Load(slot)) Changed($"{slot + 1}번 칸을 불러왔습니다"); }, 20f);
         }
-        Ltk.Text(panel, x, 556f, 640f, 70f, "놓은 칸을 누르면 빼고, 밖으로 끌면 그 종류를 모두 뺍니다.\nShift를 누르거나 길게 누르면 5명씩 놓고 뺍니다.", 20f, Ltk.Purple, TextAlignmentOptions.Center);
+        Ltk.Text(panel, x, 556f, 640f, 70f, "놓은 칸을 누르면 빼고, 밖으로 끌면 그 종류를 모두 뺍니다.\n" + (TouchInput.Active ? "길게 누르면 5명씩 놓고 뺍니다." : "Shift를 누르거나 길게 누르면 5명씩 놓고 뺍니다."), 20f, Ltk.Purple, TextAlignmentOptions.Center);
     }
 
     private static readonly string[] Races = { "휴머닉", "데모닉", "엔젤릭" };
