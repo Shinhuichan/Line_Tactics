@@ -53,8 +53,10 @@ public class WardrobeUI : MonoBehaviour
         {
             string skin = skins[i];
             string state = worn == skin ? "착용 중" : !Unlocked(race, skin) ? "잠김" : skin != "" && !Skins.Has(skin, chosen) ? "준비 중" : "보유";
-            Ltk.Button(panel, 624f + i * 236f, 84f, 228f, 60f, $"{SkinName(skin)} · {state}", look == skin ? Ltk.Gold : Ltk.Card, Ltk.Ink,
-                       () => { look = skin; Changed(); }, 24f);
+            var tab = Ltk.Button(panel, 624f + i * 236f, 84f, 228f, 60f, $"{SkinName(skin)} · {state}", look == skin ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                                 () => { look = skin; Changed(); }, 24f);
+            // 긴 이름("크리스마스 · 착용 중")은 두 줄로 넘치지 않게 한 줄에 맞춰 글씨를 조금 줄인다.
+            tab.GetComponentInChildren<TextMeshProUGUI>().textWrappingMode = TextWrappingModes.NoWrap;
         }
 
         // 유닛: 그 종족 전원을 두 줄로 세운다.
