@@ -77,3 +77,5 @@ crashlytics-build.properties
 # 기록을 받는 주소 (공개 저장소에 올리지 않는다)
 /[Aa]ssets/Resources/record_upload.txt
 /[Aa]ssets/Resources/record_upload.txt.meta
+/[Aa]ssets/Resources/build_number.txt
+/[Aa]ssets/Resources/build_number.txt.meta
