@@ -13,6 +13,7 @@ public static class Records
     public static void Evaluate(bool won, UnitRace race, int seconds, int kills)
     {
         Fresh = "";
+        StatsDatabase.Expire();
         int i = Mathf.Clamp((int)race, 0, 2);
         int fastest = PlayerPrefs.GetInt("lt.rec.fast." + i, 0), most = PlayerPrefs.GetInt("lt.rec.kill." + i, 0);
         if (won && seconds > 0 && (fastest == 0 || seconds < fastest))
@@ -30,6 +31,7 @@ public static class Records
 
     public static string Summary()
     {
+        StatsDatabase.Expire();
         var text = "최단 승리 / 최다 처치";
         for (int i = 0; i < 3; i++)
         {
