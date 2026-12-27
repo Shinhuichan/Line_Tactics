@@ -37,6 +37,8 @@ public static class ExpansionCare
             else if (FogOfWar.Sees(team, u.transform.position) && (u.transform.position - main.transform.position).sqrMagnitude < DANGER * DANGER) return false;
         }
 
+        if (owned >= 1 && army < PartBot.ARMY_BEFORE_SECOND && PartBot.Cautious(index)) return false; // 병력부터 갖춘다
+
         var data = build.GetOutpostData(team == "Enemy" ? GameManager.I.enemyRace : GameManager.I.playerRace);
         if (data == null) return false;
         bool affordable = team == "Enemy"
