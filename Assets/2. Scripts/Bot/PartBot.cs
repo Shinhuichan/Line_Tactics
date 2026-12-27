@@ -58,7 +58,7 @@ public static class PartBot
         var level = Difficulty.Of(team);
         int foe = RaceIndex(team == 1 ? GameManager.I.playerRace : GameManager.I.enemyRace);
         // 상대 종족 기준 순위. 어려움은 위쪽 묶음, 보통은 그다음 묶음이라 서로 다른 전략을 쓴다.
-        var ranked = all.OrderByDescending(p => p.rate[foe]).ToList();
+        var ranked = all.Where(p => !PartBook.Extra.Contains(p.name)).OrderByDescending(p => p.rate[foe]).ToList();
         int size = SHORTLIST;
         int start = level == Difficulty.Level.Hard ? 0 : size;
 
@@ -74,6 +74,8 @@ public static class PartBot
         var shortlist = candidates.Where(p => ranked.IndexOf(p) >= start && ranked.IndexOf(p) < start + size).ToList();
         if (shortlist.Count == 0) shortlist = candidates.Where(p => ranked.IndexOf(p) >= start).Take(SHORTLIST).ToList();
         if (shortlist.Count == 0) shortlist = candidates.Skip(Math.Max(0, candidates.Count - SHORTLIST)).ToList();
+        // 덧붙인 부품은 순위에 끼우지 않고 보통 묶음에 하나 더 얹는다. 기존 부품이 밀려나 유닛 종류가 줄지 않게 한다.
+        if (level != Difficulty.Level.Hard) shortlist.AddRange(all.Where(p => PartBook.Extra.Contains(p.name)));
         var pick = shortlist[UnityEngine.Random.Range(0, shortlist.Count)];
         cur[team][st] = pick;
         stage[team] = st;

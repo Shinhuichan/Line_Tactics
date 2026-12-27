@@ -1,6 +1,9 @@
+using System.Collections.Generic;
 // 초반(0~5분), 중반(5~12분), 후반(12분~)의 전략 부품. 봇은 단계마다 앞 부품과 이어지는 것을 하나씩 골라 붙인다.
 // 마지막 세 수치는 상대가 휴머닉, 데모닉, 엔젤릭일 때 같은 조건의 평균보다 몇 %포인트 더 이겼는지다.
 // (2026-12-26 모의 13,500판, 4f534d0. 표본이 적은 것은 평균 쪽으로 당겨 두었다.)
+// 대검 방패 반격, 척후 확장, 잔영 반격은 뒤처진 초반 부품(방패 장궁 수비, 계약 확장, 광휘 확장)을 바꾼 것으로, 수치는 e01f467c 에서 상대 종족마다 150판 잰 승률 - 50 이다.
+// 같은 종족 상대의 값은 재지 않아 다른 두 값의 평균이다.
 public static class PartBook
 {
     public class Part
@@ -21,6 +24,9 @@ public static class PartBook
             this.road = road; this.guard = guard; this.attack = attack; this.squad = squad; this.rate = rate;
         }
     }
+
+    // 순위와 상관없이 보통 난이도의 고를 거리에 더해지는 부품
+    public static readonly HashSet<string> Extra = new HashSet<string> { "대검 방패 반격", "척후 확장", "잔영 반격" };
 
     public static readonly Part[] All =
     {
@@ -75,11 +81,11 @@ public static class PartBook
             new[] { "병참" }, new UnitType[0],
             18, 5f, new[] { 60, 240 }, 0, 1, 9999, 1,
             new[] { -16.5f, -24.7f, -17.0f }),
-        new Part(0, 0, "방패 장궁 수비", "수비",
-            new[] { UnitType.Shielder, UnitType.Archer },
-            new[] { "철벽 태세" }, new[] { UnitType.Shielder },
-            15, 5f, new[] { 180 }, 2, 3, 9999, 0,
-            new[] { -29.1f, -25.8f, -28.3f }),
+        new Part(0, 0, "대검 방패 반격", "반격",
+            new[] { UnitType.Swordsman, UnitType.Shielder },
+            new[] { "격노" }, new[] { UnitType.Swordsman },
+            13, 5f, new[] { 240 }, 0, 1, 300, 1,
+            new[] { -12.0f, -18.0f, -1.0f }),
         new Part(0, 0, "길목 요새", "수비",
             new[] { UnitType.Archer, UnitType.Shielder, UnitType.Swordsman },
             new[] { "야전 축성" }, new UnitType[0],
@@ -291,11 +297,11 @@ public static class PartBook
             new[] { "채찍질" }, new UnitType[0],
             20, 5f, new[] { 60, 240 }, 0, 2, 9999, 1,
             new[] { -19.7f, -21.2f, -9.8f }),
-        new Part(1, 0, "계약 확장", "확장",
-            new[] { UnitType.Skirmisher, UnitType.Harpooner },
-            new[] { "피의 계약" }, new UnitType[0],
-            18, 5f, new[] { 70, 270 }, 0, 1, 9999, 1,
-            new[] { -18.3f, -25.4f, -9.1f }),
+        new Part(1, 0, "척후 확장", "확장",
+            new[] { UnitType.Skirmisher },
+            new[] { "광란" }, new[] { UnitType.Skirmisher },
+            14, 5f, new[] { 150 }, 0, 0, 240, 1,
+            new[] { 3.0f, 12.0f, 21.0f }),
         new Part(1, 0, "시체 확장", "확장",
             new[] { UnitType.Corpse },
             new[] { "썩은 내" }, new[] { UnitType.Corpse },
@@ -522,11 +528,11 @@ public static class PartBook
             new[] { "빛의 토대" }, new UnitType[0],
             17, 5f, new[] { 70, 300 }, 0, 1, 9999, 1,
             new[] { -19.1f, -19.9f, -14.1f }),
-        new Part(2, 0, "광휘 확장", "확장",
-            new[] { UnitType.Radiant, UnitType.Warden },
-            new[] { "성광 순환" }, new UnitType[0],
-            17, 5f, new[] { 70, 270 }, 1, 1, 9999, 1,
-            new[] { -17.3f, -25.9f, -16.0f }),
+        new Part(2, 0, "잔영 반격", "반격",
+            new[] { UnitType.Phantom, UnitType.Warden },
+            new[] { "아득한 잔영" }, new[] { UnitType.Phantom },
+            13, 5f, new[] { 240 }, 0, 1, 320, 1,
+            new[] { 0.0f, -9.0f, -4.0f }),
         new Part(2, 0, "성역 수비", "수비",
             new[] { UnitType.Bulwark, UnitType.Radiant },
             new[] { "성역" }, new UnitType[0],
