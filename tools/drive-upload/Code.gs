@@ -1,10 +1,13 @@
 // LINE TACTICS 기록 받기 (Google Apps Script 웹 앱)
 // 내 드라이브의 "LineTactics 기록/<모드>" 폴더에 판마다 zip 파일 하나를 쌓고, 게임의 기록실에는 판의 요약을 돌려준다.
-// 게임이 어떤 모드의 번호를 올려 보내면 그 모드 폴더만 휴지통으로 보내고 새로 쌓는다.
+// 모드를 리셋하려면 아래 VERSIONS의 그 모드 번호를 올리고 다시 배포한다(게임의 번호도 같이 올린다).
+// 보내는 쪽은 번호를 바꾸지 못하므로, 주소를 아는 사람이 폴더를 지울 수는 없다.
 // 코드를 바꾸면: 배포 > 배포 관리 > 연필 > 버전 "새 버전" > 배포 (주소는 그대로다).
 const ROOT = 'LineTactics 기록';
 const MODES = ['solo', 'team', 'watch', 'online', 'challenge', 'practice', 'daily', 'expedition', 'protect', 'lab'];
-const DAILY = 500; // 하루에 받는 파일 수의 한도
+const VERSIONS = { solo: 1, team: 1, watch: 1, online: 1, challenge: 1, practice: 1, daily: 1, expedition: 1, protect: 1, lab: 1 };
+const DAILY = 200;       // 하루에 받는 파일 수의 한도
+const LIMIT = 1400000;   // 파일 하나의 한도(글자로 바꾼 길이, zip 약 1MB). 게임이 이보다 작게 줄여 보낸다.
 const PAGE = 100;  // 요약을 한 번에 돌려주는 판의 수
 
 // 처음 한 번 실행해 권한을 허용한다.
@@ -24,6 +27,7 @@ function doGet(e) {
 
 function list(mode, token) {
   if (MODES.indexOf(mode) < 0) return { ok: false };
+  if (!token) reset(mode);
   const items = [];
   let files;
   if (token) files = DriveApp.continueFileIterator(token);
@@ -77,30 +81,46 @@ function doPost(e) {
   try {
     const body = JSON.parse(e.postData.contents);
     const ver = Math.floor(body.ver);
-    if (MODES.indexOf(body.mode) < 0 || !/^[\w.-]{1,80}\.zip$/.test(body.name) || !(ver >= 1 && ver <= 1000) || body.data.length > 14000000)
+    if (MODES.indexOf(body.mode) < 0 || !/^[\w.-]{1,80}\.zip$/.test(body.name) || !body.data || body.data.length > LIMIT)
       return answer('reject');
+    if (ver < VERSIONS[body.mode]) return answer('ok old'); // 옛 규칙의 판은 버린다
+    if (ver !== VERSIONS[body.mode]) return answer('hold'); // 스크립트를 아직 다시 배포하지 않았다
+    reset(body.mode);
     lock.waitLock(30000);
     const props = PropertiesService.getScriptProperties();
-    const stored = Number(props.getProperty('ver_' + body.mode) || 0);
-    if (ver < stored) return answer('ok old'); // 옛 판의 게임이 보낸 것은 버린다
-    if (stored && ver > stored + 10) return answer('reject');
     const today = Utilities.formatDate(new Date(), 'Asia/Seoul', 'yyyyMMdd');
     const count = props.getProperty('day') === today ? Number(props.getProperty('count')) : 0;
     if (count >= DAILY) return answer('later');
     const root = folder(DriveApp.getRootFolder(), ROOT);
-    if (stored && ver > stored) {
-      const old = root.getFoldersByName(body.mode);
-      while (old.hasNext()) old.next().setTrashed(true);
-    }
     const mode = folder(root, body.mode);
     if (!mode.getFilesByName(body.name).hasNext()) {
       const blob = Utilities.newBlob(Utilities.base64Decode(body.data), 'application/zip', body.name);
-      mode.createFile(blob).setDescription(summarize(blob, body.name));
+      const summary = summarize(blob, body.name);
+      if (summary === '-') return answer('reject'); // 게임의 기록이 아닌 것은 받지 않는다
+      mode.createFile(blob).setDescription(summary);
     }
-    props.setProperties({ ['ver_' + body.mode]: String(ver), day: today, count: String(count + 1) });
+    props.setProperties({ day: today, count: String(count + 1) });
     return answer('ok');
   } catch (error) {
     return answer('error ' + error);
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+// VERSIONS의 번호가 올라간 모드는 옛 폴더를 휴지통으로 보낸다(30일 안에는 되살릴 수 있다).
+function reset(mode) {
+  const lock = LockService.getScriptLock();
+  lock.waitLock(30000);
+  try {
+    const props = PropertiesService.getScriptProperties();
+    const stored = Number(props.getProperty('ver_' + mode) || 0);
+    if (stored === VERSIONS[mode]) return;
+    if (stored && stored < VERSIONS[mode]) {
+      const old = folder(DriveApp.getRootFolder(), ROOT).getFoldersByName(mode);
+      while (old.hasNext()) old.next().setTrashed(true);
+    }
+    props.setProperty('ver_' + mode, String(VERSIONS[mode]));
   } finally {
     lock.releaseLock();
   }
