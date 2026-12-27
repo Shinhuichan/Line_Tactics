@@ -14,7 +14,6 @@ public class StatsUI : MonoBehaviour
     private RectTransform root;
     private int tab, who;
     private string note = "";
-    private bool confirming;
 
     public bool Open => root != null;
 
@@ -37,7 +36,7 @@ public class StatsUI : MonoBehaviour
             int value = i;
             Ltk.Button(window, 260f + i * 112f, 20f, 108f, 50f, TABS[i], tab == i ? Ltk.Gold : Ltk.Card, Ltk.Ink, () =>
             {
-                tab = value; confirming = false; note = "";
+                tab = value; note = "";
                 if (tab == INBOX) Reload(canvas);
                 else Show(canvas);
             }, 20f);
@@ -72,14 +71,6 @@ public class StatsUI : MonoBehaviour
             }
         }
 
-        if (tab == 3) // 업적 탭에서는 업적만 되돌린다
-            Ltk.Button(window, 1110f, 798f, 260f, 46f, confirming ? "한 번 더 누르면 지움" : "업적 초기화", confirming ? Ltk.Red : Ltk.Shade,
-                       confirming ? Ltk.Cream : Ltk.Ink, () =>
-            {
-                if (confirming) { Achievements.Reset(); note = "업적을 처음으로 되돌렸습니다."; }
-                confirming = !confirming;
-                Show(canvas);
-            }, 22f);
         if (Replay.Available)
             Ltk.Button(window, 770f, 798f, 320f, 46f, $"지난 경기 다시 보기 ({(int)(Replay.Length / 60f)}:{(int)(Replay.Length % 60f):00})", Ltk.Card, Ltk.Ink,
                        () => { Close(); Replay.Play(); }, 22f);
@@ -194,7 +185,6 @@ public class StatsUI : MonoBehaviour
 
     public void Hide()
     {
-        confirming = false;
         Close();
     }
 
