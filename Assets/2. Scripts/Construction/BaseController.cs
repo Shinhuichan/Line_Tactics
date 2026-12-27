@@ -576,7 +576,7 @@ public class BaseController : MonoBehaviour
         float wait = UnitController.Researched("SHIELD_CYCLE", tag) ? 3f : 5f;
         if (Time.time - shieldHit < wait || Challenge.Sealed(this)) return;
         // 성역: 건물은 거점 자신이 6칸 안이라 늘 2배다.
-        float rate = UnitController.Researched("SANCTUARY", tag) ? 20f : 10f;
+        float rate = UnitController.SHIELD_REGEN_RATE * (UnitController.Researched("SANCTUARY", tag) ? 2f : 1f);
         currentShield = Mathf.Min(MaxShield, currentShield + rate * Time.deltaTime);
     }
 

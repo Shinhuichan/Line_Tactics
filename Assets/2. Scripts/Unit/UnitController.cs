@@ -223,7 +223,7 @@ public partial class UnitController : MonoBehaviour
     // ⏱️ [신규] 비전투 감지용 타이머
     private float lastDamageTime = 0f;
     private const float OUT_OF_COMBAT_TIME = 5.0f; // 5초간 안 맞으면 비전투로 간주
-    private const float SHIELD_REGEN_RATE = 10.0f; // 초당 재생량 (적절히 조절)
+    public const float SHIELD_REGEN_RATE = 2.5f; // 초당 재생량. 건물도 같은 값을 쓴다.
 
     // 🌟 [신규] 호버 시 보여줄 원본 데이터 저장용 변수
     private UnitData _linkedData;
