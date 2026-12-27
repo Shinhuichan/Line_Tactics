@@ -207,12 +207,18 @@ public class MenuUI : MonoBehaviour
         chosen = current.data;
 
         // 유닛과 건물을 제목으로 나눠 보여 준다.
-        float top = 58f;
+        // 아이콘은 업그레이드 목록과 같은 크기(148)다. 다 안 들어가므로 아래로 끌어서 본다.
+        const float VIEW_W = 652f, VIEW_H = 694f, ICON = 148f, CELL_W = 160f, CELL_H = 188f, STEP_X = 164f, STEP_Y = 192f;
+        var view = Ltk.Box(body, 0f, 58f, VIEW_W, VIEW_H, new Color(0f, 0f, 0f, 0f), false);
+        view.raycastTarget = true;
+        view.gameObject.AddComponent<RectMask2D>();
+        var content = Ltk.Area(view.transform, 0f, 0f, VIEW_W, VIEW_H);
+        float top = 0f, seenTop = 0f, seenBottom = 0f; // 고른 항목이 놓인 높이
         foreach (bool buildings in new[] { false, true })
         {
             var group = entries.FindAll(e => IsBuilding(e) == buildings);
             if (group.Count == 0) continue;
-            var title = Ltk.Box(body, 0f, top, 652f, 30f, buildings ? Ltk.Orange : Ltk.Purple);
+            var title = Ltk.Box(content, 0f, top, VIEW_W, 30f, buildings ? Ltk.Orange : Ltk.Purple);
             Ltk.Text(title.transform, 12f, 0f, 300f, 30f, buildings ? "건물" : "유닛", 20f, Ltk.Cream);
             if (!buildings)
                 Ltk.Button(title.transform, 500f, 1f, 148f, 28f, "종족 특성", showTrait ? Ltk.Gold : Ltk.Card, Ltk.Ink,
@@ -221,14 +227,26 @@ public class MenuUI : MonoBehaviour
             for (int i = 0; i < group.Count; i++)
             {
                 var entry = group[i];
-                float x = (i % 5) * 132f, y = top + (i / 5) * 122f;
-                var button = Ltk.Button(body, x, y, 124f, 116f, "", entry.data == chosen ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+                float x = (i % 4) * STEP_X, y = top + (i / 4) * STEP_Y;
+                var button = Ltk.Button(content, x, y, CELL_W, CELL_H, "", entry.data == chosen ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                                         () => { chosen = entry.data; showTrait = false; Draw(); });
-                Icon(button.transform, 26f, 6f, 72f, entry.data.icon);
-                Ltk.Text(button.transform, 6f, 80f, 112f, 32f, entry.data.unitName, 18f, Ltk.Ink, TextAlignmentOptions.Center);
+                Icon(button.transform, (CELL_W - ICON) * 0.5f, 6f, ICON, entry.data.icon);
+                Ltk.Text(button.transform, 6f, ICON + 8f, CELL_W - 12f, 30f, entry.data.unitName, 18f, Ltk.Ink, TextAlignmentOptions.Center);
+                if (entry.data == chosen) { seenTop = i < 4 ? y - 36f : y; seenBottom = y + CELL_H; } // 첫 줄은 제목까지 보인다
             }
-            top += (group.Count + 4) / 5 * 122f + 6f;
+            top += (group.Count + 3) / 4 * STEP_Y + 6f;
         }
+        content.sizeDelta = new Vector2(VIEW_W, Mathf.Max(VIEW_H, top));
+        var scroll = view.gameObject.AddComponent<ScrollRect>();
+        scroll.viewport = view.rectTransform;
+        scroll.content = content;
+        scroll.horizontal = false;
+        scroll.movementType = ScrollRect.MovementType.Clamped;
+        scroll.scrollSensitivity = 30f;
+        // 다시 그려도 보던 자리를 지키고, 방향키로 고른 것이 화면 밖이면 따라간다.
+        codexScroll = Mathf.Clamp(codexScroll, Mathf.Max(0f, seenBottom - VIEW_H), Mathf.Max(0f, seenTop));
+        content.anchoredPosition = new Vector2(content.anchoredPosition.x, codexScroll);
+        scroll.onValueChanged.AddListener(_ => codexScroll = content.anchoredPosition.y);
         if (showTrait) Trait((UnitRace)tab);
         else Detail(current, entries);
     }
@@ -294,6 +312,7 @@ public class MenuUI : MonoBehaviour
     }
 
     private bool showTrait; // 항목 대신 종족 특성을 보여 준다
+    private float codexScroll; // 유닛 목록을 끌어 내린 만큼
 
     // 수치는 UnitController(HandleRaceTraits, RegenShield)와 BaseController(HandleRaceTraits, TickShield)의 값이다. 바꾸면 여기도 고친다.
     private void Trait(UnitRace race)
