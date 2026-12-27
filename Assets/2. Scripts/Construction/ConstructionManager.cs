@@ -29,6 +29,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     protected override void Awake()
     {
         base.Awake();
+        Picking = false;
         InitializeTacticalMap();
     }
 
@@ -132,7 +133,9 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         UnitRace race = GameManager.I.playerRace;
         UnitData data = GetOutpostData(race);
 
-        if (data != null && LaneMap.MainCastleDown("Player") && CastleSite("Player", LaneMap.PlayerMain) == null)
+        if (Picking)
+            buildButtonInfoText.text = "건설\n취소";
+        else if (data != null && LaneMap.MainCastleDown("Player") && CastleSite("Player", LaneMap.PlayerMain) == null)
             buildButtonInfoText.text = $"본진 재건\n철 {data.ironCost}";
         else if (data != null)
         {
@@ -183,13 +186,89 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         }
     }
 
-    public void OnBuildOutpostClick() 
-    { 
-        if (Versus.Relay(NetCommand.Kind.Expand)) return;
-        Expand("Player");
+    // ───────── 사람의 거점 건설: 거점 단추를 누르면 지도에 건설할 자리를 띄우고, 고른 곳에 짓는다. ─────────
+    public static bool Picking { get; private set; }
+
+    public struct Choice
+    {
+        public ConstructionSpot spot; // 본진 재건이면 null
+        public Vector3 at;
+        public bool resume;           // 멈춘 공사를 잇는 자리
     }
 
-    // 사람이 누른 확장: 멈춘 공사부터 잇고, 없으면 고른 갈래에서 본진에 가까운 빈 자리에 짓는다.
+    public void OnBuildOutpostClick()
+    {
+        if (TeamOut.Main("Player")) return;
+        if (!Picking && Choices().Count == 0)
+        {
+            if (UIManager.I != null) UIManager.I.ShowToast("지을 수 있는 거점 자리가 없습니다");
+            return;
+        }
+        SetPicking(!Picking);
+    }
+
+    public void SetPicking(bool on)
+    {
+        if (Picking == on) return;
+        Picking = on;
+        if (on)
+        {
+            RoadWorks.CancelPlacing();
+            if (SpawnManager.I != null) SpawnManager.I.CancelDefensePlacement();
+        }
+        UpdateBuildButtonUI();
+    }
+
+    private readonly List<Choice> choices = new List<Choice>();
+
+    // 멈춘 공사, 그리고 갈래(위·아래)마다 내 본진에서 가장 가까운 빈 자리. 팀전에서 본진이 무너졌으면 본진부터다.
+    public List<Choice> Choices()
+    {
+        choices.Clear();
+        if (TeamOut.Main("Player")) return choices;
+        foreach (var spot in constructionSpots)
+        {
+            if (spot == null || !spot.isOccupied) continue;
+            var site = spot.currentBuilding;
+            if (site == null || site.isConstructed || !site.CompareTag("Player") || TeamMate.Owns(site) || IsAnyoneBuildingThis(site)) continue;
+            choices.Add(new Choice { spot = spot, at = spot.transform.position, resume = true });
+        }
+        if (LaneMap.MainCastleDown("Player") && CastleSite("Player", LaneMap.PlayerMain) == null)
+        {
+            choices.Add(new Choice { at = LaneMap.HomeOf("Player", LaneMap.PlayerMain) });
+            return choices;
+        }
+        var main = BaseController.activeBases.Find(b => b != null && !b.isOutpost && b.CompareTag("Player"));
+        var home = Protect.Home("Player");
+        if (main == null && home == null) return choices;
+        Vector3 origin = main != null ? main.transform.position : home.transform.position;
+        for (int lane = 0; lane < 2; lane++)
+        {
+            if (LaneMap.Team && !TeamOut.Mate("Player") && lane != LaneMap.MainLane("Player")) continue; // 반대쪽은 팀원의 땅
+            ConstructionSpot best = null;
+            float near = Mathf.Infinity;
+            foreach (var spot in constructionSpots)
+            {
+                if (spot == null || spot.isOccupied || !spot.Allows("Player") || TeamMate.Owns(spot)) continue;
+                int of = LaneMap.LaneOf(spot.transform.position.x);
+                if (of == 1 - lane) continue;
+                float d = Vector3.Distance(origin, spot.transform.position) + (of < 0 ? 1000f : 0f); // 갈래 밖 자리는 그 갈래에 자리가 없을 때만
+                if (d < near) { near = d; best = spot; }
+            }
+            if (best != null && !choices.Exists(c => c.spot == best)) choices.Add(new Choice { spot = best, at = best.transform.position });
+        }
+        return choices;
+    }
+
+    public bool Pick(Choice choice)
+    {
+        SetPicking(false);
+        if (choice.spot != null) return TryBuildAt(choice.spot);
+        if (Versus.Relay(NetCommand.Kind.Expand)) return true;
+        return RebuildCastle("Player");
+    }
+
+    // 상대 PC의 확장 요청: 멈춘 공사부터 잇고, 없으면 고른 갈래에서 본진에 가까운 빈 자리에 짓는다.
     public bool Expand(string teamTag)
     {
         if (TeamOut.Main(teamTag)) return false;
@@ -252,9 +331,17 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
     // 고른 빈 자리에 내 거점을 짓는다. 병력을 먼저 보낸 곳에 지을 때 쓴다.
     public bool TryBuildAt(ConstructionSpot spot, string teamTag = "Player")
     {
-        if (GameManager.I == null || spot == null || spot.isOccupied || !spot.Allows(teamTag) || TeamOut.Main(teamTag)) return false;
+        if (GameManager.I == null || spot == null || !spot.Allows(teamTag) || TeamOut.Main(teamTag)) return false;
         if (TeamMate.Owns(spot, teamTag)) return false; // 팀원의 갈래는 팀원이 짓는다.
+        var site = spot.isOccupied ? spot.currentBuilding : null;
+        if (spot.isOccupied && (site == null || site.isConstructed || !site.CompareTag(teamTag))) return false;
         if (teamTag == "Player" && Versus.Relay(NetCommand.Kind.Outpost, NetPlace.Of(spot.transform.position))) return true;
+        if (site != null) // 멈춘 공사는 값 없이 일꾼만 다시 보낸다
+        {
+            if (IsAnyoneBuildingThis(site)) return false;
+            DispatchWorker(site, teamTag);
+            return true;
+        }
         bool mine = teamTag == "Player";
         UnitData data = GetOutpostData(mine ? GameManager.I.playerRace : GameManager.I.enemyRace);
         if (data == null) return false;

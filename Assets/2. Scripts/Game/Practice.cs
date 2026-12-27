@@ -378,7 +378,7 @@ public class Practice : MonoBehaviour
         new Course { name = "5. 더 커지자", about = "거점, 두 배 자원, 연구, 감시탑", topics = () => new[]
         {
             About("거점", "집을 하나 더 짓는 법, 알려 줄까?", "거점을 지으면 자원을 더 캐고 병사도 모일 수 있어.", BuildOutpost,
-                Do("빈 자리에 뜬 '거점 짓기' 단추를 눌러 새 집을 지어 보렴. 안 보이면 왼쪽의 거점 단추를 써.", "outpost", OutpostDone),
+                Do("왼쪽의 거점 단추를 누르면 집을 지을 수 있는 곳에 '건설하기' 단추가 떠. 원하는 곳의 단추를 눌러 보렴.", "outpost", OutpostDone),
                 Say("새 집 근처의 돌도 캘 수 있게 됐어!")),
             About("두 배 자원", "보물이 많은 곳, 알려 줄까?", "가운데 거점은 자원이 두 배야.", null,
                 Say("맵 가운데 거점은 자원이 두 배란다. 적도 탐내니까 잘 지켜야 해.")),

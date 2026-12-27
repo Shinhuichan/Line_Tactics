@@ -189,6 +189,12 @@ public class TutorialUI : MonoBehaviour
             var home = Practice.Home("Player");
             if (home != null && Camera.main != null) world = home.transform.position + Camera.main.transform.up * 5.8f;
         }
+        // 거점 건설: 단추를 누른 뒤에는 지도에 뜬 '건설하기' 자리를 가리킨다.
+        else if (mark == "outpost" && ConstructionManager.Picking && ConstructionManager.I != null)
+        {
+            var list = ConstructionManager.I.Choices();
+            if (list.Count > 0) world = list[0].at;
+        }
         if (world.HasValue && Camera.main != null)
         {
             Vector3 screen = Camera.main.WorldToScreenPoint(world.Value);

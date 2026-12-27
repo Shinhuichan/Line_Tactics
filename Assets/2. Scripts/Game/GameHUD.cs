@@ -184,6 +184,8 @@ public class GameHUD : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.Escape) && (Pings.Armed || Pings.Choosing.HasValue)) Pings.Cancel();
         else if (Input.GetKeyDown(KeyCode.Escape) && RoadWorks.Placing) RoadWorks.CancelPlacing();
         else if (Input.GetKeyDown(KeyCode.Escape) && Spectator.CloseGraphs()) { }
+        else if ((Input.GetKeyDown(KeyCode.Escape) || Input.GetMouseButtonDown(1)) && ConstructionManager.Picking && ConstructionManager.I != null)
+            ConstructionManager.I.SetPicking(false);
         else if (Input.GetKeyDown(KeyCode.Escape) && SpawnManager.I != null && SpawnManager.I.PlacingDefense)
             SpawnManager.I.CancelDefensePlacement();
         else if (Input.GetKeyDown(KeyCode.Escape))
@@ -872,7 +874,8 @@ public class GameHUD : MonoBehaviour
         if (!notebook) // 수첩 아래의 단추가 먼저 눌리지 않게
         {
             DrawHoldButtons();
-            DrawBuildHere();
+            if (ConstructionManager.Picking) DrawOutpostChoices();
+            else DrawBuildHere();
             DrawWorkStatus();
         }
         DrawOffscreenThreat(width);
@@ -1049,6 +1052,49 @@ public class GameHUD : MonoBehaviour
             }
         }
         return false;
+    }
+
+    // 거점 단추를 누른 뒤: 지을 수 있는 자리마다 '건설하기' 단추. 화면 밖의 자리는 가장자리에 화살표와 함께 띄운다.
+    private void DrawOutpostChoices()
+    {
+        var build = ConstructionManager.I;
+        if (build == null) return;
+        if (Spectator.Locked || RoadWorks.Placing || (SpawnManager.I != null && SpawnManager.I.PlacingDefense) ||
+            GameManager.I.IsGameOver) { build.SetPicking(false); return; }
+        if (helpOpen || Camera.main == null || Time.timeScale == 0f) return;
+        var data = build.GetOutpostData(GameManager.I.playerRace);
+        if (data == null || ResourceManager.I == null) return;
+        var list = build.Choices();
+        if (list.Count == 0) { build.SetPicking(false); return; }
+        float wide = ScreenFit.Safe.width / scale, tall = ScreenFit.Safe.height / scale, high = TouchInput.Active ? 60f : 48f;
+        bool afford = ResourceManager.I.CheckCost(data.ironCost, data.oilCost);
+        var used = new List<Rect>();
+        foreach (var choice in list)
+        {
+            Vector2 at = ScreenFit.ToHud(Camera.main.WorldToScreenPoint(choice.at));
+            string name = choice.spot == null ? "본진" : data.unitName;
+            string label = choice.resume ? $"{name} 공사 이어하기" : afford ? $"{name} 건설하기 · 철 {data.ironCost}" : $"{name}: 철 {data.ironCost} 필요";
+            float width = Mathf.Max(240f, GUI.skin.button.CalcSize(new GUIContent(label)).x + 36f);
+            if (at.x < 0f) { label = "◀ " + label; width += 30f; }
+            else if (at.x > wide) { label += " ▶"; width += 30f; }
+            var rect = new Rect(Mathf.Clamp(at.x - width * 0.5f, 8f, wide - width - 8f),
+                                Mathf.Clamp(at.y - high * 0.5f, 70f + guideHeight, tall - high - 8f), width, high);
+            // 창이나 다른 단추에 가리면 위아래로 비켜서 놓는다. 고르는 중이므로 숨기지는 않는다.
+            float y = rect.y;
+            for (int i = 1; i <= 12 && (Covers(rect) || used.Exists(u => u.Overlaps(rect))); i++)
+                rect.y = y + (i % 2 == 1 ? -1f : 1f) * ((i + 1) / 2) * (high + 6f);
+            if (Covers(rect)) rect.y = y;
+            used.Add(rect);
+            GUI.enabled = choice.resume || afford;
+            if (HudBlock.Button(rect, label))
+            {
+                GUI.enabled = true;
+                TakeCommand();
+                if (build.Pick(choice)) AddAlert("거점 건설 지시", choice.at.y, choice.at.x);
+                return; // 목록이 바뀌었다
+            }
+            GUI.enabled = true;
+        }
     }
 
     // 내 병력이 먼저 가 있는 빈 거점 자리에는 '여기에 거점 짓기' 버튼이 뜬다.
