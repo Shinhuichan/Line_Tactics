@@ -38,12 +38,4 @@ public static class StrategyRecords
         if (won) record.wins++; else record.losses++;
         table[plan] = record;
     }
-
-    // 지우지 않고 이름을 바꿔 남긴다.
-    public static void Archive(string path)
-    {
-        if (!File.Exists(path)) return;
-        try { File.Move(path, path.Replace(".csv", $"_{DateTime.Now:yyyyMMdd_HHmmss}.csv")); }
-        catch (IOException) { }
-    }
 }

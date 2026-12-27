@@ -123,8 +123,6 @@ public class ArenaUI : MonoBehaviour
         window.anchoredPosition = Vector2.zero;
         Ltk.Text(window, 30f, 18f, 600f, 50f, "전략 전적표", 36f, Ltk.Ink);
         Ltk.Button(window, 1220f, 20f, 150f, 50f, "닫기", Ltk.Card, Ltk.Ink, HideRecords);
-        Ltk.Button(window, 990f, 20f, 210f, 50f, "새로 기록하기", Ltk.Shade, Ltk.Ink,
-                   () => { StrategyRecords.Archive(MatchLog.FilePath); ShowRecords(); });
 
         var table = StrategyRecords.Read(MatchLog.FilePath);
         var races = new[] { StrategyBook.Humanic, StrategyBook.Demonic, StrategyBook.Angelic };

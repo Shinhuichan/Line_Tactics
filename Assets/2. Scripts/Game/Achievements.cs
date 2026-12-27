@@ -231,17 +231,6 @@ public static class Achievements
         PlayerPrefs.Save();
     }
 
-    // 업적을 처음으로 되돌린다. 전적과 연습, 도전, 전략 도감 기록은 그대로다.
-    public static void Reset()
-    {
-        foreach (var e in All) PlayerPrefs.DeleteKey("lt.ach." + e.id);
-        foreach (var pair in DOCTRINES)
-            foreach (var key in pair) PlayerPrefs.DeleteKey("lt.used." + key);
-        foreach (var counter in COUNTERS) Clear(counter);
-        Fresh.Clear();
-        PlayerPrefs.Save();
-    }
-
     private static void Grant(string id)
     {
         if (Has(id)) return;

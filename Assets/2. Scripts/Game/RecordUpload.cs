@@ -19,6 +19,9 @@ public class RecordUpload : MonoBehaviour
         { "practice", 1 }, { "daily", 1 }, { "expedition", 1 }, { "protect", 1 }, { "lab", 1 },
     };
 
+    // 기록에 남는 게임 버전. 게임 내용(수치, 규칙)을 바꿔 올릴 때마다 올린다. 기록실에서 버전별로 나눠 본다.
+    public const string GAME_VERSION = "12-27";
+
     private const int WAITING = 200;      // 보내지 못한 것은 이만큼만 남긴다
     private const float RETRY = 120f;
 
@@ -26,6 +29,8 @@ public class RecordUpload : MonoBehaviour
     private static string address;
     private bool sending;
     private float next;
+
+    public static string Address => Enabled ? address : "";
 
     private static string Folder => Path.Combine(Application.persistentDataPath, "upload");
 
