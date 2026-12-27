@@ -54,7 +54,7 @@ public static class CastleCare
         bool opening = total == 0 && now >= OPENING && (BotHelpers.GuardTeams & (1 << index)) != 0;
         if (target == null && opening) target = main;
         // 부품 전략이 정한 수비병 수를 미리 채운다.
-        bool planned = target == null && PartBot.On(index) && total < PartBot.Guard(index) && now >= OPENING;
+        bool planned = target == null && PartBot.On(index) && total < (PartBot.Cautious(index) ? Mathf.Min(1, PartBot.Guard(index)) : PartBot.Guard(index)) && now >= OPENING;
         if (planned) target = front != null ? front : main;
         if (target == null) return;
 

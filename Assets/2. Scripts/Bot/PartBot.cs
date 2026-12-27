@@ -29,6 +29,7 @@ public static class PartBot
         Array.Clear(cur[1], 0, 3);
     }
 
+    public static string OpeningKind(int team) => On(team) && cur[team][0] != null ? cur[team][0].kind : "";
     public static bool On(int team) => stage[team] >= 0;
     public static bool Owns(StrategyBook.Plan plan) => PartBook.All.Any(p => p.name == plan.name);
 
@@ -150,9 +151,21 @@ public static class PartBot
         return dues[Math.Min(owned, dues.Count - 1)];
     }
 
+    private static int Army(int team) => UnitController.activeUnits.Count(u => u != null && !u.isDead && !u.IsStaticUnit && u.CompareTag(Tag(team)) && !UnitKinds.IsWorker(u.unitType) && !UnitKinds.IsDrone(u.unitType));
+
+    // 확장·수비로 시작한 봇은 병력을 갖추기 전에는 거점을 하나만 두고, 수비병은 하나만 산다.
+    public const int ARMY_BEFORE_SECOND = 6;
+    public static bool Cautious(int team)
+    {
+        string kind = OpeningKind(team);
+        return kind == "확장" || kind == "수비";
+    }
+
     public static bool MayExpand(int team)
     {
         if (!On(team)) return true;
+        if (Cautious(team) && Army(team) < ARMY_BEFORE_SECOND &&
+            BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.CompareTag(Tag(team)))) return false;
         int owned = BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag(Tag(team)));
         return owned < Dues(team).Count(t => t <= SpawnManager.I.MatchSeconds);
     }
