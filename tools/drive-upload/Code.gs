@@ -6,7 +6,7 @@
 const ROOT = 'LineTactics 기록';
 const MODES = ['solo', 'team', 'watch', 'online', 'challenge', 'practice', 'daily', 'expedition', 'protect', 'lab'];
 const VERSIONS = { solo: 1, team: 1, watch: 1, online: 1, challenge: 1, practice: 1, daily: 1, expedition: 1, protect: 1, lab: 1 };
-const DAILY = 500;       // 하루에 받는 파일 수의 한도
+const DAILY = 1000;      // 하루에 받는 파일 수의 한도
 const LIMIT = 1400000;   // 파일 하나의 한도(글자로 바꾼 길이, zip 약 1MB). 게임이 이보다 작게 줄여 보낸다.
 const PAGE = 100;  // 요약을 한 번에 돌려주는 판의 수
 // 오래된 기록 정리: 최신 게임보다 KEEP 버전 이상 뒤처진 판은 휴지통으로 보낸다(30일 안에는 되살릴 수 있다).
