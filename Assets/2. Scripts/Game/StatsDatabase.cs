@@ -151,19 +151,6 @@ public static class StatsDatabase
         return unit;
     }
 
-    // 지금까지의 기록을 날짜가 붙은 파일로 옮기고 빈 기록에서 다시 시작한다.
-    public static void Archive()
-    {
-        try
-        {
-            if (File.Exists(FilePath)) File.Move(FilePath, Path.Combine(Folder, $"line_tactics_db_{DateTime.Now:yyyyMMdd_HHmmss}.json"));
-        }
-        catch (Exception e) when (e is IOException || e is UnauthorizedAccessException)
-        {
-            Debug.LogWarning($"기록을 옮기지 못했습니다: {e.Message}");
-        }
-    }
-
     // 이 종족으로 상대 종족마다 거둔 승패
     public static void Against(Data data, string race, string control, string enemy, out int wins, out int losses)
     {

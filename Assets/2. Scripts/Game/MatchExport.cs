@@ -75,6 +75,8 @@ public class MatchExport : MonoBehaviour
             .Append(",\"mode\":").Append(Text(Lab.Active ? "lab" : Versus.Active ? (Versus.Puppet ? "online_guest" : "online") : Arena.Enabled ? "bot_vs_bot" : Challenge.Active ? "challenge" : Practice.Active ? "practice" : Modes.Active ? "mode" : "direct"))
             .Append(",\"detail\":").Append(Text(Challenge.Active ? Challenge.Name : Modes.Active ? Modes.Current.ToString() + " " + (Modes.Step + 1) : ""))
             .Append(",\"version\":").Append(Text(Application.version))
+            .Append(",\"game\":").Append(Text(RecordUpload.GAME_VERSION))
+            .Append(",\"id\":").Append(Text(Guid.NewGuid().ToString("N")))
             .Append(",\"difficulty\":[").Append(Text(Difficulty.Of(0).ToString())).Append(',').Append(Text(Difficulty.Of(1).ToString())).Append(']')
             .Append(",\"race\":[").Append(Text(game.playerRace.ToString())).Append(',').Append(Text(game.enemyRace.ToString())).Append(']')
             .Append(",\"guide\":").Append(Text("side 0 = Player(left), 1 = Enemy(right). y = road axis (Player home negative), x = lane (negative/positive). unit = [id, side, type, x, y, hp, shield, tags]. tags: worker job (iron/oil/idle/build/repair), status (burn/poison/shock/stun/sleep/stone/slow/seal), in = inside a base, mate = 2v2 teammate, sqN = squad N, botN = bot squad N."));
