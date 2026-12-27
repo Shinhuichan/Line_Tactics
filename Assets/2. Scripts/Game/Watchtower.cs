@@ -4,7 +4,7 @@ using UnityEngine;
 // 병력이 머물거나 지나가면 차지하고 둘레 18칸을 본다. 짓는 비용과 공격은 없다.
 public static class Watchtower
 {
-    public const float SIGHT = 18f, RADIUS = 3f, CAPTURE = 5f; // CAPTURE = 병사 한 명이 머무는 초
+    public const float SIGHT = 27f, RADIUS = 3f, CAPTURE = 5f; // CAPTURE = 병사 한 명이 머무는 초
     private const int MAX_HELPERS = 5;
     public const int COUNT = 1, NONE = -1;
 
