@@ -584,14 +584,27 @@ public class MenuUI : MonoBehaviour
             if (u != null && (u.isCommonUpgrade || u.raceRequirement == (UnitRace)upgradeRace) && RaceUpgrades.Tab(u) == upgradeTab)
                 list.Add(u);
 
-        for (int i = 0; i < list.Count && i < 16; i++)
+        // 아이콘은 경기 중 업그레이드 창과 같은 크기(148)로 보여 준다. 다 안 들어가므로 아래로 끌어서 본다.
+        const float VIEW_W = 1368f, VIEW_H = 642f, CARD_W = 448f, CARD_H = 184f, ICON = 148f, TEXT_X = ICON + 22f, TEXT_W = CARD_W - TEXT_X - 10f;
+        var view = Ltk.Box(body, 0f, 110f, VIEW_W, VIEW_H, new Color(0f, 0f, 0f, 0f), false);
+        view.raycastTarget = true;
+        view.gameObject.AddComponent<RectMask2D>();
+        var content = Ltk.Area(view.transform, 0f, 0f, VIEW_W, Mathf.Max(VIEW_H, (list.Count + 2) / 3 * (CARD_H + 10f)));
+        var scroll = view.gameObject.AddComponent<ScrollRect>();
+        scroll.viewport = view.rectTransform;
+        scroll.content = content;
+        scroll.horizontal = false;
+        scroll.movementType = ScrollRect.MovementType.Clamped;
+        scroll.scrollSensitivity = 30f;
+
+        for (int i = 0; i < list.Count; i++)
         {
             var u = list[i];
-            var card = Ltk.Box(body, (i % 4) * 343f, 110f + (i / 4) * 160f, 338f, 154f, Ltk.Card).transform;
-            Icon(card, 10f, 10f, 48f, u.icon);
-            Ltk.Text(card, 66f, 8f, 262f, 30f, u.upgradeName, 24f, Ltk.Ink);
-            Ltk.Text(card, 66f, 38f, 262f, 24f, $"철 {u.ironCost} 기름 {u.oilCost} · {GameRules.ResearchSeconds(u):0}초", 18f, Ltk.Purple);
-            var text = Ltk.Text(card, 12f, 68f, 314f, 80f, (u.description ?? "").Replace("\\n", "\n"), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
+            var card = Ltk.Box(content, (i % 3) * (CARD_W + 12f), (i / 3) * (CARD_H + 10f), CARD_W, CARD_H, Ltk.Card).transform;
+            Icon(card, 12f, (CARD_H - ICON) * 0.5f, ICON, u.icon);
+            Ltk.Text(card, TEXT_X, 10f, TEXT_W, 32f, u.upgradeName, 24f, Ltk.Ink);
+            Ltk.Text(card, TEXT_X, 42f, TEXT_W, 26f, $"철 {u.ironCost} 기름 {u.oilCost} · {GameRules.ResearchSeconds(u):0}초", 18f, Ltk.Purple);
+            var text = Ltk.Text(card, TEXT_X, 72f, TEXT_W, CARD_H - 78f, (u.description ?? "").Replace("\\n", "\n"), 20f, Ltk.Ink, TextAlignmentOptions.TopLeft);
             text.textWrappingMode = TextWrappingModes.Normal;
         }
     }
