@@ -827,6 +827,7 @@ public class GameHUD : MonoBehaviour
     // 종족을 고르기 전에 적 봇의 난이도를 정한다.
     private void OnGUI()
     {
+        if (Pip.Active) return; // 작은 창은 전장만 보인다
         if (NextMatch.Loading) return; // 다음 장·판으로 넘어가는 로딩 그림만 보인다
         if (VersusIntro.Holding) return; // IMGUI는 시작 연출 위에 그려지므로 그동안 감춘다
         if (GameSettings.WindowOpen) return; // 업그레이드 창 위에 IMGUI가 겹치지 않게
@@ -1306,7 +1307,7 @@ public class GameHUD : MonoBehaviour
     // 혼자 하는 판에서 다른 창으로 넘어가면 멈춘다.
     private void OnApplicationFocus(bool focused)
     {
-        if (focused || Versus.Active || !Playing || Arena.Enabled || GameSettings.MenuOpen || Time.timeScale == 0f || TimeManager.I == null || !AutoPause) return;
+        if (focused || Versus.Active || !Playing || Arena.Enabled || Pip.Watching || GameSettings.MenuOpen || Time.timeScale == 0f || TimeManager.I == null || !AutoPause) return;
         TimeManager.I.TogglePause();
     }
 
