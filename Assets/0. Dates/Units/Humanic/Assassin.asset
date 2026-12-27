@@ -34,7 +34,7 @@ MonoBehaviour:
   moveSpeed: 2.25
   attackRange: 0.25
   detectRange: 4
-  attackDamage: 15
+  attackDamage: 17
   attackCooldown: 0.5
   explosionRadius: 0
   defendDistance: 2
