@@ -240,6 +240,16 @@ public class Practice : MonoBehaviour
     private static int Army() => UnitController.activeUnits.Count(u => u != null && !u.isDead && u.CompareTag("Player") && ArmySquads.IsArmy(u));
     private static int Idlers() => UnitController.activeUnits.Count(u => u != null && !u.isDead && u.CompareTag("Player") &&
         UnitKinds.IsWorker(u.unitType) && WorkerPost.Waiting(u.GetComponent<WorkerAbility>()));
+    // 대기 일꾼이 모두 거점에서 일하는가. 분대에 잘못 넣은 일꾼은 대기 줄로 돌려놓는다.
+    private static bool Posted()
+    {
+        var stray = UnitController.activeUnits.Find(u => u != null && !u.isDead && u.CompareTag("Player") && UnitKinds.IsWorker(u.unitType) && u.squadSlot >= 0);
+        if (stray == null) return Idlers() == 0;
+        ArmySquads.Move(stray.squadSlot, -1, stray.unitType, true);
+        Versus.Toast("Player", "일꾼은 분대가 아니라 본진에 놓아 주세요");
+        return false;
+    }
+
     private static int Workers() => UnitController.activeUnits.Count(u => u != null && !u.isDead && u.CompareTag("Player") && UnitKinds.IsWorker(u.unitType));
 
     // 모자란 만큼만 채운다.
@@ -321,7 +331,7 @@ public class Practice : MonoBehaviour
             About("일꾼", "일꾼 친구를 부르는 법, 알려 줄까?", "일꾼 단추를 누르면 일꾼이 늘고, 일꾼이 많으면 철이 빨리 모여.",
                 () => Give(Worker(), Workers() + 2, Workers()),
                 Do("지금은 연습이라 빨리 나와. 이 단추를 눌러서 일꾼 친구를 두 명 더 불러 볼까?", "worker", () => Workers() >= mark + 2, () => mark = Workers()),
-                Do("새 일꾼은 대기 칸에서 기다려. 일꾼 그림을 끌어서 우리 본진에 놓아 주렴.", "post", () => Idlers() == 0),
+                Do("새 일꾼은 아래 '대기' 줄에서 기다려. 일꾼 그림을 끌어서 지도의 우리 본진(큰 성)에 놓아 주렴. 분대 칸이 아니란다.", "post", Posted),
                 Say("잘했어! 일꾼이 많으면 철이 더 빨리 모인단다.")),
         } },
         new Course { name = "2. 첫 병사", about = "병사 만들기, 인구, 생산 예약", topics = () => new[]

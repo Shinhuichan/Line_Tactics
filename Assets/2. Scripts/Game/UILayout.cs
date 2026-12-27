@@ -1053,15 +1053,16 @@ public class UILayout : MonoBehaviour
         StyleTexts();
         TagBases();
 
-        if (started && !lookedAtHome && scroller != null)
+        // 관전·다시 보기·실험실은 내 본진이 없어 각자의 카메라를 쓴다.
+        if (started && !lookedAtHome && scroller != null && !Spectator.Active && !Lab.Active)
         {
-            lookedAtHome = true;
-            if (LaneMap.Team && !Spectator.Active)
+            var home = OwnHome();
+            if (home != null) // 멀티의 참가자는 본진이 조금 늦게 생긴다
             {
-                scroller.JumpTo(LaneMap.HomeX(LaneMap.PlayerMain), scroller.minY);
-                if (UIManager.I != null) UIManager.I.ShowToast($"내 왕성은 {LaneMap.Name(LaneMap.PlayerMain)}입니다");
+                lookedAtHome = true;
+                scroller.StartAt(home.position);
+                if (LaneMap.Team && UIManager.I != null) UIManager.I.ShowToast($"내 왕성은 {LaneMap.Name(LaneMap.PlayerMain)}입니다");
             }
-            else scroller.JumpTo(scroller.minY);
         }
 
         if (started)
@@ -1070,6 +1071,13 @@ public class UILayout : MonoBehaviour
             RefreshSlots();
             RefreshCommands();
         }
+    }
+
+    private static Transform OwnHome()
+    {
+        if (LaneMap.Team) return LaneMap.CastleOf("Player", LaneMap.PlayerMain);
+        var home = Practice.Home("Player");
+        return home != null ? home.transform : null;
     }
 
     // 지금 내려진 명령은 빨간 글씨로 알려 준다.

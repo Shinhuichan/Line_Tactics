@@ -57,7 +57,24 @@ public class VerticalScrollCamera : MonoBehaviour
         JumpTo(y);
     }
 
-    private static float _keptZoom = 1f; // 확대 배율은 다음 판에도 이어진다
+    private static float _keptZoom = 1f; // 확대 배율. 판을 시작할 때는 본진을 비추며 START_ZOOM으로 맞춘다.
+    private const float START_ZOOM = 0.55f; // 가장 넓게 볼 때의 화면 높이에 대한 비율
+
+    // 판을 시작할 때: 내 본진을 확대해서 바로 비춘다.
+    public void StartAt(Vector3 home)
+    {
+        if (_view == null) _view = GetComponent<Camera>();
+        if (_view == null || !Turned || _baseSize <= 0f) { JumpTo(home.y); return; }
+        float size = Mathf.Clamp(_baseSize * START_ZOOM, Mathf.Min(MIN_SIZE, _baseSize), _baseSize);
+        _view.orthographicSize = size;
+        _keptZoom = size / _baseSize;
+        // 아래 조작 창만큼 카메라를 화면 아래로 내려 둔 것도 배율에 맞춰 줄인다.
+        _targetPosition.x = home.x + _baseX * _keptZoom;
+        _targetPosition.y = home.y;
+        ClampTarget();
+        transform.position = _targetPosition;
+        _currentVelocity = Vector3.zero;
+    }
 
     // 가장 넓게 볼 때 1, 확대할수록 0에 가까워진다.
     public static float ZoomedOut => Mathf.Clamp01((_keptZoom - 0.4f) / 0.6f);

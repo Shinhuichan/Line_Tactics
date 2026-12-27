@@ -182,6 +182,8 @@ public class TutorialUI : MonoBehaviour
         if (mark == "home") world = Practice.Home("Player")?.transform.position;
         else if (mark == "enemy") world = Practice.Home("Enemy")?.transform.position;
         else if (mark == "foe") world = t.FoeAt;
+        // 일꾼 배정: 먼저 대기 줄을 가리키고, 일꾼을 집으면 놓을 곳(본진)을 가리킨다.
+        else if (mark == "post" && SquadPanel.HoldingWorker) world = Practice.Home("Player")?.transform.position;
         else if (mark == "hold")
         {
             var home = Practice.Home("Player");
@@ -211,7 +213,7 @@ public class TutorialUI : MonoBehaviour
                 if (wanted != null && SpawnManager.I.GetUnitData(b.unitIndex) == wanted) return (RectTransform)b.transform;
             return null;
         }
-        string name = mark == "pop" ? "PopulationBox" : mark == "queue" ? "QueueBar" : mark == "squad" || mark == "post" ? "SquadPanel" :
+        string name = mark == "pop" ? "PopulationBox" : mark == "queue" ? "QueueBar" : mark == "squad" ? "SquadPanel" : mark == "post" ? "Reserve" :
                       mark == "advance" ? "Btn_Advance" : mark == "retreat" ? "Btn_Retreat" : mark == "lane" ? "LaneRow" :
                       mark == "work" ? "LtkRoadWork" : mark == "outpost" ? "Btn_Outpost" : mark == "upgrade" ? "Btn_Upgrade" : null;
         var found = name == null ? null : GameObject.Find(name);
