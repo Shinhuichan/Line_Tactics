@@ -10,18 +10,12 @@ using UnityEngine.SceneManagement;
 //   meta  : 판의 설정과 읽는 법      state : 3초마다의 자원, 병력, 거점, 모든 유닛
 //   spawn, death : 유닛이 나오고 죽은 때와 자리      order : 명령이 바뀐 때      note : 큰일(연구, 거점, 교전)
 //   end   : 승패와 합계
-// 모든 모드(유닛 실험실과 온라인 손님 포함, 다시 보기만 제외)에서 게임이 끝나거나 도중에 나가면 match_detail 폴더에 저장하고 최근 30판을 남긴다.
+// 모든 모드(유닛 실험실과 온라인 손님 포함, 다시 보기만 제외)에서 게임이 끝나거나 도중에 나가면 RecordUpload로 보낸다.
 public class MatchExport : MonoBehaviour
 {
     public const float EVERY = 3f;
     private const float CHECK = 0.5f;
-    private const int KEEP = 30;
-
-    public static string Folder => Path.Combine(Application.persistentDataPath, "match_detail");
-    public static string LastPath { get; private set; } // 이번 판을 저장한 파일
-    private static MatchExport current;
-    // 아직 끝나지 않아 파일로 남기지 않은 이번 판
-    public static string Ongoing => current != null && current.recording && !current.saved && current.log.Length > 0 ? current.log.ToString() : null;
+    private string mode = "solo"; // 시작할 때 정한다. 나갈 때는 설정이 이미 바뀌었을 수 있다.
 
     private readonly StringBuilder log = new StringBuilder();
     private readonly Dictionary<UnitController, int> ids = new Dictionary<UnitController, int>();
@@ -39,12 +33,11 @@ public class MatchExport : MonoBehaviour
 
     private static void OnLoaded(Scene scene, LoadSceneMode mode)
     {
-        LastPath = null;
         var go = new GameObject("[MatchExport]", typeof(MatchExport));
         SceneManager.MoveGameObjectToScene(go, scene);
     }
 
-    private void OnEnable() { current = this; UnitController.OnSpawned += Spawned; UnitController.OnDied += Died; }
+    private void OnEnable() { UnitController.OnSpawned += Spawned; UnitController.OnDied += Died; }
 
     private void OnDisable()
     {
@@ -73,6 +66,9 @@ public class MatchExport : MonoBehaviour
         noted = 0;
         nextState = nextCheck = now;
         var game = GameManager.I;
+        mode = Lab.Active ? "lab" : Versus.Active ? "online" : Arena.Enabled ? "watch" : Challenge.Active ? "challenge" : Practice.Active ? "practice" :
+               Modes.Active ? (Modes.Current == Modes.Kind.Daily ? "daily" : Modes.Current == Modes.Kind.Protect ? "protect" : "expedition") :
+               LaneMap.Team ? "team" : "solo";
         var line = Start("meta");
         line.Append(",\"when\":").Append(Text(DateTime.Now.ToString("yyyy-MM-dd HH:mm")))
             .Append(",\"map\":").Append(Text(LaneMap.Team ? "2v2" : "1v1"))
@@ -283,17 +279,7 @@ public class MatchExport : MonoBehaviour
             line.Append(']');
             End(line);
         }
-        try
-        {
-            Directory.CreateDirectory(Folder);
-            string path = Path.Combine(Folder, $"match_{DateTime.Now:yyyyMMdd_HHmmss}.jsonl");
-            File.WriteAllText(path, log.ToString());
-            LastPath = path;
-            var files = Directory.GetFiles(Folder, "match_*.jsonl");
-            Array.Sort(files, StringComparer.Ordinal);
-            for (int i = 0; i < files.Length - KEEP; i++) File.Delete(files[i]);
-        }
-        catch (Exception e) when (e is IOException || e is UnauthorizedAccessException) { Debug.LogWarning("상세 기록 저장 실패: " + e.Message); }
+        RecordUpload.Queue(mode, log.ToString());
         log.Length = 0;
     }
 

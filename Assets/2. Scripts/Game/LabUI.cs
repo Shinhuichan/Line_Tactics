@@ -151,18 +151,16 @@ public static class LabUI
         Ltk.Button(panel, x + 60f, 190f, 520f, 54f, batch > 1 ? "한 번에 5명씩 놓기" : "한 번에 1명씩 놓기", batch > 1 ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                    () => { batch = batch > 1 ? 1 : 5; Changed(); }, 24f);
         Ltk.Button(panel, x + 60f, 254f, 520f, 54f, "왼쪽 편성을 오른쪽에 복사", Ltk.Card, Ltk.Ink, () => { Mirror(); Changed("오른쪽에 복사했습니다"); }, 24f);
-        Ltk.Button(panel, x + 60f, 318f, 520f, 54f, "내보낸 파일에서 불러오기", Ltk.Card, Ltk.Ink,
-                   () => Changed(Lab.Import() ? "가장 최근 파일의 편성을 불러왔습니다" : "불러올 파일이 없습니다"), 24f);
-        Ltk.Text(panel, x, 388f, 640f, 34f, "편성 저장 5칸", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, x, 340f, 640f, 34f, "편성 저장 5칸", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         for (int i = 0; i < Lab.SLOTS; i++)
         {
             int slot = i;
             float left = x + 60f + i * 106f;
-            Ltk.Button(panel, left, 428f, 96f, 50f, $"{i + 1} 저장", Ltk.Card, Ltk.Ink, () => { Lab.Save(slot); Changed($"{slot + 1}번 칸에 저장했습니다"); }, 20f);
-            Ltk.Button(panel, left, 486f, 96f, 50f, "열기", Lab.Saved(i) ? Ltk.Gold : Ltk.Shade, Ltk.Ink,
+            Ltk.Button(panel, left, 390f, 96f, 50f, $"{i + 1} 저장", Ltk.Card, Ltk.Ink, () => { Lab.Save(slot); Changed($"{slot + 1}번 칸에 저장했습니다"); }, 20f);
+            Ltk.Button(panel, left, 448f, 96f, 50f, "열기", Lab.Saved(i) ? Ltk.Gold : Ltk.Shade, Ltk.Ink,
                        () => { if (Lab.Load(slot)) Changed($"{slot + 1}번 칸을 불러왔습니다"); }, 20f);
         }
-        Ltk.Text(panel, x, 556f, 640f, 70f, "놓은 칸을 누르면 빼고, 밖으로 끌면 그 종류를 모두 뺍니다.\n" + (TouchInput.Active ? "길게 누르면 5명씩 놓고 뺍니다." : "Shift를 누르거나 길게 누르면 5명씩 놓고 뺍니다."), 20f, Ltk.Purple, TextAlignmentOptions.Center);
+        Ltk.Text(panel, x, 540f, 640f, 70f, "놓은 칸을 누르면 빼고, 밖으로 끌면 그 종류를 모두 뺍니다.\n" + (TouchInput.Active ? "길게 누르면 5명씩 놓고 뺍니다." : "Shift를 누르거나 길게 누르면 5명씩 놓고 뺍니다."), 20f, Ltk.Purple, TextAlignmentOptions.Center);
     }
 
     private static readonly string[] Races = { "휴머닉", "데모닉", "엔젤릭" };
@@ -357,7 +355,6 @@ public static class LabResult
     private static Canvas canvas;
     private static RectTransform panel;
     private static Lab.Result shown;
-    private static string saved;
     private static int metric;
     private static bool dirty, replayable;
 
@@ -383,7 +380,7 @@ public static class LabResult
             panel = null;
             dirty = true;
         }
-        if (shown != Lab.Last) { shown = Lab.Last; saved = null; dirty = true; }
+        if (shown != Lab.Last) { shown = Lab.Last; dirty = true; }
         if (ready != replayable) { replayable = ready; dirty = true; }
         if (!dirty) return;
         dirty = false;
@@ -425,22 +422,11 @@ public static class LabResult
             Bars(r, 40f, 496f, bars, lines);
         }
 
-        if (saved != null) Ltk.Text(panel, 20f, height - 118f, WIDTH - 40f, 30f, saved, 20f, Ltk.Purple, TextAlignmentOptions.Center);
-        float top = height - 82f, step = 306f, left = (WIDTH - step * 5f + 16f) * 0.5f;
+        float top = height - 82f, step = 306f, left = (WIDTH - step * 4f + 16f) * 0.5f;
         Ltk.Button(panel, left, top, 290f, 62f, "다시 하기" + Hotkeys.Key("R"), Ltk.Gold, Ltk.Ink, () => Lab.Fight(), 26f);
         Ltk.Button(panel, left + step, top, 290f, 62f, "편성 고치기", Ltk.Card, Ltk.Ink, () => Lab.Compose(), 26f);
         Ltk.Button(panel, left + step * 2f, top, 290f, 62f, "다시 보기", replayable ? Ltk.Card : Ltk.Shade, Ltk.Ink, () => { if (replayable) Replay.Play(); }, 26f);
-        Ltk.Button(panel, left + step * 3f, top, 290f, 62f, "파일 내보내기", r != null ? Ltk.Card : Ltk.Shade, Ltk.Ink, () => Export(), 26f);
-        Ltk.Button(panel, left + step * 4f, top, 290f, 62f, "로비로" + Hotkeys.Key("L"), Ltk.Card, Ltk.Ink, () => GameHUD.BackToLobby(), 26f);
-    }
-
-    private static void Export()
-    {
-        if (shown == null) return;
-        string path = Lab.Export();
-        if (path != null) RecordExport.Run(); // 실험 결과를 포함한 모든 기록을 꺼낼 수 있는 폴더로
-        saved = path != null ? RecordExport.Message : "저장하지 못했습니다";
-        dirty = true;
+        Ltk.Button(panel, left + step * 3f, top, 290f, 62f, "로비로" + Hotkeys.Key("L"), Ltk.Card, Ltk.Ink, () => GameHUD.BackToLobby(), 26f);
     }
 
     private static void Segment(Vector2 a, Vector2 b, Color color)

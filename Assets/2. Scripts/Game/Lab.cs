@@ -456,53 +456,6 @@ public static class Lab
     public static bool Load(int slot) => Decode(PlayerPrefs.GetString("lt.lab.slot" + slot, ""));
     public static bool LoadLast() => Decode(PlayerPrefs.GetString("lt.lab.last", ""));
 
-    public static string Folder => Path.Combine(Application.persistentDataPath, "lab");
-
-    // 편성, 연구, 결과, 유닛별 기록을 글 파일로. 마지막의 SETUP 줄로 같은 편성을 다시 불러온다.
-    public static string Export()
-    {
-        var text = new StringBuilder("LINE TACTICS 유닛 실험실\n");
-        var r = Last;
-        if (r != null)
-            text.Append(r.winner < 0 ? "무승부" : Sides.Color(r.winner) + " 승리").Append($"  ·  {(int)r.seconds / 60:00}:{(int)r.seconds % 60:00}\n");
-        for (int side = 0; side < 2; side++)
-        {
-            text.Append($"\n[{Sides.Color(side)}] {Armies[side].units.Count}명, 철 {Cost(side, false)}, 기름 {Cost(side, true)}\n");
-            var upgrades = UpgradeManager.I;
-            if (upgrades != null && upgrades.allUpgrades != null)
-                foreach (var u in upgrades.allUpgrades)
-                    if (u != null && Armies[side].research.Contains(u.id)) text.Append("연구: ").Append(u.upgradeName).Append('\n');
-            if (r == null) continue;
-            text.Append($"남은 유닛 {r.left[side]}명 (철 {r.iron[side]}, 기름 {r.oil[side]})\n");
-            foreach (var row in r.rows[side])
-                text.Append($"  {DataOf(row.type)?.unitName ?? row.type.ToString()}: 배치 {row.placed}, 생존 {row.left}, 준 피해 {Mathf.RoundToInt(row.damage)}, 처치 {row.kills}\n");
-        }
-        text.Append("\nSETUP ").Append(Encode()).Append('\n');
-        try
-        {
-            Directory.CreateDirectory(Folder);
-            string path = Path.Combine(Folder, $"lab_{DateTime.Now:yyyyMMdd_HHmmss}.txt");
-            File.WriteAllText(path, text.ToString(), Encoding.UTF8);
-            return path;
-        }
-        catch (Exception e) when (e is IOException || e is UnauthorizedAccessException) { Debug.LogWarning("내보내지 못했습니다: " + e.Message); return null; }
-    }
-
-    // 가장 최근에 내보낸 파일의 편성을 불러온다.
-    public static bool Import()
-    {
-        try
-        {
-            if (!Directory.Exists(Folder)) return false;
-            var files = Directory.GetFiles(Folder, "lab_*.txt");
-            if (files.Length == 0) return false;
-            Array.Sort(files, StringComparer.Ordinal);
-            foreach (var line in File.ReadAllLines(files[files.Length - 1], Encoding.UTF8))
-                if (line.StartsWith("SETUP ")) return Decode(line.Substring(6));
-        }
-        catch (Exception e) when (e is IOException || e is UnauthorizedAccessException) { Debug.LogWarning("불러오지 못했습니다: " + e.Message); }
-        return false;
-    }
 }
 
 // 조용하면 빨리, 교전이 크면 느리게. 실험실 대전과 다시 보기가 쓴다.

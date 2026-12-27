@@ -244,6 +244,11 @@ public class LobbyUI : MonoBehaviour
         Ltk.Text(me, 0f, 132f, 140f, 36f, "프로필", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         Dock(1455f, "백과사전", MenuUI.ToggleCodex);
         Dock(1675f, "환경설정", MenuUI.ToggleSettings);
+        if (RecordUpload.Enabled) // 기록이 전송된다는 것을 알린다
+        {
+            var notice = Ltk.Box(root, 1440f, 30f, 450f, 76f, Ltk.Paper).transform;
+            Ltk.Text(notice, 10f, 6f, 430f, 64f, "플레이 기록은 게임 개선을 위해\n만든 사람에게 자동 전송됩니다.", 22f, Ltk.Ink, TextAlignmentOptions.Center);
+        }
     }
 
     private void Dock(float x, string name, UnityEngine.Events.UnityAction click) =>

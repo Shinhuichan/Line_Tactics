@@ -198,32 +198,4 @@ public static class StatsDatabase
         }
         return total;
     }
-
-    // 표 계산 프로그램에서 열 수 있게 CSV 세 개로 내보낸다(엑셀이 한글을 읽도록 BOM을 붙인다).
-    public static string Export()
-    {
-        var data = Load();
-        var races = new StringBuilder("종족,조작,판,승,패,획득 철,획득 기름,생산 병력,생산 일꾼,처치,손실 병력,손실 일꾼,가한 피해,지은 거점,잃은 거점,총 시간(초)\n");
-        var units = new StringBuilder("종족,조작,유닛,생산,사망,쓰러뜨린 상대\n");
-        var matches = new StringBuilder("날짜,난이도,시간(초),내 종족,내 조작,승패,내 처치,내 손실,적 종족,적 처치,적 손실\n");
-        foreach (var r in data.races)
-        {
-            races.AppendLine($"{r.race},{r.control},{r.games},{r.wins},{r.losses},{r.iron},{r.oil},{r.army},{r.workers},{r.kills},{r.lostArmy},{r.lostWorkers},{r.damage},{r.outpostsBuilt},{r.outpostsLost},{r.seconds}");
-            foreach (var u in r.units) units.AppendLine($"{r.race},{r.control},{u.name},{u.produced},{u.died},{u.defeated}");
-        }
-        foreach (var m in data.matches)
-            matches.AppendLine($"{m.when},{m.difficulty},{m.seconds},{m.mine.race},{m.mine.control},{(m.mine.won ? "승" : "패")},{m.mine.kills},{m.mine.lostArmy},{m.enemy.race},{m.enemy.kills},{m.enemy.lostArmy}");
-        try
-        {
-            var bom = new UTF8Encoding(true);
-            File.WriteAllText(Path.Combine(Folder, "db_races.csv"), races.ToString(), bom);
-            File.WriteAllText(Path.Combine(Folder, "db_units.csv"), units.ToString(), bom);
-            File.WriteAllText(Path.Combine(Folder, "db_matches.csv"), matches.ToString(), bom);
-            return Folder;
-        }
-        catch (Exception e) when (e is IOException || e is UnauthorizedAccessException)
-        {
-            return null; // 엑셀로 열어 둔 파일은 덮어쓸 수 없다.
-        }
-    }
 }

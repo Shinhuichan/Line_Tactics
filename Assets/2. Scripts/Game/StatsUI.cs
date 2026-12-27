@@ -62,14 +62,6 @@ public class StatsUI : MonoBehaviour
             }
         }
 
-        Ltk.Button(window, 30f, 798f, 240f, 46f, "CSV로 내보내기", Ltk.Card, Ltk.Ink, () =>
-        {
-            string folder = StatsDatabase.Export();
-            note = folder != null ? "저장한 곳: " + folder : "저장하지 못했습니다. 열어 둔 CSV 파일을 닫아 주세요.";
-            Show(canvas);
-        }, 22f);
-        Ltk.Button(window, 290f, 798f, 200f, 46f, "폴더 열기", Ltk.Card, Ltk.Ink,
-                   () => Application.OpenURL(new System.Uri(StatsDatabase.Folder).AbsoluteUri), 22f);
         if (tab == 3) // 업적 탭에서는 업적만 되돌린다
             Ltk.Button(window, 1110f, 798f, 260f, 46f, confirming ? "한 번 더 누르면 지움" : "업적 초기화", confirming ? Ltk.Red : Ltk.Shade,
                        confirming ? Ltk.Cream : Ltk.Ink, () =>
@@ -88,12 +80,6 @@ public class StatsUI : MonoBehaviour
         if (Replay.Available)
             Ltk.Button(window, 770f, 798f, 320f, 46f, $"지난 경기 다시 보기 ({(int)(Replay.Length / 60f)}:{(int)(Replay.Length % 60f):00})", Ltk.Card, Ltk.Ink,
                        () => { Close(); Replay.Play(); }, 22f);
-        Ltk.Button(window, 500f, 798f, 250f, 46f, "모든 기록 내보내기", Ltk.Gold, Ltk.Ink, () =>
-        {
-            RecordExport.Run();
-            note = RecordExport.Message;
-            Show(canvas);
-        }, 22f);
         // 안내 글은 아래 단추 줄과 겹치지 않게 그 밑의 한 줄에 둔다.
         if (note.Length > 0) Ltk.Text(window, 30f, 854f, 1340f, 34f, note, 20f, Ltk.Ink, TextAlignmentOptions.Center);
     }
