@@ -12,7 +12,7 @@ using UnityEngine.Networking;
 // 받는 주소는 Resources/record_upload.txt (깃에 올리지 않는다. 메뉴 LineTactics > 기록 전송 주소 설정).
 public class RecordUpload : MonoBehaviour
 {
-    // 모드의 규칙이 바뀌어 옛 기록을 버려야 하면 그 모드의 번호만 올린다. 드라이브의 그 모드 폴더만 비워진다.
+    // 모드의 규칙이 바뀌어 옛 기록을 버려야 하면 그 모드의 번호를 여기와 Code.gs의 VERSIONS에서 같이 올리고, 스크립트를 다시 배포한다.
     private static readonly Dictionary<string, int> Versions = new Dictionary<string, int>
     {
         { "solo", 1 }, { "team", 1 }, { "watch", 1 }, { "online", 1 }, { "challenge", 1 },
@@ -23,6 +23,7 @@ public class RecordUpload : MonoBehaviour
     public const string GAME_VERSION = "12-27";
 
     private const int WAITING = 200;      // 보내지 못한 것은 이만큼만 남긴다
+    private const int LIMIT = 900000;     // zip 하나의 크기. 드라이브 스크립트의 한도(약 1MB)보다 작게
     private const float RETRY = 120f;
 
     private static RecordUpload current;
@@ -70,18 +71,47 @@ public class RecordUpload : MonoBehaviour
                 PlayerPrefs.SetString("lt.device", device);
             }
             string path = Path.Combine(Folder, $"{mode}__{version}__{DateTime.Now:yyyyMMdd_HHmmss}_{device}.zip");
-            using (var stream = File.Create(path))
-            using (var zip = new ZipArchive(stream, ZipArchiveMode.Create))
+            string info = $"version {Application.version}\nbuild {Application.buildGUID}\ndevice {SystemInfo.deviceModel}\nos {SystemInfo.operatingSystem}\nscreen {Screen.width}x{Screen.height}\n";
+            var packed = Pack(log, info);
+            while (packed.Length > LIMIT) // 아주 긴 판은 버리지 않고 중간 상태를 절반씩 솎는다
             {
-                Add(zip, "match.jsonl", log);
-                Add(zip, "info.txt", $"version {Application.version}\nbuild {Application.buildGUID}\ndevice {SystemInfo.deviceModel}\nos {SystemInfo.operatingSystem}\nscreen {Screen.width}x{Screen.height}\n");
+                string thinned = Thin(log);
+                if (thinned.Length == log.Length) break;
+                log = thinned;
+                packed = Pack(log, info);
             }
+            File.WriteAllBytes(path, packed);
             var files = Directory.GetFiles(Folder, "*.zip");
             Array.Sort(files, (a, b) => File.GetLastWriteTimeUtc(a).CompareTo(File.GetLastWriteTimeUtc(b)));
             for (int i = 0; i < files.Length - WAITING; i++) File.Delete(files[i]);
         }
         catch (Exception e) when (e is IOException || e is UnauthorizedAccessException) { Debug.LogWarning("기록을 남기지 못했습니다: " + e.Message); }
         if (current != null) current.next = 0f;
+    }
+
+    private static byte[] Pack(string log, string info)
+    {
+        var bytes = new MemoryStream();
+        using (var zip = new ZipArchive(bytes, ZipArchiveMode.Create, true))
+        {
+            Add(zip, "match.jsonl", log);
+            Add(zip, "info.txt", info);
+        }
+        return bytes.ToArray();
+    }
+
+    // state 줄을 하나 걸러 뺀다. 설정, 생산, 죽음, 명령, 결과 줄은 그대로 둔다.
+    private static string Thin(string log)
+    {
+        var kept = new StringBuilder(log.Length);
+        bool drop = false;
+        foreach (var line in log.Split('\n'))
+        {
+            if (line.Length == 0) continue;
+            if (line.StartsWith("{\"k\":\"state\"", StringComparison.Ordinal) && (drop = !drop)) continue;
+            kept.Append(line).Append('\n');
+        }
+        return kept.ToString();
     }
 
     private static void Add(ZipArchive zip, string name, string text)
@@ -116,6 +146,7 @@ public class RecordUpload : MonoBehaviour
             request.timeout = 60;
             yield return request.SendWebRequest();
             string answer = request.result == UnityWebRequest.Result.Success ? request.downloadHandler.text : "";
+            if (answer.StartsWith("hold")) continue; // 스크립트를 다시 배포하기 전까지 이 모드만 남겨 둔다
             if (!answer.StartsWith("ok") && !answer.StartsWith("reject")) break; // 다음에 다시
             try { File.Delete(path); }
             catch (Exception e) when (e is IOException || e is UnauthorizedAccessException) { Debug.LogWarning(e.Message); }
