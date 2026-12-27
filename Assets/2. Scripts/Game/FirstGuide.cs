@@ -12,7 +12,7 @@ public static class FirstGuide
     // 그린 높이를 돌려준다. 알림은 그만큼 아래에서 시작한다.
     public static float Draw(float width, float top)
     {
-        var plain = new GUIStyle(GUI.skin.label) { wordWrap = true };
+        var plain = GuiStyles.From(GUI.skin.label, (s, _) => s.wordWrap = true);
         string course = Challenge.Line;
         if (course == null) return 0f;
         float tall = Mathf.Max(40f, plain.CalcHeight(new GUIContent(course), 700f) + 10f);

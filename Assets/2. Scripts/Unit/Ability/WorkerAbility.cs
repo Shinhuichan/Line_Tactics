@@ -156,14 +156,19 @@ public class WorkerAbility : UnitAbility
         }
     }
 
+    // 일꾼 목록. 화면을 그릴 때마다 전체를 다시 찾지 않으려고 둔다.
+    public static readonly System.Collections.Generic.List<WorkerAbility> All = new System.Collections.Generic.List<WorkerAbility>();
+
     void OnEnable()
     {
+        All.Add(this);
         if (UpgradeManager.I != null)
             UpgradeManager.I.OnUpgradeCompleted += OnWorkerUpgradeHandler;
     }
 
     void OnDisable()
     {
+        All.Remove(this);
         if (UpgradeManager.I != null)
             UpgradeManager.I.OnUpgradeCompleted -= OnWorkerUpgradeHandler;
     }

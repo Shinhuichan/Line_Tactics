@@ -42,6 +42,9 @@ public class UILayout : MonoBehaviour
     public static Font HudFont { get; private set; } // IMGUI 화면도 같은 글꼴을 쓴다
     public static TMP_FontAsset TmpFont { get; private set; }
     private readonly HashSet<TMP_Text> styled = new HashSet<TMP_Text>();
+    private Canvas[] canvases;
+    private float canvasesAt;
+    private readonly List<TextMeshProUGUI> found = new List<TextMeshProUGUI>(), texts = new List<TextMeshProUGUI>();
     private readonly List<QueueSlot> queue = new List<QueueSlot>();
     private Image timeBack; // 첫 칸의 남은 시간 바탕
     private TextMeshProUGUI population;
@@ -927,7 +930,20 @@ public class UILayout : MonoBehaviour
     // 화면의 모든 글자를 같은 글꼴, 세 가지 크기로 맞추고 칸을 넘치면 줄인다.
     private void StyleTexts()
     {
-        foreach (var text in FindObjectsByType<TextMeshProUGUI>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+        // 글자를 화면 전체에서 찾으면 0.2초마다 목록이 새로 만들어진다. 캔버스는 1초마다 찾고, 그 안만 같은 목록으로 훑는다.
+        if (Time.unscaledTime >= canvasesAt)
+        {
+            canvasesAt = Time.unscaledTime + 1f;
+            canvases = FindObjectsByType<Canvas>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+        }
+        texts.Clear();
+        foreach (var canvas in canvases)
+        {
+            if (canvas == null || canvas.renderMode == RenderMode.WorldSpace) continue;
+            canvas.GetComponentsInChildren(true, found);
+            texts.AddRange(found);
+        }
+        foreach (var text in texts)
         {
             if (styled.Contains(text)) continue;
             styled.Add(text);

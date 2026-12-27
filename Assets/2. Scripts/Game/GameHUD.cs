@@ -639,7 +639,7 @@ public class GameHUD : MonoBehaviour
         {
             int idle = 0;
             float? where = null;
-            foreach (var w in FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None))
+            foreach (var w in WorkerAbility.All)
                 if (w.CompareTag("Player") && w.currentState == WorkerState.Idle) { idle++; where = w.transform.position.y; }
             if (idle > 0) { AddAlert($"쉬고 있는 일꾼이 {idle}명 있습니다 (눌러서 이동)", where); idleCooldown = 30f; }
         }
@@ -757,7 +757,7 @@ public class GameHUD : MonoBehaviour
         GUI.Label(new Rect(left + 470f, y, 200f, 30f), "마지막으로 본 때");
         y += 34f;
         if (rows == 0) { GUI.Label(new Rect(left + 16f, y, 500f, 30f), $"아직 본 {Sides.Color(1)} 병력이 없습니다"); y += ROW; }
-        var line = new GUIStyle(GUI.skin.button) { alignment = TextAnchor.MiddleLeft };
+        var line = GuiStyles.From(GUI.skin.button, (s, _) => s.alignment = TextAnchor.MiddleLeft);
         var seen = new List<Scouting.Entry>(Scouting.Seen);
         seen.Sort((p, q) => q.last.CompareTo(p.last)); // 방금 본 것부터
         for (int i = 0; i < rows; i++, y += ROW)
@@ -778,7 +778,7 @@ public class GameHUD : MonoBehaviour
         }
         if (air)
         {
-            var wrap = new GUIStyle(GUI.skin.label) { wordWrap = true, fontSize = 18 };
+            var wrap = GuiStyles.From(GUI.skin.label, (s, _) => { s.wordWrap = true; s.fontSize = 18; });
             GUI.Label(new Rect(left + 16f, y, W - 32f, 58f), "비행 적을 공격할 수 있는 내 병사: " + Scouting.AntiAir(GameManager.I.playerRace), wrap);
         }
     }
@@ -927,7 +927,7 @@ public class GameHUD : MonoBehaviour
         if (sheltered > 0) text.Append($"\n평균 체력 {Mathf.RoundToInt(100f * health / sheltered)}%").Append(ailing > 0 ? $" · 상태 이상 {ailing}명" : "");
         if (guards > 0) text.Append($"\n수비병 {guards}명");
 
-        var style = new GUIStyle(GUI.skin.box) { fontSize = 18, alignment = TextAnchor.UpperLeft, wordWrap = false, padding = new RectOffset(12, 12, 8, 8) };
+        var style = GuiStyles.From(GUI.skin.box, (s, _) => { s.fontSize = 18; s.alignment = TextAnchor.UpperLeft; s.wordWrap = false; s.padding = new RectOffset(12, 12, 8, 8); });
         var content = new GUIContent(text.ToString());
         Vector2 size = style.CalcSize(content);
         float tall = ScreenFit.Safe.height / scale;
@@ -1230,7 +1230,7 @@ public class GameHUD : MonoBehaviour
         HudBlock.Add(area);
         GUI.Box(area, "");
         GUI.Box(area, "");
-        GUI.Label(new Rect(left + 10f, 432f, W - 20f, 40f), words, new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontSize = 22 });
+        GUI.Label(new Rect(left + 10f, 432f, W - 20f, 40f), words, GuiStyles.From(GUI.skin.label, (s, _) => { s.alignment = TextAnchor.MiddleCenter; s.fontSize = 22; }));
         if (!button) return;
         if (!HudBlock.Button(new Rect(left + W * 0.5f - 130f, 482f, 260f, 50f), Versus.Voided ? "로비로" : TouchInput.Active ? "계속하기" : "계속하기 (Space)")) return;
         if (Versus.Voided) Versus.Quit(); else TimeManager.I.TogglePause();
@@ -1294,7 +1294,7 @@ public class GameHUD : MonoBehaviour
             press.Use();
         }
         GUI.Label(new Rect(box.x, box.y + 1f, box.width, 30f), $"다시 보기  {Clock(Replay.At)} / {Clock(Replay.Length)}",
-                  new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter });
+                  GuiStyles.From(GUI.skin.label, (s, _) => s.alignment = TextAnchor.MiddleCenter));
     }
 
     private static bool AutoPause
@@ -1340,7 +1340,7 @@ public class GameHUD : MonoBehaviour
     }
 
     // 낮은 한 줄 상자: 상자 그림의 위아래 여백 때문에 글자가 잘리지 않게 여백 없이 가운데에 쓴다.
-    private static GUIStyle OneLine => new GUIStyle(GUI.skin.box) { padding = new RectOffset(8, 8, 0, 0), alignment = TextAnchor.MiddleCenter, wordWrap = false };
+    private static GUIStyle OneLine => GuiStyles.From(GUI.skin.box, (s, _) => { s.padding = new RectOffset(8, 8, 0, 0); s.alignment = TextAnchor.MiddleCenter; s.wordWrap = false; });
 
     // 지난 알림. 누르면 그곳을 본다.
     private void DrawHistory(float left, float top, float w)
@@ -1349,7 +1349,7 @@ public class GameHUD : MonoBehaviour
         HudBlock.Add(new Rect(left - 12f, top, w + 24f, 40f + history.Count * 40f));
         GUI.Box(new Rect(left - 12f, top, w + 24f, 40f + history.Count * 40f), "");
         GUI.Label(new Rect(left, top + 6f, w, 30f), "지난 알림 (누르면 그곳 보기)");
-        var line = new GUIStyle(GUI.skin.button) { alignment = TextAnchor.MiddleLeft, fontSize = 18, wordWrap = false, clipping = TextClipping.Clip };
+        var line = GuiStyles.From(GUI.skin.button, (s, _) => { s.alignment = TextAnchor.MiddleLeft; s.fontSize = 18; s.wordWrap = false; s.clipping = TextClipping.Clip; });
         float y = top + 36f;
         for (int i = history.Count - 1; i >= 0; i--, y += 40f)
             if (HudBlock.Button(new Rect(left, y, w, 36f), history[i].text, line) && history[i].hasPlace) LookAt(history[i].y, history[i].x);
@@ -1438,9 +1438,9 @@ public class GameHUD : MonoBehaviour
             if (Time.unscaledTime - alert.time > 6f || older-- > 0) continue;
             // 글자가 잘리지 않게 길이에 맞춰 넓히고, 화면보다 길면 두 줄로 접는다.
             float screen = ScreenFit.Safe.width / scale;
-            var style = new GUIStyle(GUI.skin.button) { wordWrap = true };
+            var style = GuiStyles.From(GUI.skin.button, (s, _) => s.wordWrap = true);
             var content = new GUIContent(alert.text);
-            float wide = new GUIStyle(style) { wordWrap = false }.CalcSize(content).x + 32f;
+            float wide = GuiStyles.From(style, (s, _) => s.wordWrap = false).CalcSize(content).x + 32f;
             float w = Mathf.Min(screen - 40f, Mathf.Max(600f, wide));
             float h = Mathf.Max(36f, style.CalcHeight(content, w) + 6f);
             if (HudBlock.Button(new Rect((screen - w) * 0.5f, y, w, h), content, style))
@@ -1488,7 +1488,7 @@ public class GameHUD : MonoBehaviour
             "근접 유닛은 공중 유닛을 공격할 수 없습니다.\n" +
             $"감시탑: Shift+{Hotkeys.Name(Hotkeys.Act.Tower)} 모든 분대, Alt+{Hotkeys.Name(Hotkeys.Act.Tower)} 보기, 탑 누르기로도 보냄\n" +
             $"O 정찰 수첩   Shift+F5~F8 화면 저장, F5~F8 이동\nShift+분대 칸: 대기 병력 전부 편성   교전 방식 {Hotkeys.Name(Hotkeys.Act.Stance)}: 자동, 집중, 분산   병력이 가 있는 빈 자리에는 거점 짓기 단추가 뜸";
-        var sheet = new GUIStyle(GUI.skin.box) { wordWrap = true, fontSize = 18 };
+        var sheet = GuiStyles.From(GUI.skin.box, (s, _) => { s.wordWrap = true; s.fontSize = 18; });
         float tall = sheet.CalcHeight(new GUIContent(help), 720f) + 12f;
         float top = Mathf.Max(8f, (ScreenFit.Safe.height / scale - tall - 60f) * 0.5f);
         HudBlock.Add(new Rect((width - 720f) * 0.5f, top, 720f, tall));
@@ -1496,13 +1496,16 @@ public class GameHUD : MonoBehaviour
 
     }
 
+    private static readonly GUIContent measured = new GUIContent();
+
     // 글이 칸보다 길면 들어갈 때까지 글자를 줄인다.
     private static GUIStyle Fit(GUIStyle style, string text, float width)
     {
-        var fitted = new GUIStyle(style);
-        if (fitted.fontSize <= 0) fitted.fontSize = GUI.skin.label.fontSize;
-        while (fitted.fontSize > 14 && fitted.CalcSize(new GUIContent(text)).x > width) fitted.fontSize--;
-        return fitted;
+        var probe = GuiStyles.From(style, (s, _) => { }); // 재어 보는 데만 쓴다
+        int size = style.fontSize > 0 ? style.fontSize : GUI.skin.label.fontSize;
+        measured.text = text;
+        for (probe.fontSize = size; size > 14 && probe.CalcSize(measured).x > width; probe.fontSize = size) size--;
+        return GuiStyles.From(style, (s, fit) => s.fontSize = fit, size);
     }
 
     private void DrawResult(float width)
@@ -1519,9 +1522,9 @@ public class GameHUD : MonoBehaviour
         GUI.Box(box, "");
         GUI.Box(box, ""); // 뒤의 전장이 비치지 않게 겹쳐 그린다
 
-        var title = new GUIStyle(GUI.skin.label) { fontSize = 30, alignment = TextAnchor.MiddleCenter };
-        var head = new GUIStyle(GUI.skin.label) { fontSize = 22, alignment = TextAnchor.MiddleCenter };
-        var cell = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
+        var title = GuiStyles.From(GUI.skin.label, (s, _) => { s.fontSize = 30; s.alignment = TextAnchor.MiddleCenter; });
+        var head = GuiStyles.From(GUI.skin.label, (s, _) => { s.fontSize = 22; s.alignment = TextAnchor.MiddleCenter; });
+        var cell = GuiStyles.From(GUI.skin.label, (s, _) => s.alignment = TextAnchor.MiddleCenter);
         string mirror = GameManager.I.playerRace == GameManager.I.enemyRace ? "   [미러전]" : "";
         string headline = watched ? Sides.Team(win ? 0 : 1) + " 승리" : win ? $"승리: {Sides.Team(1)} 본진을 파괴했습니다" : $"패배: {Sides.Team(0)} 본진이 파괴되었습니다";
         if (SurrenderCare.Who != null && !Versus.Active)
@@ -1542,7 +1545,7 @@ public class GameHUD : MonoBehaviour
         GUI.Label(new Rect(box.x + 12f, box.y + (extra.Length > 0 ? 6f : 10f), inner, 40f), main, Fit(title, main, inner));
         if (extra.Length > 0)
         {
-            var small = new GUIStyle(cell) { fontSize = 18 };
+            var small = GuiStyles.From(cell, (s, _) => s.fontSize = 18);
             GUI.Label(new Rect(box.x + 12f, box.y + 40f, inner, 24f), extra, Fit(small, extra, inner));
         }
         GUI.Label(new Rect(box.x, box.y + (extra.Length > 0 ? 62f : 52f), box.width, extra.Length > 0 ? 26f : 30f), $"경기 시간  {(int)(playTime / 60f):00}:{(int)(playTime % 60f):00}   |   {Career()}", cell);
@@ -1687,7 +1690,7 @@ public class GameHUD : MonoBehaviour
         if (!resultGraphs.TryGetValue(key, out var graph)) resultGraphs[key] = graph = new PowerGraph(w, h, output);
         graph.Refresh();
         GUI.DrawTexture(plot, graph.Picture);
-        var tick = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleRight, fontSize = 17 };
+        var tick = GuiStyles.From(GUI.skin.label, (s, _) => { s.alignment = TextAnchor.MiddleRight; s.fontSize = 17; });
         for (int i = 0; i <= 4; i++)
             GUI.Label(new Rect(box.x + 6f, plot.yMax - PowerGraph.TickHeight(h, i) - 13f, 78f, 26f), $"{graph.Top * i / 4f:0}", tick);
         for (int i = 0; i <= 4; i++)
@@ -1703,7 +1706,7 @@ public class GameHUD : MonoBehaviour
         GUI.DrawTexture(new Rect(line - 1f, plot.y, 2f, plot.height), Texture2D.whiteTexture);
         var note = new Rect(line + 440f > plot.xMax ? line - 438f : line + 8f, plot.y + 6f, 430f, 32f);
         GUI.Box(note, GUIContent.none);
-        var words = new GUIStyle(GUI.skin.label) { richText = true, fontSize = 18, alignment = TextAnchor.MiddleLeft };
+        var words = GuiStyles.From(GUI.skin.label, (s, _) => { s.richText = true; s.fontSize = 18; s.alignment = TextAnchor.MiddleLeft; });
         words.normal.textColor = Color.white;
         GUI.Label(new Rect(note.x + 8f, note.y, note.width - 12f, note.height), graph.Read(at), words);
     }
@@ -1715,8 +1718,8 @@ public class GameHUD : MonoBehaviour
         if (HudBlock.Button(new Rect(box.xMax - 150f, box.y + 120f, 130f, 34f), timelineBrief ? "모두 보기" : "연구 빼기")) { timelineBrief = !timelineBrief; timelineScroll = Vector2.zero; }
         if (timelineBrief) list = list.FindAll(m => !m.text.StartsWith("연구:"));
         var area = new Rect(box.x + 20f, box.y + 158f, box.width - 40f, 538f);
-        var time = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter };
-        var text = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontSize = 18, clipping = TextClipping.Clip };
+        var time = GuiStyles.From(GUI.skin.label, (s, _) => s.alignment = TextAnchor.MiddleCenter);
+        var text = GuiStyles.From(GUI.skin.label, (s, _) => { s.alignment = TextAnchor.MiddleCenter; s.fontSize = 18; s.clipping = TextClipping.Clip; });
         bool tape = !Versus.Active && Replay.Available || Replay.Playing; // 그때부터 다시 볼 수 있다
         if (list.Count == 0) { GUI.Label(new Rect(area.x, area.y + 40f, area.width, 30f), "남길 만한 일이 없었습니다", time); return; }
         int fights = 0;
@@ -1870,9 +1873,10 @@ public class GameHUD : MonoBehaviour
 
     private static GUIStyle Tinted(GUIStyle style, Color color)
     {
-        var made = new GUIStyle(style);
-        made.normal.textColor = made.hover.textColor = color;
-        return made;
+        Color32 c = color;
+        return GuiStyles.From(style, (made, rgba) =>
+            made.normal.textColor = made.hover.textColor = new Color32((byte)(rgba >> 24), (byte)(rgba >> 16), (byte)(rgba >> 8), (byte)rgba),
+            c.r << 24 | c.g << 16 | c.b << 8 | c.a);
     }
 
     private static string RaceName(UnitRace race) =>

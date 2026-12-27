@@ -210,7 +210,7 @@ public static class MiniMap
         DrawViewFrame();
 
         // 분대 번호: 분대가 모여 있는 가운데에 적는다.
-        var number = new GUIStyle(GUI.skin.label) { fontSize = 20, fontStyle = FontStyle.Bold, alignment = TextAnchor.MiddleCenter };
+        var number = GuiStyles.From(GUI.skin.label, (s, _) => { s.fontSize = 20; s.fontStyle = FontStyle.Bold; s.alignment = TextAnchor.MiddleCenter; });
         for (int s = 0; s < ArmySquads.COUNT && !Spectator.Active; s++)
         {
             Vector3 sum = Vector3.zero;
