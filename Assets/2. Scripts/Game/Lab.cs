@@ -251,7 +251,7 @@ public static class Lab
         return rank != 0 ? rank : a.CompareTo(b);
     }
 
-    // 놓은 순서와 상관없이, 상대를 마주 보고 앞줄부터 가지런히 세운다.
+    // 놓은 순서와 상관없이, 상대를 마주 보고 앞줄부터 좌우 대칭으로 가지런히 세운다.
     private static void Arrange(int side)
     {
         const int WIDE = 9;          // 옆으로 서는 인원
@@ -266,6 +266,7 @@ public static class Lab
         {
             int group = Rank(units[start].type);
             for (end = start + 1; end < units.Count && Rank(units[end].type) == group; end++) { }
+            Balance(units, start, end, WIDE);
             for (int i = start; i < end; i++)
             {
                 int inColumn = Mathf.Min(WIDE, end - start - (i - start) / WIDE * WIDE);
@@ -286,6 +287,64 @@ public static class Lab
             p.x = forward * (total * squeeze * 0.5f - depth) / PLACE;
             p.y = lateral[i] / PLACE;
             units[i] = p;
+        }
+    }
+
+    // 한 줄(등급)의 종류를 열마다 가운데에서 좌우로 짝지어 놓는다. 짝이 없는 홀수는 가운데에 둔다.
+    // 열 안의 자리는 위의 Arrange와 같이 번호 순서대로 한쪽 끝에서 다른 쪽 끝이다.
+    private static void Balance(List<Place> units, int start, int end, int wide)
+    {
+        var pairs = new List<UnitType>();
+        var singles = new List<UnitType>();
+        for (int i = start, next; i < end; i = next)
+        {
+            var type = units[i].type;
+            for (next = i + 1; next < end && units[next].type == type; next++) { }
+            for (int k = 0; k < (next - i) / 2; k++) pairs.Add(type);
+            if ((next - i) % 2 == 1) singles.Add(type);
+        }
+        UnitType Single()
+        {
+            var type = singles[0];
+            singles.RemoveAt(0);
+            return type;
+        }
+        for (int first = start; first < end; first += wide)
+        {
+            int n = Mathf.Min(wide, end - first);
+            void Set(int slot, UnitType type)
+            {
+                var p = units[first + slot];
+                p.type = type;
+                units[first + slot] = p;
+            }
+            if (n % 2 == 1)
+            {
+                if (singles.Count == 0) // 짝 하나를 나눠 가운데에 놓고, 남은 하나는 뒤에서 쓴다
+                {
+                    var split = pairs[pairs.Count - 1];
+                    pairs.RemoveAt(pairs.Count - 1);
+                    singles.Add(split);
+                    singles.Add(split);
+                }
+                Set(n / 2, Single());
+            }
+            for (int j = 0; j < n / 2; j++)
+            {
+                UnitType one, other;
+                if (pairs.Count > 0)
+                {
+                    one = other = pairs[0];
+                    pairs.RemoveAt(0);
+                }
+                else
+                {
+                    one = Single();
+                    other = Single();
+                }
+                Set(n / 2 - 1 - j, one);
+                Set(n - n / 2 + j, other);
+            }
         }
     }
 
