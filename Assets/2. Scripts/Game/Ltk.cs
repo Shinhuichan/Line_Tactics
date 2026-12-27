@@ -132,6 +132,7 @@ public static class Ltk
     {
         var image = Box(parent, x, y, width, height, color);
         var button = image.gameObject.AddComponent<Button>();
+        image.gameObject.AddComponent<TouchReach>();
         if (click != null) button.onClick.AddListener(click);
         if (label.Length > 0) Text(image.transform, 8f, 2f, width - 16f, height - 4f, label, size, textColor, TextAlignmentOptions.Center);
         return button;

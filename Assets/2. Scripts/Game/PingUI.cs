@@ -32,14 +32,14 @@ public static class PingUI
         GUI.color = colors[kind];
         GUI.DrawTexture(rect, Texture2D.whiteTexture);
         GUI.color = old;
-        var sign = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontStyle = FontStyle.Bold, fontSize = Mathf.RoundToInt(rect.height * 0.7f) };
-        sign.normal.textColor = Color.black;
+        var sign = GuiStyles.From(GUI.skin.label, (s, size) => { s.alignment = TextAnchor.MiddleCenter; s.fontStyle = FontStyle.Bold; s.fontSize = size; s.normal.textColor = Color.black; },
+                                  Mathf.RoundToInt(rect.height * 0.7f));
         GUI.Label(rect, signs[kind], sign);
     }
 
     private static void Words(Rect rect, string text, Color color)
     {
-        var style = new GUIStyle(GUI.skin.label) { alignment = TextAnchor.MiddleCenter, fontStyle = FontStyle.Bold, fontSize = 22 };
+        var style = GuiStyles.From(GUI.skin.label, (s, _) => { s.alignment = TextAnchor.MiddleCenter; s.fontStyle = FontStyle.Bold; s.fontSize = 22; });
         style.normal.textColor = Color.black;
         GUI.Label(new Rect(rect.x + 2f, rect.y + 2f, rect.width, rect.height), text, style);
         style.normal.textColor = color;

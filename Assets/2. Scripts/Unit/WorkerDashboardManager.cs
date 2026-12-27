@@ -64,10 +64,9 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
     List<BaseController> GetConstructedPlayerBases()
     {
         List<BaseController> list = new List<BaseController>();
-        BaseController[] bases = FindObjectsByType<BaseController>(FindObjectsSortMode.None);
-        foreach (var b in bases)
+        foreach (var b in BaseController.activeBases)
         {
-            if (b.CompareTag("Player") && b.isConstructed && !WorkerOrders.Closed(b))
+            if (b != null && b.gameObject.activeInHierarchy && b.CompareTag("Player") && b.isConstructed && !WorkerOrders.Closed(b))
             {
                 list.Add(b);
             }
@@ -136,9 +135,7 @@ public class WorkerDashboardManager : SingletonBehaviour<WorkerDashboardManager>
         if (totalIdleText == null) return;
 
         int idleCount = 0;
-        WorkerAbility[] allWorkers = FindObjectsByType<WorkerAbility>(FindObjectsSortMode.None);
-        
-        foreach (var w in allWorkers)
+        foreach (var w in WorkerAbility.All)
         {
             if (!w.CompareTag("Player") || w.IsMate) continue;
             
