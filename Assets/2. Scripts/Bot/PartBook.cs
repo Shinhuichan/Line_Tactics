@@ -647,7 +647,7 @@ public static class PartBook
             new[] { "꺼지지 않는 빛", "따뜻한 고치" }, new[] { UnitType.Seraph },
             34, 5f, new[] { 750 }, 1, 1, 840, 2,
             new[] { 4.4f, -1.2f, -1.0f }),
-        new Part(2, 2, "광휘포 파성", "공성",
+        new Part(2, 2, "천벌포 파성", "공성",
             new[] { UnitType.Luminar, UnitType.Radiant, UnitType.Bulwark },
             new[] { "수정 조준경", "성벽 균열" }, new[] { UnitType.Luminar },
             32, 5f, new[] { 750 }, 2, 2, 840, 2,
