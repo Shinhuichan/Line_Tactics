@@ -48,7 +48,7 @@ public static class Angelic
         Units.Find(u => u.type == UnitType.Ark).isMechanical = true;
         Wing = Make("빛날개", UnitType.ArkWing, 100, 0, 9, 1.0f, 5f, 0, 2.5f, 0, 0, true, true, "방주를 따라다니며 따로 공격합니다.");
         Wing.isMechanical = true;
-        Sentinel = Make("성소 파수꾼", UnitType.Sentinel, 150, 100, 30, 1.2f, 9f, 10, 0f, 225, 0, true, false, "거점을 지키는 원거리 수비병입니다. 살 때마다 비싸집니다.");
+        Sentinel = Make("수비 광휘병", UnitType.Sentinel, 150, 100, 20, 0.8f, 9f, 10, 0f, 250, 40, true, false, "거점을 지키는 수비병입니다. 같은 적을 오래 비출수록 광선이 강해집니다. 살 때마다 비싸집니다.");
     }
 
     private static UnitData Building(UnitData like, string name, string about, float hp, float shield, string profile)
