@@ -14,6 +14,10 @@ public static class GameRules
     public static float BuildSeconds(UnitType type) => Practice.Active ? LESSON_SECONDS
         : BaseSeconds(type) * (UnitKinds.IsWorker(type) ? 1f : Challenge.BuildScale);
 
+    // 연구(병참, 피의 계약)와 도전 보정을 모두 거친 뒤에도 생산은 5초보다 빨라지지 않는다. 즉시 생산(0초)과 튜토리얼은 그대로.
+    public const float MIN_BUILD_SECONDS = 5f;
+    public static float FloorBuild(float seconds) => seconds <= 0f || Practice.Active ? seconds : Mathf.Max(MIN_BUILD_SECONDS, seconds);
+
     // 튜토리얼에서만: 기다리지 않도록 생산·연구·건설을 빠르게 한다.
     public const float LESSON_SECONDS = 1.5f, LESSON_RESEARCH_SECONDS = 3f, LESSON_BUILD_SPEED = 5f;
 
@@ -21,42 +25,42 @@ public static class GameRules
     {
         switch (type)
         {
-            case UnitType.Worker: return 8f;
-            case UnitType.AngelServant: return 10f;
-            case UnitType.Warden: return 16f;
-            case UnitType.Radiant: return 17f;
-            case UnitType.Phantom: return 18f;
-            case UnitType.Choir: return 20f;
-            case UnitType.Guardian: return 21f;
-            case UnitType.Bulwark: return 22f;
-            case UnitType.SkyBlade: return 25f;
-            case UnitType.Ark: return 28f;
-            case UnitType.Seraph: return 30f;
-            case UnitType.Arbiter: return 20f;
-            case UnitType.Luminar: return 24f;
+            case UnitType.Worker: return 6f;
+            case UnitType.AngelServant:
             case UnitType.Swordsman:
             case UnitType.Spearman:
-            case UnitType.Archer: return 10f;
+            case UnitType.Archer:
             case UnitType.Assassin:
             case UnitType.Healer:
-            case UnitType.FlagBearer: return 11f;
-            case UnitType.Shielder: return 12f;
+            case UnitType.FlagBearer: return 8f;
+            case UnitType.Shielder: return 9f;
             case UnitType.Cavalry:
-            case UnitType.Mage: return 13f;
-            case UnitType.Balloon: return 14f;
-            case UnitType.Ballista: return 18f;
+            case UnitType.Mage: return 10f;
+            case UnitType.Balloon: return 11f;
+            case UnitType.Ballista: return 14f;
             case UnitType.Skirmisher:
             case UnitType.Bomber:
-            case UnitType.Harpooner: return 6f;
-            case UnitType.Trumpeter: return 6f;
-            case UnitType.Slave: return 8f;
-            case UnitType.Gluttony: return 15f;
-            case UnitType.Corpse: return 16f;
+            case UnitType.Harpooner:
+            case UnitType.Trumpeter: return 5f;
+            case UnitType.Slave: return 6f;
+            case UnitType.Gluttony: return 11f;
+            case UnitType.Corpse: return 12f;
             case UnitType.Gargoyle:
-            case UnitType.Succubus: return 18f;
-            case UnitType.Necromancer: return 22f;
-            case UnitType.Medusa: return 24f;
-            case UnitType.Giant: return 30f;
+            case UnitType.Succubus: return 14f;
+            case UnitType.Necromancer: return 17f;
+            case UnitType.Medusa: return 18f;
+            case UnitType.Giant: return 23f;
+            case UnitType.Warden: return 12f;
+            case UnitType.Radiant: return 13f;
+            case UnitType.Phantom: return 14f;
+            case UnitType.Choir:
+            case UnitType.Arbiter: return 15f;
+            case UnitType.Guardian: return 16f;
+            case UnitType.Bulwark: return 17f;
+            case UnitType.Luminar: return 18f;
+            case UnitType.SkyBlade: return 19f;
+            case UnitType.Ark: return 21f;
+            case UnitType.Seraph: return 23f;
             default: return 0f; // 성채 유닛과 소환물은 즉시
         }
     }

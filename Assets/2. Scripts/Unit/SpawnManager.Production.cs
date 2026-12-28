@@ -112,6 +112,7 @@ public partial class SpawnManager
         if (isPlayer) seconds *= Expedition.BuildScale(data);
         if (UnitController.Researched("LOGISTICS", teamTag)) seconds *= 0.85f;
         if (UnitController.Researched("BLOOD_PACT", teamTag)) seconds *= 0.75f;
+        seconds = GameRules.FloorBuild(seconds);
         orders.Add(new Order { data = data, total = seconds, remaining = seconds, iron = data.ironCost, oil = data.oilCost });
         if (Versus.Human(teamTag)) Versus.Cue(teamTag, Signals.Kind.Queue, Vector3.zero);
         return true;

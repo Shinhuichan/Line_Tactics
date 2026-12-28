@@ -176,7 +176,7 @@ public class UpgradeManager : SingletonBehaviour<UpgradeManager>
     private bool IsTarget(UpgradeData data, UnitType type)
     {
         if (data.targetType == UpgradeTargetType.AllUnits) return true;
-        if (data.targetType == UpgradeTargetType.SpecificUnit && data.specificUnit == type) return true;
+        if (data.targetType == UpgradeTargetType.SpecificUnit && data.specificUnit == UnitKinds.Origin(type)) return true;
         
         bool isRanged = (type == UnitType.Archer || type == UnitType.Mage || type == UnitType.Ballista || type == UnitType.BaseArcher ||
                          type == UnitType.Radiant || type == UnitType.Ark || type == UnitType.Sentinel ||

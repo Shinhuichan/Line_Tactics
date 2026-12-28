@@ -35,6 +35,7 @@ public class StrategyDirector : MonoBehaviour
         SurrenderCare.Reset();
         PartBot.Reset();
         ExpansionScout.Reset();
+        WorkerHide.Reset();
         for (int i = 0; i < 2; i++) regroupUntil[i] = waryUntil[i] = beaten[i] = 0f;
         for (int team = 0; team < 2; team++)
         {
@@ -289,10 +290,10 @@ public class StrategyDirector : MonoBehaviour
                     if (u.CompareTag(MyTag)) mine += Power(u, theirAir); else theirs += Power(u, myAir);
                 }
                 foreach (var u in home.garrisonedUnits) if (!UnitKinds.IsWorker(u.unitType)) mine += Power(u, theirAir);
-                // 숨길 병력이 없으면 버티지 않는다. 버티면 일꾼만 들어가 철이 끊기고 막을 병력도 못 뽑는다.
+                // 숨길 병력이 없으면 여기서는 버티지 않는다. 일꾼이 맞서도 지는 때만 WorkerHide 가 버티게 한다.
                 hold = mine > 0f && (LaneHold.IsHeld(home) ? theirs > mine * 0.8f : theirs > mine * (walled ? 1.1f : 2f));
             }
-            LaneHold.Set(home, hold); // 내 편 봇은 플레이어의 버티기와 같은 것을 쓴다
+            LaneHold.Set(home, hold | WorkerHide.Wants(team, home)); // 내 편 봇은 플레이어의 버티기와 같은 것을 쓴다
         }
     }
 

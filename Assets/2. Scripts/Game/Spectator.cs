@@ -1052,11 +1052,12 @@ public class Spectator : MonoBehaviour
             if (TeamView)
             {
                 string tag = team == 0 ? "Player" : "Enemy";
-                string[] labels = { SideName(team) + " 합계", "1번 " + LaneMap.Name(LaneMap.MainLane(tag)), "2번 " + LaneMap.Name(LaneMap.MateLane(tag)) };
+                string[] labels = { SideName(team) + " 합계", LaneMap.Name(LaneMap.MainLane(tag)), LaneMap.Name(LaneMap.MateLane(tag)) };
+                int[] order = LaneMap.Top(tag, false) ? new[] { 0, 1, 2 } : new[] { 0, 2, 1 }; // 위쪽 자리가 앞
                 for (int i = 0; i < 3; i++)
                 {
                     int column = team, choice = i;
-                    seatTabs[team * 3 + i] = Ltk.Button(rect, 10f + i * 104f, 10f, 102f, 40f, labels[i], Ltk.Card, Ltk.Ink, () => ChooseSeat(column, choice), 19f);
+                    seatTabs[team * 3 + i] = Ltk.Button(rect, 10f + order[i] * 104f, 10f, 102f, 40f, labels[i], Ltk.Card, Ltk.Ink, () => ChooseSeat(column, choice), 19f);
                 }
                 PaintTabs(team);
             }
@@ -1388,7 +1389,7 @@ public class Spectator : MonoBehaviour
             queue[k].color = face == null ? (Color)Ltk.Shade : new Color(1f, 1f, 1f, running ? 1f : 0.55f);
             queueTime[k].transform.parent.gameObject.SetActive(running);
             queueTime[k].text = running ? $"<b>{Mathf.CeilToInt(remaining)}</b>" : "";
-            queueTip[k] = $"<b>{Name(data.type)}</b>{(mate != null && seat == ALL ? theirs ? " (2번)" : " (1번)" : "")}\n" + (running ? $"{Mathf.CeilToInt(remaining)}초 뒤 나옵니다" : "대기 중");
+            queueTip[k] = $"<b>{Name(data.type)}</b>{(mate != null && seat == ALL ? $" ({LaneMap.Name(theirs ? LaneMap.MateLane(tag) : LaneMap.MainLane(tag))})" : "")}\n" + (running ? $"{Mathf.CeilToInt(remaining)}초 뒤 나옵니다" : "대기 중");
         }
     }
 

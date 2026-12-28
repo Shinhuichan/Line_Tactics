@@ -17,8 +17,8 @@ namespace LineTacticsArt
 
         static readonly string[] chosen = new string[3];
         static float readAt = -1f;
-        static readonly System.Collections.Generic.Dictionary<(string, UnitRace), string> shown =
-            new System.Collections.Generic.Dictionary<(string, UnitRace), string>();
+        static readonly System.Collections.Generic.Dictionary<(string, UnitRace, bool), string> shown =
+            new System.Collections.Generic.Dictionary<(string, UnitRace, bool), string>();
 
         public static string Key(UnitRace race) => "lt.skin.on." + (int)race;
 
@@ -42,13 +42,21 @@ namespace LineTacticsArt
         }
 
         /// <summary>이 판에서 tag 편의 그 종족이 입을 스킨을 정한다. 저장하지 않는다.</summary>
-        public static void Show(string tag, UnitRace race, string skin) => shown[(tag, race)] = skin ?? "";
+        public static void Show(string tag, UnitRace race, string skin, bool mate = false) => shown[(tag, race, mate)] = skin ?? "";
 
         /// <summary>Show 로 알린 것을 모두 지운다. 다음 판을 시작하기 전에 부른다.</summary>
         public static void ClearShown() => shown.Clear();
 
-        public static string Worn(string tag, UnitRace race) =>
-            shown.TryGetValue((tag, race), out string skin) ? skin : tag == "Player" ? On(race) : "";
+        // 내가 배정한 BOT 은 내가 고른 스킨을 입는다(모든 모드). 멀티에서는 방장 화면의 BOT 자리가 그렇다.
+        public static string Worn(string tag, UnitRace race, bool mate = false) =>
+            shown.TryGetValue((tag, race, mate), out string skin) ? skin : MyBot(tag, mate) || tag == "Player" && !mate ? On(race) : "";
+
+        static bool MyBot(string tag, bool mate)
+        {
+            if (Versus.Puppet) return false; // 손님·관전 화면은 방장의 선택을 모른다
+            if (Versus.Hosting) return !Seats.Human[mate ? Seats.MateOf(tag) : Seats.Captain(tag)];
+            return mate || tag == "Enemy";
+        }
 
         /// <summary>그 스킨의 그림이 들어 있는지.</summary>
         public static bool Has(string skin, UnitRace race) => BuildingSprite(race, false, skin, 0) != null;
@@ -75,8 +83,8 @@ namespace LineTacticsArt
         /// <summary>정보창에 띄울 스킨 초상. 스킨을 입지 않았거나 그림이 없으면 null(원래 초상을 쓴다).</summary>
         public static Sprite UnitPortrait(UnitController unit)
         {
-            if (unit == null || unit.monarch || (LaneMap.Team && unit.mate)) return null;
-            string skin = Worn(unit.tag, unit.unitRace);
+            if (unit == null || unit.monarch) return null;
+            string skin = Worn(unit.tag, unit.unitRace, LaneMap.Team && unit.mate);
             if (string.IsNullOrEmpty(skin) || !Table.Find(unit.unitType, out UnitSheet sheet)) return null;
             if (unit.unitType == UnitType.Skeleton && unit.isRangedUnit) sheet = Table.SkeletonArcher;
             string name = "LTArt/Icons/Unit_" + sheet.name + "_" + skin;

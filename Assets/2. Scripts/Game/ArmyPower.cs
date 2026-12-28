@@ -10,7 +10,7 @@ public static class ArmyPower
     {
         switch (type)
         {
-            case UnitType.Arbiter: return 297f;
+            case UnitType.Arbiter: return 381f;
             case UnitType.Archer: return 149f;
             case UnitType.Ark: return 842f;
             case UnitType.Assassin: return 71f;
@@ -20,7 +20,7 @@ public static class ArmyPower
             case UnitType.Bulwark: return 247f;
             case UnitType.Cavalry: return 128f;
             case UnitType.Choir: return 7f;
-            case UnitType.Corpse: return 130f;
+            case UnitType.Corpse: return 147f;
             case UnitType.FlagBearer: return 27f;
             case UnitType.Gargoyle: return 122f;
             case UnitType.Giant: return 487f;

@@ -21,6 +21,8 @@ public static class LaneMap
     public static int PlayerMain = LEFT, EnemyMain = LEFT;
     public static int MainLane(string tag) => tag == "Enemy" ? EnemyMain : PlayerMain;
     public static int MateLane(string tag) => MainLane(tag) == LEFT ? RIGHT : LEFT;
+    // 그 자리가 가로 화면의 위쪽 갈래인가. 선택 창·대전 연출·전장이 모두 이 순서를 따른다.
+    public static bool Top(string tag, bool mate) => (mate ? MateLane(tag) : MainLane(tag)) == LEFT;
 
     // 팀전에서 생산된 병력이 나올 왕성. 1대1은 null.
     public static Transform CastleOf(string tag, int lane)

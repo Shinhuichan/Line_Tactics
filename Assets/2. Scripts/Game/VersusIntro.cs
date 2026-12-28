@@ -120,7 +120,7 @@ public class VersusIntro : MonoBehaviour
             // 화면 앞의 사람은 자기 프로필, 나머지는 그 종족의 군주
             if (string.IsNullOrEmpty(id)) id = team == 0 && !mate && !Arena.Enabled && !Versus.Onlooker ? Profile.Current : Profile.Lord(race);
 
-            float y = seats.Count > 1 ? (i == 0 ? 165f : -165f) : 20f;
+            float y = seats.Count > 1 ? (LaneMap.Top(tag, mate) ? 165f : -165f) : 20f; // 전장의 위·아래와 같게
             var color = team == 0 ? new Color32(70, 130, 230, 255) : TeamColors.ColorBlind ? new Color32(240, 140, 40, 255) : new Color32(220, 70, 60, 255);
             var frame = Ltk.Box(group, 0f, 0f, size + 24f, size + 24f, color);
             Middle(frame.rectTransform, 0f, y);
