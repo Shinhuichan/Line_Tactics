@@ -65,7 +65,7 @@ public partial class UnitController
 
     private float dazzledUntil; // 눈부심: 이때까지 공격이 느리다
 
-    // 광휘포는 기계에 1.5배.
+    // 천벌포는 기계에 1.5배.
     private float SiegeBonus => unitType == UnitType.Luminar ? UnitKinds.MACHINE_BONUS : 1f;
 
     // 심판관의 빛기둥: 맞은 적 둘레의 다른 적에게도 피해.
@@ -361,8 +361,8 @@ public partial class UnitController
                 rayTimer -= rayStacks * step;
             }
             rayLast = Time.time;
-            rayStacks = Mathf.Min(3, (int)((Time.time - rayTimer) / step));
-            damage *= 1f + 0.5f * rayStacks;
+            rayStacks = Mathf.Min(6, (int)((Time.time - rayTimer) / step));
+            damage *= 1f + 0.25f * rayStacks;
         }
         else if (unitType == UnitType.SkyBlade && firstStrike) { damage *= 2f; firstStrike = false; }
 
