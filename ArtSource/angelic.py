@@ -82,7 +82,7 @@ class Warden(Angel):
             a=i*2*pi/5+u*6; r=.3+.5*abs(u-.2)*2; s.sc.put(o,V(r*C(a),r*S(a)*.6,.35+.3*i),vis=anim=='special' and .06<u<.38)
 class Radiant(Angel):
     """광휘병: a beam that grows stronger the longer it holds"""
-    halo_r=.33; halo_z=.50
+    halo_r=.33; halo_z=.50; orb_z=1.08
     def kit_(s):
         s.on('head',hood('aqua'),(0,-.07,.02)); s.on('chest',cone(.46,.17,.95,'ivory',n=14),(0,0,-.88)); s.on('chest',cone(.24,.17,.2,'gold',n=14),(0,0,-.14)); s.on('chest',ball(.08,'aqua'),(0,.22,-.08))
         s.orb=ball(.19,'aqua',flat=True); s.orb2=ball(.09,'white',flat=True,line=0); s.rg=torus(.30,.025,'gold'); s.rays=[prism([(-.02,0),(.02,0),(0,.3)],.02,'glow',flat=True,line=.015) for _ in range(6)]
@@ -92,7 +92,7 @@ class Radiant(Angel):
         if anim in('attack','special'): P['lean']=.1; s.stance(P,.4)
         return V(-.20,.42,.82),V(.20,.42,.82)
     def arms_fx(s,anim,u,P):
-        w=2*pi*u; sc=s.sc; c=V(0,.56,1.08+.04*S(w))
+        w=2*pi*u; sc=s.sc; c=V(0,.56,s.orb_z+.04*S(w))
         if anim=='death': c=c+V(0,.1,-.85*K(u,(0,0),(.6,1)))
         power=K(u,(0,.3),(.8,1.3),(1,1.2)) if anim=='special' else K(u,(0,0),(.35,1),(.85,1),(1,0)) if anim=='attack' else 0
         k=1+.35*power+(.3 if anim=='special' else 0)*power
@@ -263,29 +263,25 @@ class Guardian(Angel):
         on=anim=='special' and .25<u<.92; k=K(u,(.25,.3),(.45,1),(.85,1.05),(.92,1.12))
         s.sc.put(s.dm,V(0,0,.02),scale=k,vis=on); s.sc.put(s.rim,V(0,0,.05),scale=1.4*k,vis=on)
         s.sc.put(s.wave,V(0,0,.06),scale=.4+2.2*max(0,u-.35),vis=anim=='attack' and .35<u<.9)
-class Sentinel(Angel):
-    """성소 파수꾼: the stationary defender of an angelic base"""
-    ortho=4.8; cz=1.3; size=320; halo_r=.26
+class Sentinel(Radiant):
+    """수비 광휘병: a radiant who holds the rampart of an angelic base"""
+    ortho=4.8; cz=1.3; size=320; orb_z=1.2
     def kit_(s):
-        s.on('chest',cone(.24,.17,.4,'ivory',n=12),(0,0,-.34)); s.on('chest',cone(.26,.17,.2,'gold',n=12),(0,0,-.14)); s.on('chest',ball(.08,'aqua'),(0,.22,-.08)); s.addwings(3,.55,.0,-.1,.5)
-        s.plinth=G(); s.plinth.add(cone(.62,.52,.42,'ivory',n=8),(0,0,0)); s.plinth.add(torus(.55,.06,'gold',8),(0,0,.42)); s.plinth.add(prism([(0,.14),(.1,0),(0,-.14),(-.1,0)],.06,'aqua',flat=True),(0,.58,.2))
-        s.bow=Tube(11,lambda t:.035+.04*S(pi*t),'gold'); s.str=Tube(3,.014,'glow',line=.012,flat=True); s.arrow=Tube(2,.035,'aqua',line=.015,flat=True); s.tip=star4(.17,'aqua')
+        super().kit_(); s.addwings(3,.55,.0,-.1,.5)
+        for x in(-1,1): s.on('chest',ball(.18,'gold',sz=.72),(x*.31,0,.02)); s.on('chest',ball(.12,'ivory',sz=.8),(x*.37,0,.06))
+        s.on('head',prism([(-.07,0),(.07,0),(0,.26)],.06,'gold'),(0,.02,.46))
+        s.plinth=G(); s.plinth.add(cone(.68,.60,.44,'ivory',n=8),(0,0,0)); s.plinth.add(torus(.63,.05,'gold',8),(0,0,.44))
+        for i in range(8):
+            a=pi/8+i*pi/4; low=S(a)>.7   # the two front merlons stay short so the robe shows
+            s.plinth.add(box(.24,.17,.13 if low else .26,'ivory',(0,0,.07 if low else .13)),(C(a)*.56,S(a)*.56,.44),Rz(a+pi/2))
+        s.plinth.add(prism([(0,.15),(.11,0),(0,-.15),(-.11,0)],.06,'aqua',flat=True),(0,.66,.22))
     def pose(s,anim,u):
         P=super().pose(anim,u); P['lift']=.42; P['off']=V(0,0,-.03); P['fL']=V(-.16,.02,0); P['fR']=V(.16,-.04,0); P['fall']=0; P['lean']=.04; P['twist']=0; P['roll']=0
         if anim=='death': k=K(u,(0,0),(.6,1)); P['lift']=.42-.35*k; P['scale']=1-.75*k
         return P
     def arms_(s,anim,u,P,L,R):
-        s.pull=0
         if anim=='death': return L,R
-        if anim in('attack','special'): s.pull=K(u,(0,0),(.45,1),(.55,1),(.6,0),(1,0))
-        return V(-.16,.52,1.02),V(.10-.0*s.pull,.46-.44*s.pull,1.02)
-    def arms_fx(s,anim,u,P):
-        sc=s.sc; o=V(-.14,.54,1.02+.42)
-        pts=[o+V(0,-.22*t*t*(1+s.pull*.5),t*.62) for t in np.linspace(-1,1,11)]; s.bow.set(pts)
-        sc.put(s.bow,V(0,0,0),vis=anim!='death'); nock=o+V(0,-.22-.4*s.pull,0); s.str.set([pts[0],nock,pts[-1]]); sc.put(s.str,V(0,0,0),vis=anim!='death')
-        big=1.9 if anim=='special' else 1
-        ready=anim in('attack','special') and u<.58; fly=anim in('attack','special') and .58<=u<.9; y=(u-.58)*5 if fly else 0
-        a=nock+V(0,y,0); vline(sc,s.arrow,a,a+V(0,.75,0),ready or fly); sc.put(s.tip,a+V(0,.8,0),Ry(u*9),scale=big,vis=ready or fly)
+        return V(-.20,.42,.82),V(.20,.42,.82)
     def fx2(s,anim,u,P): s.plinth.put(s.sc,V(0,0,0),vis=not(anim=='death' and u>.85))
 class Ark(Rig):
     """방주: flying mothership that launches little light wings"""
