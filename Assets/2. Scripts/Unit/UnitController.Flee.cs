@@ -5,7 +5,7 @@ using UnityEngine;
 // 다른 병력은 중독·화상처럼 계속 피해를 주는 상태에서 피가 깎였고 거점이 가까울 때 잠깐 들어가 상태를 푼다.
 public partial class UnitController
 {
-    public const float FLEE_AT = 0.3f, FLEE_BACK = 0.9f, FLEE_SPEED = 1.5f;
+    public const float FLEE_AT = 0.2f, FLEE_BACK = 0.9f, FLEE_SPEED = 1.5f;
     public const float AILING_AT = 0.6f, AILING_REACH = 12f;
     public static int FleeTeams = 3; // 모의 시험에서 한쪽만 켜서 비교한다. 1 = 내 편, 2 = 적
     public static int Flights;       // 모의 시험에서 센다

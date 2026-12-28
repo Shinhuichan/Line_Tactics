@@ -45,8 +45,8 @@ public static class GameRules
             case UnitType.Mage: return 13f;
             case UnitType.Balloon: return 14f;
             case UnitType.Ballista: return 18f;
-            case UnitType.Skirmisher: return 2f;
-            case UnitType.Bomber: return 3f;
+            case UnitType.Skirmisher:
+            case UnitType.Bomber: return 4f;
             case UnitType.Harpooner: return 5f;
             case UnitType.Trumpeter: return 6f;
             case UnitType.Slave: return 8f;
