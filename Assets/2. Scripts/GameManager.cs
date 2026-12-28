@@ -14,6 +14,10 @@ public class GameManager : SingletonBehaviour<GameManager>
 
     // 🌟 [신규] 상태 확인용 (외부에서 읽기 가능)
     public bool IsGameOver => isGameOver;
+#if UNITY_EDITOR
+    internal float LabSeconds => playTimeTimer;
+    internal bool LabPlayerWon { get; private set; }
+#endif
     private bool isGameOver = false;
 
     [Header("UI 연결")]
@@ -114,6 +118,9 @@ public class GameManager : SingletonBehaviour<GameManager>
     {
         if (isGameOver) return;
         isGameOver = true;
+#if UNITY_EDITOR
+        LabPlayerWon = isPlayerWin;
+#endif
         // 게임 종료 시 시간은 멈추지 않음 (배경 등 연출을 위해). 
         // 하지만 Update문 조건에 의해 타이머 UI 갱신은 여기서 멈춤.
 
