@@ -117,7 +117,7 @@ public abstract class TeamProduction : MonoBehaviour
         workerTimer = 0f;
         CastleCare.Run(brain.myTeamTag);
         SurrenderCare.Run(brain.myTeamTag, care.Count);
-        if (Difficulty.Researches(brain.Team)) RaceUpgrades.BotStorage(brain.myTeamTag);
+        if (Difficulty.Researches(brain.Team)) { RaceUpgrades.BotStorage(brain.myTeamTag); RaceUpgrades.BotMilitia(brain.myTeamTag); }
         savingForBase = ExpansionCare.Run(brain.myTeamTag, brain.Strategy.expansionPolicy);
         // 거점 값을 모으는 동안에는 기본 인원이 찬 일꾼 생산도 잠시 미룬다.
         bool mayHire = Difficulty.Ready(brain.Team) && (!savingForBase || care.Count < WorkerCare.Core(brain.myTeamTag));
