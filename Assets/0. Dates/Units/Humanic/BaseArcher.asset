@@ -26,7 +26,7 @@ MonoBehaviour:
   isFlyingUnit: 0
   isMechanical: 0
   constructionTime: 10
-  ironCost: 255
+  ironCost: 191
   oilCost: 0
   hp: 100000
   shield: 0
