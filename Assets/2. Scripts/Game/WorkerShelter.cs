@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 
 // 양 팀 공통 일꾼 대피 규칙.
-// 버티는 거점의 일꾼은 거점 안으로 들어가고, 밀리는 거점의 일꾼은 안전한 거점으로 옮긴다.
+// 버티는 거점의 일꾼은 밀려도 거점 안으로 들어가 남고, 버티지 않는데 밀리는 거점의 일꾼은 안전한 거점으로 옮긴다.
 // 옮길 곳이 없으면 그 거점 안에서 버틴다. 위험이 지나가면 원래 자리로 돌아온다.
 public static class WorkerShelter
 {
@@ -79,13 +79,23 @@ public static class WorkerShelter
         {
             if (b == null || !b.isConstructed) continue;
             bool losing = pushed.Contains(b), holding = !(b.CompareTag("Player") && TeamMate.Owns(b)) && Holding(b); // 내 버티기 명령은 아군 일꾼에게 닿지 않는다
-            var safe = losing ? Safe(b) : null;
+            var safe = losing && !holding ? Safe(b) : null; // 버티기를 건 거점에서는 달아나지 않는다
             bool bare = losing && safe == null && Unguarded(b);
 
             foreach (var w in b.assignedWorkers.ToArray())
             {
                 if (w == null || w.owner == null || w.owner.isDead) continue;
                 if (w.currentState == WorkerState.Building) continue;
+                // 달아나던 중에 원래 거점에 버티기를 걸면, 아직 가까운 일꾼은 돌아가 숨는다.
+                var origin = w.evacuatedFrom;
+                if (origin != null && origin != b && w.gameObject.activeSelf && origin.gameObject.activeInHierarchy && origin.CompareTag(w.tag) &&
+                    (w.transform.position - origin.transform.position).sqrMagnitude < RECALL * RECALL && Holding(origin))
+                {
+                    w.evacuatedFrom = null;
+                    w.shelter = null;
+                    Move(w, origin);
+                    continue;
+                }
                 if (safe != null)
                 {
                     if (w.evacuatedFrom == null) w.evacuatedFrom = b;
@@ -114,7 +124,7 @@ public static class WorkerShelter
         }
     }
 
-    private const float DANGER = 3f;
+    private const float DANGER = 3f, RECALL = 12f;
 
     private static bool Unguarded(BaseController b)
     {
@@ -137,7 +147,7 @@ public static class WorkerShelter
         float score = float.MaxValue;
         foreach (var b in BaseController.activeBases)
         {
-            if (b == null || b == from || !b.isConstructed || !b.CompareTag(from.tag) || pushed.Contains(b) || EnemyPower(b, NEAR) > 0f) continue;
+            if (b == null || b == from || !b.isConstructed || !b.CompareTag(from.tag) || pushed.Contains(b) || b.Struck || EnemyPower(b, CLEAR) > 0f) continue; // 공격받는 거점으로는 가지 않는다
             float d = (b.transform.position - from.transform.position).magnitude + (b.HasIronNear || b.HasOilNear ? 0f : 1000f);
             if (d < score) { score = d; best = b; }
         }
