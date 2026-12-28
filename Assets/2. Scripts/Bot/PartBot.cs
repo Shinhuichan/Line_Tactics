@@ -75,7 +75,7 @@ public static class PartBot
         if (shortlist.Count == 0) shortlist = candidates.Where(p => ranked.IndexOf(p) >= start).Take(SHORTLIST).ToList();
         if (shortlist.Count == 0) shortlist = candidates.Skip(Math.Max(0, candidates.Count - SHORTLIST)).ToList();
         // 덧붙인 부품은 순위에 끼우지 않고 보통 묶음에 하나 더 얹는다. 기존 부품이 밀려나 유닛 종류가 줄지 않게 한다.
-        if (level != Difficulty.Level.Hard) shortlist.AddRange(all.Where(p => PartBook.Extra.Contains(p.name)));
+        if (level != Difficulty.Level.Hard) shortlist.AddRange(all.Where(p => PartBook.Extra.Contains(p.name) && (previous == null || Fits(previous, p))));
         var pick = shortlist[UnityEngine.Random.Range(0, shortlist.Count)];
         cur[team][st] = pick;
         stage[team] = st;

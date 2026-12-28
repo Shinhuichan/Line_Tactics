@@ -26,10 +26,20 @@ public static class PartBook
     }
 
     // 순위와 상관없이 보통 난이도의 고를 거리에 더해지는 부품
-    public static readonly HashSet<string> Extra = new HashSet<string> { "대검 방패 반격", "시체 반격", "잔영 방벽 압박" };
+    public static readonly HashSet<string> Extra = new HashSet<string> { "대검 방패 반격", "시체 반격", "잔영 방벽 압박", "마법 낙하", "잔영 포격" };
 
     public static readonly Part[] All =
     {
+        new Part(0, 1, "마법 낙하", "견제",
+            new[] { UnitType.Balloon, UnitType.Mage, UnitType.Swordsman },
+            new[] { "추락사고", "낙하산병", "용암지옥" }, new[] { UnitType.Balloon, UnitType.Mage },
+            28, 5f, new[] { 420 }, 0, 1, 520, 2,
+            new[] { 0.0f, 0.0f, 0.0f }),
+        new Part(2, 2, "잔영 포격", "공성",
+            new[] { UnitType.Phantom, UnitType.Luminar, UnitType.Guardian },
+            new[] { "아득한 잔영", "수정 조준경" }, new[] { UnitType.Phantom, UnitType.Luminar },
+            34, 5f, new[] { 750 }, 1, 1, 840, 2,
+            new[] { 0.0f, 0.0f, 0.0f }),
         // 휴머닉 초반
         new Part(0, 0, "대검 압박", "압박",
             new[] { UnitType.Swordsman },
