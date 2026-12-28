@@ -30,7 +30,7 @@ public class UILayout : MonoBehaviour
     private const float TACTICAL_X = 750f, TACTICAL_WIDTH = 400f;
     private const float DASHBOARD_MIN_HEIGHT = 186f;
     private const float DASHBOARD_WIDTH = 290f;             // 맵을 덜 가리게 오른쪽 끝의 좁고 긴 창
-    private const float ROW_MIN = 128f, ROW_MAX = 146f;     // 거점 하나: 이름과 그 아래 칸
+    private const float ROW_MIN = 86f, ROW_MAX = 146f;      // 거점 하나: 이름과 그 아래 칸. 거점이 많으면 낮은 줄이 된다
     public const float TACTICAL_END = TACTICAL_X + TACTICAL_WIDTH;
     private const float DASHBOARD_EDGE = 58f, DASHBOARD_TOP = 140f; // 제목과 테두리, 화면 위에 남길 자리
 
@@ -1030,8 +1030,8 @@ public class UILayout : MonoBehaviour
             for (int i = 0; i < workerRows.childCount; i++)
                 if (workerRows.GetChild(i).gameObject.activeSelf) rows++;
             // 줄이 창 아래로 흘러 대기 줄을 덮었다. 줄 높이를 정해 주고 창을 그만큼 키운다. 거점이 많으면 줄을 낮춘다.
-            float screen = Screen.height / Mathf.Min(Screen.width / Reference.x, Screen.height / Reference.y);
-            float room = screen - SIDE_Y - DASHBOARD_TOP - DASHBOARD_EDGE;
+            float screen = ScreenFit.Safe.height / ScreenFit.HudScale; // 휴대폰에서 키운 배율까지 셈한 화면 높이
+            float room = Mathf.Min(screen - SIDE_Y - DASHBOARD_TOP, screen * 0.45f) - DASHBOARD_EDGE; // 화면의 절반을 넘지 않는다
             float tall = Mathf.Clamp(room / Mathf.Max(1, rows), ROW_MIN, ROW_MAX);
             float wide = DASHBOARD_WIDTH - 10f; // 줄은 창의 좌우 폭을 다 쓴다
             for (int i = 0; i < workerRows.childCount; i++)

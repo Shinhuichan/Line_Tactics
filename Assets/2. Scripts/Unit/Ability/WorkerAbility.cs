@@ -352,10 +352,61 @@ public class WorkerAbility : UnitAbility
     // 사람이 다루는 일꾼인가. 사람 편의 BOT 팀원 일꾼은 아니다.
     private bool HandLed => WorkerPost.Manual(owner.tag) && (!owner.mate || Seats.Mate(owner.tag) != null);
 
-    // 캐던 자원이 거점에서 바닥났는가. 피난 중인 일꾼은 돌아갈 곳이 있어 그대로 둔다.
+    // 캐던 자원이 거점에서 바닥났는가.
     private bool RanOut(ResourceType type) =>
-        HandLed && defending == null && assignedBase != null && assignedBase.isConstructed &&
+        defending == null && assignedBase != null && assignedBase.isConstructed &&
         SpawnManager.I != null && SpawnManager.I.MatchSeconds > 3f && assignedBase.Exhausted(type);
+
+    // 거점의 자원이 바닥나면 같은 자원을 찾아간다. 어디에도 없으면 다른 자원을 캐고, 그것도 없으면 일을 놓는다.
+    private void MoveOn(ResourceType type)
+    {
+        if (job == 0) job = type == ResourceType.Oil ? 2 : 1;
+        if (Relocate(type)) return;
+        var other = type == ResourceType.Iron ? ResourceType.Oil : ResourceType.Iron;
+        if (!assignedBase.Exhausted(other)) { job = other == ResourceType.Oil ? 2 : 1; SetStateToMine(other); }
+        else if (HandLed) LeavePost();
+        else SetStateToIdle();
+    }
+
+    // 먼저 그 자원이 있는 다른 내 거점에서 새로 일하고, 없으면 지금 거점에 남아 가장 가까운 자원까지 가서 캐 온다.
+    private bool Relocate(ResourceType type)
+    {
+        Vector3 from = assignedBase.transform.position;
+        BaseController home = null;
+        float near = float.MaxValue;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || b == assignedBase || !b.isConstructed || !b.CompareTag(owner.tag) || TeamMate.Owns(b) != owner.mate ||
+                !b.gameObject.activeInHierarchy || b.GetAvailableResource(type) == null) continue;
+            float d = (b.transform.position - from).sqrMagnitude;
+            if (d < near) { near = d; home = b; }
+        }
+        if (home != null) { TransferBase(home); SetStateToMine(type); return true; }
+
+        ResourceNode best = null;
+        near = float.MaxValue;
+        foreach (var node in FindObjectsByType<ResourceNode>(FindObjectsSortMode.None))
+        {
+            if (node.resourceType != type || node.currentAmount <= 0 || Hostile(node.transform.position)) continue;
+            float d = (node.transform.position - from).sqrMagnitude;
+            if (d < near) { near = d; best = node; }
+        }
+        if (best == null) return false;
+        targetResourceType = type;
+        SetTargetNode(best);
+        currentState = WorkerState.MovingToResource;
+        owner.isManualMove = true;
+        RecalculateWorkerStats();
+        return true;
+    }
+
+    // 적 거점이 끼고 있는 자원
+    private bool Hostile(Vector3 at)
+    {
+        foreach (var b in BaseController.activeBases)
+            if (b != null && !b.CompareTag(owner.tag) && (b.transform.position - at).sqrMagnitude < b.resourceScanRange * b.resourceScanRange) return true;
+        return false;
+    }
 
     // 대기열로 돌아간다.
     private void LeavePost()
@@ -378,7 +429,7 @@ public class WorkerAbility : UnitAbility
 
         ResourceType wanted = Order == BaseTask.Oil ? ResourceType.Oil : ResourceType.Iron;
         ResourceType other = wanted == ResourceType.Iron ? ResourceType.Oil : ResourceType.Iron;
-        if (RanOut(wanted)) { LeavePost(); return; }
+        if (RanOut(wanted)) { MoveOn(wanted); return; }
         if (assignedBase.GetAvailableResource(wanted) != null) SetStateToMine(wanted);
         else if (assignedBase.GetAvailableResource(other) != null) SetStateToMine(other);
     }
@@ -685,30 +736,11 @@ public class WorkerAbility : UnitAbility
         CheckSmartMigrationOrIdle();
     }
 
-    // 🔄 [신규] 스마트 이주 핵심 로직
+    // 캐던 곳이 비었는데 거점에는 남은 것이 없을 때
     void CheckSmartMigrationOrIdle()
     {
-        // 봇 모드(EnemyTag 등)일 때만 작동. 플레이어의 수동 조작 유닛은 건드리지 않음.
-        // 봇이 부리는 편의 일꾼만 스스로 옮긴다(두 편 같음). 재사용한 일꾼에 값이 남지 않게 그때그때 묻는다.
-        if (!Versus.Human(owner.tag))
-        {
-            // 원하는 자원을 가진 다른 아군 기지를 검색
-            BaseController newHome = BaseController.FindBaseWithResource(targetResourceType, owner.tag);
-
-            if (newHome != null && newHome != assignedBase)
-            {
-                // 🌟 Q3: 소속을 바꾸면 자동으로 캐러 가도록 설정
-                Debug.Log($"🤖 [SmartBot] Worker {name} migrated from {(assignedBase?assignedBase.name:"null")} to {newHome.name} for {targetResourceType}");
-                TransferBase(newHome);
-                SetStateToMine(targetResourceType);
-                return;
-            }
-        }
-
-        if (RanOut(targetResourceType)) { LeavePost(); return; }
-
-        // 갈 곳도 없으면 Idle
-        SetStateToIdle();
+        if (RanOut(targetResourceType)) MoveOn(targetResourceType);
+        else SetStateToIdle();
     }
 
     void MoveTowards(Vector3 targetPos)
@@ -813,7 +845,7 @@ public class WorkerAbility : UnitAbility
         pendingResourceType = null;
 
         if (assignedBase == null) { SetStateToIdle(); return; }
-        if (RanOut(type)) { LeavePost(); return; }
+        if (RanOut(type)) { MoveOn(type); return; }
 
         // 2. 현재 소속 기지 주변 검색 (Local Search)
         ResourceNode node = assignedBase.GetAvailableResource(type);

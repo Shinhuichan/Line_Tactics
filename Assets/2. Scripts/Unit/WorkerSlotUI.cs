@@ -60,6 +60,7 @@ public class WorkerSlotUI : MonoBehaviour
         float width = (area.width - PAD * 2f - GAP * (shown - 1)) / shown;
         float height = area.height - NAME_HEIGHT - PAD - 4f;
         bool holding = SquadPanel.HoldingWorker;
+        bool compact = area.height < 112f; // 거점이 많아 줄이 낮으면 그림 없이 글만 크게 적는다
         if (Time.unscaledTime >= nextLook)
         {
             nextLook = Time.unscaledTime + 0.5f;
@@ -78,6 +79,8 @@ public class WorkerSlotUI : MonoBehaviour
             int count = Count(i + 1);
             box.text.text = $"{BoxNames[i]} {count}";
             ShowIcon(box, count, width, height);
+            box.icon.enabled = !compact;
+            box.text.rectTransform.anchorMax = new Vector2(1f, compact ? 1f : 0.36f);
             Board(box, i < 2 && closed[i]);
         }
     }

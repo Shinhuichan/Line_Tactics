@@ -1272,6 +1272,9 @@ public class GameHUD : MonoBehaviour
         if (HudBlock.Button(new Rect(width - 248f, 10f, 64f, Bar), $"x{Replay.Speeds[Replay.Speed]:0}")) Replay.SetSpeed((Replay.Speed + 1) % Replay.Speeds.Length);
         if (HudBlock.Button(new Rect(width - 328f, 10f, 74f, Bar), Replay.Paused ? "재생" : "정지")) Replay.TogglePause();
         if (HudBlock.Button(new Rect(width - 398f, 10f, 64f, Bar), "-30초")) Replay.Jump(-Replay.JUMP);
+        // 백과사전·설정은 같은 줄에 둔다. 따로 아래에 두면 오른쪽 정보창을 덮는다.
+        if (HudBlock.Button(new Rect(width - 492f, 10f, 80f, Bar), "설정")) MenuUI.ToggleSettings();
+        if (HudBlock.Button(new Rect(width - 616f, 10f, 116f, Bar), "백과사전")) MenuUI.ToggleCodex();
         if (HudBlock.Button(new Rect(width - 398f, 62f, 92f, 36f), Replay.Auto ? "[자동]" : "자동")) Replay.Auto = !Replay.Auto;
         var box = new Rect(width - 300f, 62f, 290f, 36f);
         HudBlock.Add(box);
