@@ -74,7 +74,13 @@ def cocoon(sc):
 def bolt_(sc): bolt(sc,0,0,1.1,0)
 def plus(sc): poly(sc,[(-.3,-.95),(.3,-.95),(.3,-.3),(.95,-.3),(.95,.3),(.3,.3),(.3,.95),(-.3,.95),(-.3,.3),(-.95,.3),(-.95,-.3),(-.3,-.3)],'red')
 def clock_up(sc): clock(sc)
-EM=dict(sword=U.swords,shield=shield_,heart=heart_,halo=halo,clock=clock,house=house,fast=fast,burst=burst,target=target,cloud=cloud,poison=poison,drop=drop,skull=skull_,bone=bone,fang=fang,wings=wings,swap=swap,up=up,link=link,eye=eye,hook=hook,rock=rock,horn=horn_,moon=moon,cocoon=cocoon,bolt=bolt_,plus=plus)
+def militia(sc): # 방패 앞에 곡괭이와 망치를 엇갈아 든다
+    shield(sc,1.05,'gold','cloth')
+    for q,y in((-1,-.55),(1,-.75)):
+        tube(sc,[(q*.82,-.82),(-q*.45,.62)],.12,'wood',y)
+    tube(sc,[(.05+.62*S(a),.28+.62*C(a)) for a in np.linspace(.15,1.45,12)],.12,'steel',-.9)
+    poly(sc,[(-.95,.42),(-.55,.98),(-.12,.6),(-.52,.06)],'steel',-.95,.25)
+EM=dict(sword=U.swords,shield=shield_,heart=heart_,halo=halo,clock=clock,house=house,fast=fast,burst=burst,target=target,cloud=cloud,poison=poison,drop=drop,skull=skull_,bone=bone,fang=fang,wings=wings,swap=swap,up=up,link=link,eye=eye,hook=hook,rock=rock,horn=horn_,moon=moon,cocoon=cocoon,bolt=bolt_,plus=plus,militia=militia)
 MAP=dict(SHIELD_CYCLE='clock',SANCTUARY='house',RETURN_LIGHT='fast',DOCTRINE_BOND='link',DOCTRINE_SOLITUDE='eye',LEAP_SEAL='swap',GUARD_BLINK='halo',FOCUS_LIGHT='bolt',LINGERING_LIGHT='target',DEEP_SHADOW='moon',SHADOW_SWAP='swap',
  GRAND_CHORD='horn',AFTERGLOW='clock',IRON_VOW='shield',CHASING_BLADE='sword',SWORD_FLIGHT='fast',ARK_WINGS='wings',ARK_REPAIR='plus',SERAPH_FLAME='burst',COCOON_WARMTH='cocoon',LIGHT_FOUNDATION='house',LAST_BARRIER='halo',
  LOGISTICS='clock',FIELD_WORKS='house',COMRADES='link',CORPSE_FEAST='fang',BLOOD_PACT='drop',BONE_WALL='bone',DOCTRINE_PHALANX='shield',DOCTRINE_MARCH='fast',DOCTRINE_RAMPAGE='burst',DOCTRINE_UNDYING='skull',
@@ -88,28 +94,35 @@ def emblem(n):
     if not os.path.exists(path):
         kit.STYLE='color'; im=symbol(EM[n],2.6); im=im.crop(im.getbbox()); s=max(im.size); o=Image.new('RGBA',(s,s)); o.paste(im,((s-im.width)//2,(s-im.height)//2)); o.save(path)
     return Image.open(path).convert('RGBA')
+def compose(name,unit,tier=None):
+    can=Image.new('RGBA',(1024,1024)); e=emblem(name)
+    size=610 if unit else 680; e=e.resize((size,size),Image.LANCZOS)
+    can.alpha_composite(e,(120,110) if unit else (172,120 if tier else 172))
+    d=ImageDraw.Draw(can)
+    if tier:
+        n=int(tier[2])
+        for i in range(n):
+            x=512+(i-(n-1)/2)*170; z=830
+            pts=[(x+(84 if j%2==0 else 38)*S(j*pi/5),z-(84 if j%2==0 else 38)*C(j*pi/5)) for j in range(10)]
+            d.line(pts+pts[:2],fill=(30,26,36,255),width=34,joint='curve'); d.polygon(pts,fill=(255,216,74,255))
+    if unit:
+        u=Image.open(f'{RES}/Icons/Unit_{ALIAS.get(unit,unit)}.png').convert('RGBA').crop((24,24,232,232)).resize((470,470),Image.LANCZOS)
+        m=Image.new('L',(470,470),0); ImageDraw.Draw(m).ellipse((0,0,469,469),fill=255); o=Image.new('RGBA',(470,470)); o.paste(u,(0,0),m)
+        D=ImageDraw.Draw(o); D.ellipse((0,0,469,469),outline=(21,19,26,255),width=30); D.ellipse((22,22,447,447),outline=(255,240,200,255),width=14)
+        can.alpha_composite(o,(510,510))
+    return can
+# 민방위: 세 종족 공용 한 장. 종족 색 대신 황토색 테를 쓴다.
+def militia_icons():
+    frame_icon(compose('militia',None),'#f0dca0','#7a5a2c','#fff6d0',f'{RES}/Icons/Upgrade_MILITIA.png')
 def main():
     src=open(f'{REPO}/Assets/2. Scripts/Game/RaceUpgrades.cs',encoding='utf-8-sig').read()
     rows=re.findall(r'Add\(m, "(\w+)", "[^"]*", "[^"]*", UnitRace\.(\w+), \d+, \d+, (?:null|"\w+"), (null|"\w+"),',src)
     made=[]
     for key,race,unit in rows:
+        if key=='MILITIA': militia_icons(); continue
         unit=None if unit=='null' else unit.strip('"'); tier=re.match(r'[A-Z]+_(ATK|DEF|HP|SHIELD)_(\d)$',key)
         name=TIER[tier[1]] if tier else MAP[key]
-        can=Image.new('RGBA',(1024,1024)); e=emblem(name)
-        size=610 if unit else 680; e=e.resize((size,size),Image.LANCZOS)
-        can.alpha_composite(e,(120,110) if unit else (172,120 if tier else 172))
-        d=ImageDraw.Draw(can)
-        if tier:
-            n=int(tier[2])
-            for i in range(n):
-                x=512+(i-(n-1)/2)*170; z=830
-                pts=[(x+(84 if j%2==0 else 38)*S(j*pi/5),z-(84 if j%2==0 else 38)*C(j*pi/5)) for j in range(10)]
-                d.line(pts+pts[:2],fill=(30,26,36,255),width=34,joint='curve'); d.polygon(pts,fill=(255,216,74,255))
-        if unit:
-            u=Image.open(f'{RES}/Icons/Unit_{ALIAS.get(unit,unit)}.png').convert('RGBA').crop((24,24,232,232)).resize((470,470),Image.LANCZOS)
-            m=Image.new('L',(470,470),0); ImageDraw.Draw(m).ellipse((0,0,469,469),fill=255); o=Image.new('RGBA',(470,470)); o.paste(u,(0,0),m)
-            D=ImageDraw.Draw(o); D.ellipse((0,0,469,469),outline=(21,19,26,255),width=30); D.ellipse((22,22,447,447),outline=(255,240,200,255),width=14)
-            can.alpha_composite(o,(510,510))
+        can=compose(name,unit,tier)
         c=RACE[race]; path=f'{RES}/Icons/Upgrade_{key}.png'; assert key in MAP or tier
         frame_icon(can,c[0],c[1],c[2],path); made.append(path)
     sheet=Image.new('RGB',(12*132,((len(made)+11)//12)*132),(232,222,196))
