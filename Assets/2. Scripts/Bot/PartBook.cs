@@ -276,7 +276,7 @@ public static class PartBook
             new[] { UnitType.Skirmisher, UnitType.Gluttony },
             new[] { "잡식" }, new[] { UnitType.Gluttony },
             11, 5f, new int[0], 0, 0, 210, 1,
-            new[] { 3.7f, 8.6f, -4.3f }),
+            new[] { 3.7f, 8.6f, 5.0f }),
         new Part(1, 0, "자폭 압박", "압박",
             new[] { UnitType.Skirmisher, UnitType.Bomber },
             new[] { "신풍" }, new[] { UnitType.Bomber },
