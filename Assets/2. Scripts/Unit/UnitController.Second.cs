@@ -69,7 +69,7 @@ public partial class UnitController
         lastSpot = transform.position;
         stillTime = still ? stillTime + Time.deltaTime : 0f;
 
-        bool nowPlanted = unitType == UnitType.Archer && stillTime >= 3f && Has("STANCE_SHOT");
+        bool nowPlanted = UnitKinds.Origin(unitType) == UnitType.Archer && stillTime >= 3f && Has("STANCE_SHOT");
         bool nowSmoked = Time.time < smokedUntil;
         if (nowPlanted != planted || nowSmoked != smoked) { planted = nowPlanted; smoked = nowSmoked; RecalculateStats(); }
 
@@ -194,7 +194,7 @@ public partial class UnitController
     {
         if (unitType == UnitType.Bomber && Has("ACID"))
             zones.Add(new Zone { where = transform.position, team = gameObject.tag, until = Time.time + 4f, radius = 1.5f, armorBreak = 10f });
-        if (unitType == UnitType.Corpse && Has("CORPSE_BURST"))
+        if (UnitKinds.Origin(unitType) == UnitType.Corpse && Has("CORPSE_BURST"))
             zones.Add(new Zone { where = transform.position, team = gameObject.tag, until = Time.time + 4f, radius = 1.5f, dps = 8f });
         if (unitType == UnitType.Balloon && Has("PARATROOPER")) Drop();
         if (isPetrified)

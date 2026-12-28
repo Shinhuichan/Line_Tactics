@@ -453,6 +453,13 @@ public partial class UnitController : MonoBehaviour
 
         // 🛠️ [핵심 수정 1] Ability 초기화를 스탯 계산보다 '먼저' 해야 함!
         // 그래야 GiantAbility가 owner를 알고 있는 상태에서 UpdateGiantStats를 수행할 수 있음.
+        // 수비 장궁병 틀에는 능력이 없다. 장궁병의 불화살을 그대로 붙인다(수비 시체병 틀은 시체병 것이라 이미 있다).
+        if (data.type == UnitType.BaseArcher && myAbility == null)
+        {
+            var fire = gameObject.AddComponent<ArcherAbility>();
+            fire.fireRange = 4f; fire.fireDamage = 15f; fire.fireCooldown = 10f; // 장궁병 틀의 값
+            myAbility = fire;
+        }
         if (myAbility != null) myAbility.Initialize(this);
 
         // 스탯 계산 (이제 Ability가 owner를 아는 상태이므로 안전함)
