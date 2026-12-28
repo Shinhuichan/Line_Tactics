@@ -23,7 +23,8 @@ public class TimeManager : SingletonBehaviour<TimeManager>
     // 직접 플레이 중에 다른 창으로 넘어가면 멈춘다. 돌아와서 Space로 계속한다.
     void OnApplicationFocus(bool focused)
     {
-        if (focused || Arena.Enabled || Versus.Active || Time.timeScale == 0f) return;
+        if (focused || Arena.Enabled || Versus.Active || Time.timeScale == 0f || Pip.Watching) return;
+        if (PlayerPrefs.GetInt("lt.autopause", 1) != 1) return; // 자동 일시정지를 끈 경우
         if (GameManager.I == null || !GameManager.I.isGameStarted || GameManager.I.IsGameOver) return;
         TogglePause();
     }
