@@ -1,0 +1,46 @@
+name: Line Tactics Lab
+on:
+  workflow_dispatch:
+    inputs:
+      seed:
+        description: Initial seed
+        type: number
+        default: 42
+      pairs:
+        description: Mirrored pairs (1-10)
+        type: number
+        default: 1
+      limit:
+        description: Game seconds per match (30-1800)
+        type: number
+        default: 600
+permissions:
+  contents: read
+concurrency:
+  group: line-tactics-lab
+  cancel-in-progress: false
+jobs:
+  simulate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, line-tactics-unity]
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+          persist-credentials: false
+      - name: Run mirrored matches
+        env:
+          SEED: ${{ inputs.seed }}
+          PAIRS: ${{ inputs.pairs }}
+          LIMIT: ${{ inputs.limit }}
+        shell: bash
+        run: python tools/lab.py --seed "$SEED" --pairs "$PAIRS" --limit "$LIMIT"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: matches-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            Library/LineTacticsLab/*/*.json
+            Library/LineTacticsLab/*/state.txt
+          retention-days: 7
