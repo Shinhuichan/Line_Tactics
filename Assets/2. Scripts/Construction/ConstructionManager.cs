@@ -628,6 +628,7 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
             else if (main != null && LaneMap.LaneOf(p.x) == lane && (p.y - main.transform.position.y) * (at.y - p.y) > 0f) foes++; // 길목을 막고 있다
         }
         if (foes > 2) return false; // 정찰 한둘은 일꾼이 무릅쓴다
+        if (ExpansionScout.Refuses(teamTag, side, at)) return false;
         bool deep = main != null && at.y * main.transform.position.y < 0f && !IsCenter(at);
         return !deep || friends >= 4;
     }

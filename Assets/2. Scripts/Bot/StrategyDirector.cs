@@ -34,6 +34,7 @@ public class StrategyDirector : MonoBehaviour
         CastleCare.Reset();
         SurrenderCare.Reset();
         PartBot.Reset();
+        ExpansionScout.Reset();
         for (int i = 0; i < 2; i++) regroupUntil[i] = waryUntil[i] = beaten[i] = 0f;
         for (int team = 0; team < 2; team++)
         {
