@@ -361,8 +361,8 @@ public partial class UnitController
                 rayTimer -= rayStacks * step;
             }
             rayLast = Time.time;
-            rayStacks = Mathf.Min(3, (int)((Time.time - rayTimer) / step));
-            damage *= 1f + 0.5f * rayStacks;
+            rayStacks = Mathf.Min(6, (int)((Time.time - rayTimer) / step));
+            damage *= 1f + 0.25f * rayStacks;
         }
         else if (unitType == UnitType.SkyBlade && firstStrike) { damage *= 2f; firstStrike = false; }
 
