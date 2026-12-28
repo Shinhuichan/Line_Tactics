@@ -143,7 +143,7 @@ public class ArcherAbility : UnitAbility
             isSiegeMode = (EnemyBot.enemyState == TacticalState.Siege);
         }
 
-        if (isSiegeMode) return false; 
+        if (isSiegeMode || owner.IsStaticUnit) return false; // 수비병은 물러나지 않는다
 
         transform.Translate(Vector3.down * recoilDistance);
         return false; 

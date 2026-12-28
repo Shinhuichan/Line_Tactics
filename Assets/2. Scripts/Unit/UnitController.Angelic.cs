@@ -350,12 +350,12 @@ public partial class UnitController
     private void AngelStrike(UnitController target)
     {
         float damage = attackDamage;
-        if (unitType == UnitType.Radiant || unitType == UnitType.Sentinel) // 수비 광휘병도 같은 광선. 광휘병 연구는 받지 않는다.
+        if (UnitKinds.Origin(unitType) == UnitType.Radiant) // 수비 광휘병도 같은 광선과 광휘병 연구를 받는다.
         {
-            float step = unitType == UnitType.Radiant && Has("FOCUS_LIGHT") ? 1f : 2f;
+            float step = Has("FOCUS_LIGHT") ? 1f : 2f;
             if (rayTarget != target.gameObject || Time.time - rayLast > 2f)
             {
-                rayStacks = unitType == UnitType.Radiant && Has("LINGERING_LIGHT") ? rayStacks / 2 : 0;
+                rayStacks = Has("LINGERING_LIGHT") ? rayStacks / 2 : 0;
                 rayTarget = target.gameObject;
                 rayTimer = Time.time;
                 rayTimer -= rayStacks * step;

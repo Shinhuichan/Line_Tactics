@@ -439,6 +439,7 @@ public partial class UnitController : MonoBehaviour
         multiplierMoveSpeed = 1.0f;
         multiplierCooldown = 1.0f;
         militia = false;
+        triumphAt = -1f;
 
         this.isDead = false;
         InitUI(); // UI 슬라이더 연결
@@ -452,6 +453,13 @@ public partial class UnitController : MonoBehaviour
 
         // 🛠️ [핵심 수정 1] Ability 초기화를 스탯 계산보다 '먼저' 해야 함!
         // 그래야 GiantAbility가 owner를 알고 있는 상태에서 UpdateGiantStats를 수행할 수 있음.
+        // 수비 장궁병 틀에는 능력이 없다. 장궁병의 불화살을 그대로 붙인다(수비 시체병 틀은 시체병 것이라 이미 있다).
+        if (data.type == UnitType.BaseArcher && myAbility == null)
+        {
+            var fire = gameObject.AddComponent<ArcherAbility>();
+            fire.fireRange = 4f; fire.fireDamage = 15f; fire.fireCooldown = 10f; // 장궁병 틀의 값
+            myAbility = fire;
+        }
         if (myAbility != null) myAbility.Initialize(this);
 
         // 스탯 계산 (이제 Ability가 owner를 아는 상태이므로 안전함)
@@ -479,6 +487,24 @@ public partial class UnitController : MonoBehaviour
     {
         isAttackMoving = false;
     }
+
+    // 승전보: 아군 거점의 원 안에서 적을 처치하면 최대 체력의 5%를 되찾는다. 한 번에 여럿을 잡아도 한 번.
+    // 수비병과 길목 건물은 받지 않고, 소환체를 잡은 것과 소환체가 잡은 것은 주인에게 주지 않는다.
+    private const float TRIUMPH_HEAL = 0.05f, TRIUMPH_REACH = 7.5f;
+    private float triumphAt = -1f;
+    private void Triumph(UnitController foe)
+    {
+        if (isDead || IsStaticUnit || UnitKinds.IsCastle(unitType) || foe.IsSummon || foe.IsStaticUnit || CompareTag(foe.tag) || Time.time == triumphAt) return;
+        foreach (var b in BaseController.activeBases)
+        {
+            if (b == null || !b.isConstructed || !b.CompareTag(tag) || (b.transform.position - transform.position).sqrMagnitude > TRIUMPH_REACH * TRIUMPH_REACH) continue;
+            triumphAt = Time.time;
+            Triumphs++;
+            Heal(maxHP * TRIUMPH_HEAL, false);
+            return;
+        }
+    }
+    public static int Triumphs; // 모의 시험에서 센다
 
     // 민방위: 맞서는 일꾼이 잠깐 강해진다.
     private bool militia;
@@ -614,10 +640,13 @@ public partial class UnitController : MonoBehaviour
         RecalculateStats(); // 즉시 반영
     }
 
-    void Update()
+    // 차례가 끝나면 주인을 지운다. 코루틴처럼 차례 밖에서 주는 피해가 남의 처치가 되지 않게 한다.
+    void Update() { try { Turn(); } finally { Lab.Actor = null; } }
+
+    private void Turn()
     {
         if (isDead || Versus.Puppet) return;
-        if (Lab.Active) Lab.Actor = this;
+        Lab.Actor = this; // 지금 누구의 차례인가: 처치(승전보)와 실험실 피해 기록이 쓴다
         KeepOnRoad();
         Barrier();
 
@@ -1183,6 +1212,7 @@ public partial class UnitController : MonoBehaviour
         if (isDead || caster == null || caster.isDead || !caster.gameObject.activeInHierarchy || caster.CompareTag(tag)) return;
         if (UpgradeManager.I == null || !UpgradeManager.I.IsAbilityActive(HARVEST_KEY, caster.tag)) return;
         float before = currentHP + currentShield;
+        Lab.Actor = caster;
         TakeDamage(caster.attackDamage);
         float dealt = Mathf.Max(0f, before - Mathf.Max(0f, currentHP) - currentShield);
         if (dealt > 0f) caster.Heal(dealt, true);
@@ -2537,7 +2567,12 @@ public partial class UnitController : MonoBehaviour
         if (hpSlider != null) hpSlider.value = currentHP;
         UpdateHealthColor();
 
-        if (currentHP <= 0 && !TryRescue() && !TryCocoon()) Die();
+        if (currentHP <= 0 && !TryRescue() && !TryCocoon())
+        {
+            var by = Lab.Actor;
+            Die();
+            if (by != null) by.Triumph(this);
+        }
     }
 
     void UpdateHealthColor()

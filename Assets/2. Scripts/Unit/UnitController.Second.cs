@@ -69,7 +69,7 @@ public partial class UnitController
         lastSpot = transform.position;
         stillTime = still ? stillTime + Time.deltaTime : 0f;
 
-        bool nowPlanted = unitType == UnitType.Archer && stillTime >= 3f && Has("STANCE_SHOT");
+        bool nowPlanted = UnitKinds.Origin(unitType) == UnitType.Archer && stillTime >= 3f && Has("STANCE_SHOT");
         bool nowSmoked = Time.time < smokedUntil;
         if (nowPlanted != planted || nowSmoked != smoked) { planted = nowPlanted; smoked = nowSmoked; RecalculateStats(); }
 
@@ -194,7 +194,7 @@ public partial class UnitController
     {
         if (unitType == UnitType.Bomber && Has("ACID"))
             zones.Add(new Zone { where = transform.position, team = gameObject.tag, until = Time.time + 4f, radius = 1.5f, armorBreak = 10f });
-        if (unitType == UnitType.Corpse && Has("CORPSE_BURST"))
+        if (UnitKinds.Origin(unitType) == UnitType.Corpse && Has("CORPSE_BURST"))
             zones.Add(new Zone { where = transform.position, team = gameObject.tag, until = Time.time + 4f, radius = 1.5f, dps = 8f });
         if (unitType == UnitType.Balloon && Has("PARATROOPER")) Drop();
         if (isPetrified)
@@ -247,6 +247,7 @@ public partial class UnitController
             if (Time.time >= zone.until) { zones.RemoveAt(i); continue; }
             if (zone.dps <= 0f || Time.time < zone.next) continue;
             zone.next = Time.time + 0.5f;
+            Lab.Actor = null; // 남은 구름은 주인이 없다
             foreach (var u in activeUnits.ToArray())
                 if (u != null && !u.isDead && u.gameObject.tag != zone.team && !u.isFlyingUnit &&
                     Vector3.Distance(u.transform.position, zone.where) <= zone.radius)

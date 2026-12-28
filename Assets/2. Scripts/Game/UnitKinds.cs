@@ -21,6 +21,9 @@ public static class UnitKinds
     public static bool IsHuge(UnitType t, bool monarch = false) => monarch || t == UnitType.Giant || t == UnitType.Luminar;
     public static string SizeText(UnitType t, bool monarch = false) => IsHuge(t, monarch) ? "거대형" : "일반형";
 
+    // 수비병은 원본과 같은 유닛이다. 원본의 수치 조정과 연구는 수비병에도 똑같이 적용한다(값과 거점 방어용 체력·사거리는 따로).
+    public static UnitType Origin(UnitType t) => t == UnitType.BaseArcher ? UnitType.Archer : t == UnitType.BaseCorpse ? UnitType.Corpse
+        : t == UnitType.Sentinel ? UnitType.Radiant : t;
     public static bool IsCastle(UnitType t) => t == UnitType.BaseArcher || t == UnitType.BaseCorpse || t == UnitType.Sentinel;
     public static UnitType Worker(UnitRace race) =>
         race == UnitRace.Demonic ? UnitType.Slave : race == UnitRace.Angelic ? UnitType.AngelServant : UnitType.Worker;

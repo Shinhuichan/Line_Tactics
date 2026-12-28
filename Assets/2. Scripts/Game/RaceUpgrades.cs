@@ -188,7 +188,7 @@ public static class RaceUpgrades
                    key == "SHIELD_CYCLE" || key == "SANCTUARY" || key == "RETURN_LIGHT" || key == "CORPSE_FEAST" ||
                    key == "BLOOD_PACT" || key == "COMRADES";
         }
-        return d.targetType == UpgradeTargetType.AllUnits || d.targetType == UpgradeTargetType.SpecificUnit && d.specificUnit == u.unitType;
+        return d.targetType == UpgradeTargetType.AllUnits || d.targetType == UpgradeTargetType.SpecificUnit && d.specificUnit == UnitKinds.Origin(u.unitType);
     }
 
     public static UpgradeData Find(UpgradeManager m, string key) => m.allUpgrades.Find(u => u != null && u.id == "lt." + key);
