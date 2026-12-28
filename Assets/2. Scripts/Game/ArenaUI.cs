@@ -165,7 +165,9 @@ public class ArenaUI : MonoBehaviour
     private bool direct; // 직접 플레이 화면의 2대2 설정 창(내 자리는 사람이라 빼고 보여 준다)
     private int net = -1; // 온라인 대기실에서 설정 중인 BOT 자리(1~3). 아니면 -1
 
-    private static string SeatName(int s) => LaneMap.Team ? Sides.Color(s / 2) + " " + (s % 2 + 1) : Sides.Color(s / 2);
+    private static string SeatName(int s) => !LaneMap.Team ? Sides.Color(s / 2) : Sides.Color(s / 2) + (LaneMap.Top(s < 2 ? "Player" : "Enemy", s % 2 == 1) ? " 위" : " 아래");
+    // 2대2에서 i번째 칸에 놓을 자리: 편마다 위쪽 자리가 먼저다.
+    private static int Ordered(int i) => !LaneMap.Team ? i : i / 2 * 2 + (LaneMap.Top(i < 2 ? "Player" : "Enemy", false) == (i % 2 == 0) ? 0 : 1);
     private Difficulty.Level LevelOf(int s) => net >= 0 ? NetBots.Level[net] : s % 2 == 1 ? Arena.MateLevels[s / 2] : direct ? Difficulty.Current : Arena.Levels[s / 2];
     private int RaceOf(int s) => net >= 0 ? NetBots.Race[net] : s % 2 == 1 ? Arena.MateRace[s / 2] : s == 0 ? Arena.MyRace : direct ? Arena.DirectEnemy : Arena.EnemyRace;
 
@@ -235,7 +237,7 @@ public class ArenaUI : MonoBehaviour
             // 2대2는 자리 넷을 탭으로 골라 하나씩 정한다.
             for (int i = 0; i < 4; i++)
             {
-                int s = i;
+                int s = Ordered(i);
                 Ltk.Button(panel, 10f + i % 2 * 213f, 62f + i / 2 * 66f, 207f, 58f, $"{SeatName(s)} · {Difficulty.Name(LevelOf(s))}",
                            seat == s ? (s < 2 ? Ltk.Blue : Ltk.Red) : Ltk.Card, seat == s ? Ltk.Cream : Ltk.Ink,
                            () => { seat = s; DrawLobby(); }, 20f);
@@ -280,7 +282,7 @@ public class ArenaUI : MonoBehaviour
         Ltk.Text(panel, 10f, 12f, 420f, 44f, title, 32f, Ltk.Ink, TextAlignmentOptions.Center);
         if (special) Ltk.Text(panel, 14f, 56f, 412f, 66f, Practice.Active ? Practice.All[Practice.Current].about : Challenge.All[Challenge.Current].Both, 20f, Ltk.Ink, TextAlignmentOptions.Center);
 
-        Ltk.Text(panel, 14f, 126f, 412f, 30f, "내 종족", 24f, Ltk.Blue);
+        Ltk.Text(panel, 14f, 126f, 412f, 30f, LaneMap.Team ? $"내 종족 ({LaneMap.Name(LaneMap.MainLane("Player"))} 왕성)" : "내 종족", 24f, Ltk.Blue);
         RaceRow(panel, 160f, Arena.SoloRace, value => { Arena.SoloRace = value; DrawLobby(); });
 
         float y = 222f;
@@ -289,15 +291,15 @@ public class ArenaUI : MonoBehaviour
             if (seat < 1) seat = 1;
             for (int i = 1; i < 4; i++)
             {
-                int s = i;
-                string who = s == 1 ? Sides.Color(0) + " BOT" : $"{Sides.Color(1)} BOT {s - 1}";
+                int s = i == 1 ? 1 : Ordered(i);
+                string who = SeatName(s) + " BOT";
                 Ltk.Button(panel, 10f + (i - 1) * 142f, y, 136f, 54f, who, seat == s ? (s < 2 ? Ltk.Blue : Ltk.Red) : Ltk.Card, seat == s ? Ltk.Cream : Ltk.Ink,
                            () => { seat = s; DrawLobby(); }, 22f);
             }
             y += 62f;
         }
         else seat = 2; // 상대 BOT
-        Ltk.Text(panel, 14f, y, 412f, 30f, LaneMap.Team ? (seat == 1 ? Sides.Color(0) + " BOT (팀원)" : $"{Sides.Color(1)} BOT {seat - 1}") : Sides.Color(1) + " BOT", 24f, seat < 2 ? Ltk.Blue : Ltk.Red);
+        Ltk.Text(panel, 14f, y, 412f, 30f, LaneMap.Team ? SeatName(seat) + (seat == 1 ? " BOT (팀원)" : " BOT") : Sides.Color(1) + " BOT", 24f, seat < 2 ? Ltk.Blue : Ltk.Red);
         if (Challenge.EnemyRace >= 0) Ltk.Text(panel, 14f, y + 34f, 412f, 48f, $"상대 {Challenge.StageName} ({Challenge.Stage + 1}/3)", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         else RaceRow(panel, y + 34f, RaceOf(seat), value => { SetRace(value); DrawLobby(); });
         if (Practice.Active) Ltk.Text(panel, 14f, y + 88f, 412f, 48f, "적은 먼저 공격하지 않습니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
@@ -366,8 +368,8 @@ public class ArenaUI : MonoBehaviour
         }
         for (int i = 0; i < count; i++)
         {
-            int s = first + i * step;
-            string label = direct ? (s == 1 ? Sides.Color(0) + " BOT" : $"{Sides.Color(1)} BOT {s - 1}") : SeatName(s);
+            int s = !LaneMap.Team ? first + i * step : !direct ? Ordered(i) : i == 0 ? 1 : Ordered(i + 1);
+            string label = direct ? LaneMap.Team ? SeatName(s) + " BOT" : Sides.Color(1) + " BOT" : SeatName(s);
             Ltk.Button(panel, 12f + i * width, 14f, width - 6f, 40f, $"{label} {Difficulty.Name(LevelOf(s))}",
                        seat == s ? (s < 2 ? Ltk.Blue : Ltk.Red) : Ltk.Card, seat == s ? Ltk.Cream : Ltk.Ink,
                        () => { seat = s; Redrawn(); }, 20f);

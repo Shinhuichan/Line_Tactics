@@ -37,7 +37,7 @@ namespace LineTacticsArt
         Material plain;
 
         // 2대2의 팀원 병력은 원래 모습이다.
-        string WantSkin => LaneMap.Team && unit.mate ? "" : Skins.Worn(gameObject.tag, unit.unitRace);
+        string WantSkin => Skins.Worn(gameObject.tag, unit.unitRace, LaneMap.Team && unit.mate);
 
         bool BoneArcher => unit.unitType == UnitType.Skeleton && unit.isRangedUnit;
 

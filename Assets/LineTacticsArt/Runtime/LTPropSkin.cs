@@ -82,7 +82,7 @@ namespace LineTacticsArt
             // 짓는 중에는 움직임 그림을 돌리지 않는다. 연기나 후광이 오르내리면 건물이 커졌다 작아지는 것처럼 보인다.
             int tick = unfinished ? 0 : Mathf.FloorToInt(Time.time * 8f);
             Sprite sprite = null;
-            string skin = building != null && !TeamMate.Owns(building) ? Skins.Worn(gameObject.tag, building.buildingRace) : "";
+            string skin = building != null ? Skins.Worn(gameObject.tag, building.buildingRace, TeamMate.Owns(building)) : "";
             // 짓는 중에는 진행률에 맞는 공사 그림을 쓴다. 크기 계산은 원래 시트 값을 그대로 쓰므로 바닥이 흔들리지 않는다.
             bool staged = false;
             if (unfinished && skin.Length > 0)

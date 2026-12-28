@@ -17,7 +17,7 @@ public static class Sides
         if (GameManager.I == null) return Color(team);
         string race = RaceOf(team, mate);
         bool twins = LaneMap.Team && TeamMate.Of(team == 0 ? "Player" : "Enemy") != null && RaceOf(team, false) == RaceOf(team, true);
-        return Color(team) + " " + race + (twins ? mate ? " 2" : " 1" : "");
+        return Color(team) + " " + race + (twins ? LaneMap.Top(team == 0 ? "Player" : "Enemy", mate) ? " 위" : " 아래" : "");
     }
 
     // 편 전체의 이름. 2대2는 두 자리를 묶어 "파랑 팀"으로 부른다.

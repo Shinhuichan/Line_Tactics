@@ -50,7 +50,7 @@ public class VsStage : MonoBehaviour
         float box = team ? 520f : 720f, wide = team ? 320f : 640f;
         for (int i = 0; i < view.count; i++)
         {
-            float x = team ? Pair[i] : Solo[i];
+            float x = !team ? Solo[i] : Pair[i % 2 + (Upper(i) ? 0 : 2)]; // 위쪽 자리를 왼쪽에 둔다
             view.shadows[i] = Raw(root, x - box * 0.24f, FOOT_Y - box * 0.06f, box * 0.48f, box * 0.12f, Stage.Shadow);
             var lord = Ltk.Box(root, x - box * 0.5f, FOOT_Y + box * Stage.Foot - box, box, box, Color.white, false);
             lord.raycastTarget = false;
@@ -75,6 +75,8 @@ public class VsStage : MonoBehaviour
         }
         view.Update();
     }
+
+    private static bool Upper(int i) => LaneMap.Top(i % 2 == 0 ? "Player" : "Enemy", i >= 2);
 
     private static RawImage Raw(Transform parent, float x, float y, float width, float height, Texture texture)
     {
@@ -106,7 +108,7 @@ public class VsStage : MonoBehaviour
             bool solo = LobbyUI.Current == LobbyUI.Screens.Solo;
             int race = mate ? Arena.MateRace[t] : t == 0 ? (solo ? Arena.SoloRace : Arena.MyRace)
                      : !solo ? Arena.EnemyRace : Challenge.EnemyRace >= 0 ? Challenge.EnemyRace : Arena.DirectEnemy;
-            string skin = race < 0 || mate ? "" : Skins.Worn(t == 0 ? "Player" : "Enemy", (UnitRace)race); // 팀원은 스킨을 입지 않는다
+            string skin = race < 0 ? "" : Skins.Worn(t == 0 ? "Player" : "Enemy", (UnitRace)race, mate);
             string key = race + "|" + skin;
             if (key != shown[i]) { shown[i] = key; since[i] = Time.unscaledTime; }
             var sprite = race < 0 ? null : Stage.Monarch((UnitRace)race, skin, Time.unscaledTime - since[i]);
@@ -115,7 +117,7 @@ public class VsStage : MonoBehaviour
             shadows[i].enabled = sprite != null;
             unknown[i].enabled = race < 0;
             names[i].text = race < 0 ? "" : Protect.MonarchName((UnitRace)race);
-            sides[i].text = Sides.Color(t) + (count == 4 ? " " + (mate ? 2 : 1) : "") + " " + (race < 0 ? "무작위" : Modes.RaceName(race));
+            sides[i].text = Sides.Color(t) + (count == 4 ? (Upper(i) ? " 위" : " 아래") + (solo && i == 0 ? "(나)" : "") : "") + " " + (race < 0 ? "무작위" : Modes.RaceName(race));
         }
     }
 }
