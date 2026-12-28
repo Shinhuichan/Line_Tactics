@@ -20,9 +20,9 @@ public class RecordUpload : MonoBehaviour
     };
 
     // 기록에 남는 게임 버전. 게임 내용(수치, 규칙)을 바꿔 올릴 때마다 올린다. 기록실에서 버전별로 나눠 본다.
-    public const string GAME_VERSION = "12-28f";
+    public const string GAME_VERSION = "12-28h";
     // GAME_VERSION을 올릴 때마다 1 올린다. 드라이브 스크립트가 이 줄을 읽어, 5버전 이상 지난 기록을 휴지통으로 보낸다.
-    public const int GAME_BUILD = 7;
+    public const int GAME_BUILD = 9;
 
     private const int WAITING = 200;      // 보내지 못한 것은 이만큼만 남긴다
     private const int LIMIT = 900000;     // zip 하나의 크기. 드라이브 스크립트의 한도(약 1MB)보다 작게

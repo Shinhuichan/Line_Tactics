@@ -100,6 +100,7 @@ public static class RaceUpgrades
         Add(m, "STORE_1", "창고 증축 1", "철재·기름 보관량 +25%", UnitRace.Humanic, 150, 50, null, null, false, true);
         Add(m, "STORE_2", "창고 증축 2", "철재·기름 보관량 +25% (합계 +50%)", UnitRace.Humanic, 300, 125, "STORE_1", null, false, true);
         Add(m, "STORE_3", "창고 증축 3", "철재·기름 보관량 +50% (합계 +100%)", UnitRace.Humanic, 500, 250, "STORE_2", null, false, true);
+        Add(m, "MILITIA", "민방위", "거점이 밀려 맞서는 일꾼이 20초 동안 체력 +50%, 공격력 2배 (60초마다)", UnitRace.Humanic, 100, 50, null, null, false, true);
         Exclusive(m, "DOCTRINE_BOND", "DOCTRINE_SOLITUDE");
         Exclusive(m, "DOCTRINE_PHALANX", "DOCTRINE_MARCH");
         Exclusive(m, "DOCTRINE_RAMPAGE", "DOCTRINE_UNDYING");
@@ -114,6 +115,21 @@ public static class RaceUpgrades
         if (bonus <= 0f) return;
         if (team == "Enemy") { if (EnemyResourceManager.I != null) EnemyResourceManager.I.Expand(bonus); }
         else if (ResourceManager.I != null) ResourceManager.I.Expand(bonus);
+    }
+
+    // 봇: 거점이 한 번이라도 밀리면 여유가 있을 때 민방위를 연구한다.
+    public static void BotMilitia(string team)
+    {
+        var m = UpgradeManager.I;
+        var d = m != null ? Find(m, "MILITIA") : null;
+        if (d == null || m.IsUnlocked(d, team) || m.IsResearching(d, team) || !m.IsResearchable(d, team)) return;
+        bool pushed = false;
+        foreach (var b in BaseController.activeBases)
+            if (b != null && b.CompareTag(team) && WorkerShelter.Pushed(b)) { pushed = true; break; }
+        if (!pushed) return;
+        bool can = team == "Enemy" ? EnemyResourceManager.I != null && EnemyResourceManager.I.CheckCost(d.ironCost, d.oilCost)
+                                   : ResourceManager.I != null && ResourceManager.I.CheckCost(d.ironCost, d.oilCost);
+        if (can) m.PurchaseUpgrade(d, team);
     }
 
     // 봇: 창고가 거의 차면 다음 단계를 연구한다. 넘쳐 버리는 자원을 줄인다.
@@ -165,6 +181,7 @@ public static class RaceUpgrades
         if (unitOf.TryGetValue(d.id ?? "", out var unit) || unitOf.TryGetValue(d.name, out unit)) return unit == type;
         if (d.id != null && d.id.StartsWith("lt."))
         {
+            if (key == "MILITIA") return UnitKinds.IsWorker(u.unitType);
             if (key.Contains("_ATK_")) return !UnitKinds.CannotAttack(u.unitType);
             if (key == "FIELD_WORKS") return false; // 거점 건물의 방어력이라 유닛에는 붙지 않는다
             return key.StartsWith("HUMAN_DEF") || key.StartsWith("DEMON_HP") || key.StartsWith("ANGEL_SHIELD") || key.StartsWith("DOCTRINE") ||
@@ -194,6 +211,7 @@ public static class RaceUpgrades
         d.raceRequirement = race;
         d.isCommonUpgrade = common;
         if (common) d.icon = Resources.Load<Sprite>("LTArt/Icons/Upgrade_" + key);
+        if (common && d.icon == null) d.icon = Resources.Load<Sprite>("LTArt/Icons/Unit_Worker"); // 그림이 오기 전
         d.ironCost = iron; d.oilCost = oil;
         d.preRequisites = new List<UpgradeData>();
         if (before != null)

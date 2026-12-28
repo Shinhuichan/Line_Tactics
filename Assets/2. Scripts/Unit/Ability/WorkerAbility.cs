@@ -88,6 +88,7 @@ public class WorkerAbility : UnitAbility
         EndRoadJob();
         shelter = defending = null;
         ordered = false;
+        militiaUntil = militiaReady = 0f;
         currentMaxCapacity = 10; 
 
         FindAndJoinNearestBase();
@@ -245,7 +246,15 @@ public class WorkerAbility : UnitAbility
         currentState = WorkerState.Attack;
         owner.isManualMove = true;
         owner.StopMoving();
+        if (Time.time >= militiaReady && UnitController.Researched("MILITIA", owner.tag))
+        {
+            militiaUntil = Time.time + 20f;
+            militiaReady = Time.time + 60f;
+            owner.Militia(true);
+        }
     }
+
+    private float militiaUntil, militiaReady;
 
     private bool StillDefending => currentState == WorkerState.Attack && owner.isManualMove && owner.squadSlot < 0;
 
@@ -281,6 +290,7 @@ public class WorkerAbility : UnitAbility
 
     public override void OnUpdate()
     {
+        if (militiaUntil > 0f && Time.time >= militiaUntil) { militiaUntil = 0f; owner.Militia(false); }
         if (shelter != null && currentState != WorkerState.Building) { ProcessShelter(); return; }
         switch (currentState)
         {

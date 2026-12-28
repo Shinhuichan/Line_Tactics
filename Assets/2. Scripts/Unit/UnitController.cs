@@ -438,6 +438,7 @@ public partial class UnitController : MonoBehaviour
         multiplierAttack = 1.0f;
         multiplierMoveSpeed = 1.0f;
         multiplierCooldown = 1.0f;
+        militia = false;
 
         this.isDead = false;
         InitUI(); // UI 슬라이더 연결
@@ -477,6 +478,15 @@ public partial class UnitController : MonoBehaviour
     public void CancelAttackMove()
     {
         isAttackMoving = false;
+    }
+
+    // 민방위: 맞서는 일꾼이 잠깐 강해진다.
+    private bool militia;
+    public void Militia(bool on)
+    {
+        if (militia == on) return;
+        militia = on;
+        RecalculateStats();
     }
 
     // 🌟 [핵심 수정] 스탯 재계산 로직
@@ -575,6 +585,7 @@ public partial class UnitController : MonoBehaviour
         ApplyRaceUpgrades();
         maxHP *= protectPower;
         attackDamage *= protectPower;
+        if (militia) { maxHP *= 1.5f; attackDamage *= 2f; }
 
         // UI 갱신
         if (hpSlider != null) hpSlider.maxValue = maxHP;
