@@ -247,6 +247,7 @@ public partial class UnitController
             if (Time.time >= zone.until) { zones.RemoveAt(i); continue; }
             if (zone.dps <= 0f || Time.time < zone.next) continue;
             zone.next = Time.time + 0.5f;
+            Lab.Actor = null; // 남은 구름은 주인이 없다
             foreach (var u in activeUnits.ToArray())
                 if (u != null && !u.isDead && u.gameObject.tag != zone.team && !u.isFlyingUnit &&
                     Vector3.Distance(u.transform.position, zone.where) <= zone.radius)
