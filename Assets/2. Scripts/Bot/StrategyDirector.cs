@@ -434,7 +434,7 @@ public class StrategyDirector : MonoBehaviour
         return fits.Count > 0 ? fits[Random.Range(0, fits.Count)] : plan;
     }
 
-    // 거인병·광휘포는 때리지 못하는 공중 병력(기구병·석상병·천검사)으로, 휴머닉은 방주를 노포병으로 상대한다.
+    // 거인병·천벌포는 때리지 못하는 공중 병력(기구병·석상병·천검사)으로, 휴머닉은 방주를 노포병으로 상대한다.
     // 상대 하나에 둘까지만 갖춘다.
     private void AnswerTags()
     {

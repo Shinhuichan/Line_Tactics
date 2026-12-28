@@ -65,7 +65,7 @@ public partial class UnitController
 
     private float dazzledUntil; // 눈부심: 이때까지 공격이 느리다
 
-    // 광휘포는 기계에 1.5배.
+    // 천벌포는 기계에 1.5배.
     private float SiegeBonus => unitType == UnitType.Luminar ? UnitKinds.MACHINE_BONUS : 1f;
 
     // 심판관의 빛기둥: 맞은 적 둘레의 다른 적에게도 피해.
@@ -350,19 +350,19 @@ public partial class UnitController
     private void AngelStrike(UnitController target)
     {
         float damage = attackDamage;
-        if (unitType == UnitType.Radiant)
+        if (unitType == UnitType.Radiant || unitType == UnitType.Sentinel) // 수비 광휘병도 같은 광선. 광휘병 연구는 받지 않는다.
         {
-            float step = Has("FOCUS_LIGHT") ? 1f : 2f;
+            float step = unitType == UnitType.Radiant && Has("FOCUS_LIGHT") ? 1f : 2f;
             if (rayTarget != target.gameObject || Time.time - rayLast > 2f)
             {
-                rayStacks = Has("LINGERING_LIGHT") ? rayStacks / 2 : 0;
+                rayStacks = unitType == UnitType.Radiant && Has("LINGERING_LIGHT") ? rayStacks / 2 : 0;
                 rayTarget = target.gameObject;
                 rayTimer = Time.time;
                 rayTimer -= rayStacks * step;
             }
             rayLast = Time.time;
-            rayStacks = Mathf.Min(3, (int)((Time.time - rayTimer) / step));
-            damage *= 1f + 0.5f * rayStacks;
+            rayStacks = Mathf.Min(6, (int)((Time.time - rayTimer) / step));
+            damage *= 1f + 0.25f * rayStacks;
         }
         else if (unitType == UnitType.SkyBlade && firstStrike) { damage *= 2f; firstStrike = false; }
 
