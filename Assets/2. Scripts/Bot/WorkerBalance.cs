@@ -29,7 +29,7 @@ public static class WorkerBalance
         foreach (var b in iron.Keys)
             foreach (var w in b.assignedWorkers)
             {
-                if (w == null || w.owner == null || w.owner.isDead || !w.gameObject.activeSelf || w.shelter != null || w.evacuatedFrom != null ||
+                if (w == null || w.owner == null || w.owner.isDead || !w.gameObject.activeSelf || w.shelter != null || w.defending != null ||
                     w.currentState == WorkerState.Building || w.currentState == WorkerState.Repairing || w.currentState == WorkerState.Attack) continue;
                 workers.Add(w);
                 if (w.targetResourceType == ResourceType.Oil) wantOil++;

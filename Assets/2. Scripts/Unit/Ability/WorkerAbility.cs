@@ -86,7 +86,8 @@ public class WorkerAbility : UnitAbility
         pendingResourceType = null;
         targetConstructionSite = null;
         EndRoadJob();
-        shelter = evacuatedFrom = null;
+        shelter = defending = null;
+        ordered = false;
         currentMaxCapacity = 10; 
 
         FindAndJoinNearestBase();
@@ -222,8 +223,52 @@ public class WorkerAbility : UnitAbility
         else currentMaxCapacity = oilCap;
     }
 
-    // 버티기와 대피(Game/WorkerShelter.cs)
-    [System.NonSerialized] public BaseController shelter, evacuatedFrom;
+    // 버티기와 방어(Game/WorkerShelter.cs)
+    [System.NonSerialized] public BaseController shelter, defending;
+    private bool ordered, minedBefore; // 싸우는 중에 다른 명령을 받았는가, 싸우기 전에 캐고 있었는가
+
+    // 밀리는 거점의 일꾼은 맞서 싸운다. 그사이에 받은 명령이 있으면 그 명령을 따르고 이번 싸움에는 다시 나서지 않는다.
+    public void Defend(BaseController home)
+    {
+        if (ordered || owner.squadSlot >= 0) return;
+        if (defending != null)
+        {
+            if (!StillDefending || assignedBase != defending) { ordered = true; defending = null; }
+            return;
+        }
+        if (currentState == WorkerState.Repairing && !autoRepair) return; // 명령받은 수리
+        StopRepair();
+        minedBefore = currentState == WorkerState.MovingToResource || currentState == WorkerState.Mining || currentState == WorkerState.ReturningToBase;
+        EndRoadJob();
+        defending = home;
+        pendingResourceType = null;
+        currentState = WorkerState.Attack;
+        owner.isManualMove = true;
+        owner.StopMoving();
+    }
+
+    private bool StillDefending => currentState == WorkerState.Attack && owner.isManualMove && owner.squadSlot < 0;
+
+    // 싸움이 끝나면 하던 일로 돌아간다. over 는 거점의 위험이 지나갔는가.
+    public void StandDown(bool over)
+    {
+        if (over) ordered = false;
+        if (defending == null) return;
+        bool mine = StillDefending;
+        defending = null;
+        if (!mine) return;
+        currentState = WorkerState.Idle;
+        owner.StopMoving();
+        if (minedBefore) SetStateToMine(targetResourceType);
+    }
+
+    private void Fight()
+    {
+        var foe = WorkerShelter.Foe(defending, owner);
+        Vector3 goal = foe != null ? foe.transform.position : defending.transform.position;
+        float stop = foe != null ? 0.8f : 4f;
+        if ((transform.position - goal).sqrMagnitude > stop * stop) MoveTowards(goal);
+    }
 
     // 들어갈 거점으로 걸어가서 안으로 숨는다. 나오면 하던 일을 다시 한다.
     private void ProcessShelter()
@@ -261,6 +306,7 @@ public class WorkerAbility : UnitAbility
                 break;
             case WorkerState.Attack:
                 if (owner.squadSlot >= 0) WhileEnlisted();
+                else if (defending != null && defending.gameObject.activeInHierarchy) Fight();
                 break;
         }
     }
@@ -298,7 +344,7 @@ public class WorkerAbility : UnitAbility
 
     // 캐던 자원이 거점에서 바닥났는가. 피난 중인 일꾼은 돌아갈 곳이 있어 그대로 둔다.
     private bool RanOut(ResourceType type) =>
-        HandLed && evacuatedFrom == null && assignedBase != null && assignedBase.isConstructed &&
+        HandLed && defending == null && assignedBase != null && assignedBase.isConstructed &&
         SpawnManager.I != null && SpawnManager.I.MatchSeconds > 3f && assignedBase.Exhausted(type);
 
     // 대기열로 돌아간다.
@@ -894,7 +940,7 @@ public class WorkerAbility : UnitAbility
     public bool Builds(UnitController work) => roadTarget == work && !goingBack && currentState == WorkerState.Building;
     private const float MEND_RATE = 60f;
     public bool Free => currentState != WorkerState.Building && currentState != WorkerState.Repairing &&
-                        (currentState != WorkerState.Attack || owner.squadSlot >= 0 && !owner.RecentlyHit) && shelter == null;
+                        (currentState != WorkerState.Attack || defending != null || owner.squadSlot >= 0 && !owner.RecentlyHit) && shelter == null;
 
     public void StartRoadJob(RoadWorks.Segment seg, UnitController work)
     {
@@ -914,7 +960,7 @@ public class WorkerAbility : UnitAbility
     {
         byte Place(BaseController b) => b == null ? (byte)255 : (byte)NetPlace.Of(b.transform.position, mine);
         w.Write((byte)currentState);
-        w.Write((byte)((int)targetResourceType | (int)heldResourceType << 1 | (evacuatedFrom != null ? 4 : 0) | (goingBack ? 8 : 0)));
+        w.Write((byte)((int)targetResourceType | (int)heldResourceType << 1 | (defending != null ? 4 : 0) | (goingBack ? 8 : 0)));
         w.Write((byte)Mathf.Clamp(currentLoad, 0, 255));
         w.Write((byte)Mathf.Clamp(currentMaxCapacity, 0, 255));
         w.Write(Place(assignedBase));
@@ -942,7 +988,7 @@ public class WorkerAbility : UnitAbility
         currentMaxCapacity = capacity;
         var place = NetPlace.Base(home);
         if (place != null && !place.CompareTag(tag)) place = null;
-        evacuatedFrom = (flags & 4) != 0 ? place : null;
+        defending = (flags & 4) != 0 ? place : null;
         if (place != assignedBase)
         {
             if (assignedBase != null) assignedBase.assignedWorkers.Remove(this);

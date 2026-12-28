@@ -129,6 +129,7 @@ public class WatchtowerView : MonoBehaviour
             string text = owner == 0 || owner == 1 ? $"감시탑 ({Sides.Team(owner)})" : "감시탑";
             bool visible = !FogView.Active || FogOfWar.Sees("Player", Watchtower.At(i));
             if (visible && Watchtower.Progress(i) > 0f) text += $" {Mathf.RoundToInt(Watchtower.Progress(i) * 100f)}%";
+            if (owner == 0 && Watchtower.Owner[i] == 0 && !Spectator.Active && !Versus.Puppet) text += $"\n<size=70%>보급까지 {Mathf.CeilToInt(Watchtower.SupplyIn(0))}초</size>";
             if (!Spectator.Active && !RoadPath.CrossOpen("Player")) text += "\n<size=70%>중앙 거점 필요</size>";
             labels[i].text = text;
             // 차지하는 중이면 테두리 안쪽 선이 그만큼 차오른다.

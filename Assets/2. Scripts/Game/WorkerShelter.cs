@@ -1,12 +1,12 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-// 양 팀 공통 일꾼 대피 규칙.
-// 버티는 거점의 일꾼은 거점 안으로 들어가고, 밀리는 거점의 일꾼은 안전한 거점으로 옮긴다.
-// 옮길 곳이 없으면 그 거점 안에서 버틴다. 위험이 지나가면 원래 자리로 돌아온다.
+// 양 팀 공통 일꾼 방어 규칙.
+// 거점이 밀리면 일꾼은 달아나지 않고 거점 근처에서 맞서 싸우고, 위험이 지나가면 하던 일로 돌아간다.
+// 명령이 먼저다: 버티기를 건 거점의 일꾼은 안으로 숨고, 싸우는 일꾼에게 다른 일을 시키면 그 일을 한다.
 public static class WorkerShelter
 {
-    private const float NEAR = 10f, CLEAR = 13f;
+    private const float NEAR = 10f, CLEAR = 13f, LEASH = 10f;
     private static readonly HashSet<BaseController> pushed = new HashSet<BaseController>();
     private static float timer;
 
@@ -79,86 +79,37 @@ public static class WorkerShelter
         {
             if (b == null || !b.isConstructed) continue;
             bool losing = pushed.Contains(b), holding = !(b.CompareTag("Player") && TeamMate.Owns(b)) && Holding(b); // 내 버티기 명령은 아군 일꾼에게 닿지 않는다
-            var safe = losing ? Safe(b) : null;
-            bool bare = losing && safe == null && Unguarded(b);
 
             foreach (var w in b.assignedWorkers.ToArray())
             {
                 if (w == null || w.owner == null || w.owner.isDead) continue;
                 if (w.currentState == WorkerState.Building) continue;
-                if (safe != null)
+                if (holding)
                 {
-                    if (w.evacuatedFrom == null) w.evacuatedFrom = b;
-                    w.shelter = null;
-                    // 안에 들어가 있던 일꾼도 꺼내서 보낸다.
-                    if (!w.gameObject.activeSelf) b.ReleaseWhere(u => u == w.owner);
-                    Move(w, safe);
+                    w.StandDown(!losing);
+                    w.shelter = b;
+                    continue;
                 }
-                else if (losing || holding)
-                {
-                    // 봇: 막을 것이 하나도 없는 거점에서 모두 숨으면 철이 끊겨 끝까지 못 막는다. 적이 바로 옆에 온 일꾼만 숨는다.
-                    if (losing && bare && !Near(w.owner, DANGER))
-                    {
-                        w.shelter = null;
-                        if (!w.gameObject.activeSelf) b.ReleaseWhere(u => u == w.owner);
-                    }
-                    else w.shelter = b;
-                }
-                else
-                {
-                    w.shelter = null;
-                    if (!w.gameObject.activeSelf) b.ReleaseWhere(u => u == w.owner);
-                    Return(w);
-                }
+                w.shelter = null;
+                if (!w.gameObject.activeSelf) b.ReleaseWhere(u => u == w.owner);
+                if (losing && Foe(b, w.owner) != null) w.Defend(b);
+                else w.StandDown(!losing);
             }
         }
     }
 
-    private const float DANGER = 3f;
-
-    private static bool Unguarded(BaseController b)
+    // 일꾼이 맞설 적: 거점 근처에서 일꾼이 때릴 수 있는 가장 가까운 적. 공중 적에게는 덤비지 않는다.
+    public static UnitController Foe(BaseController b, UnitController worker)
     {
-        int bit = b.CompareTag("Enemy") ? 2 : 1;
-        bool bot = bit == 2 ? !Versus.Human("Enemy") : PlayerBot.AutoPlaying;
-        return bot && (BotHelpers.GuardTeams & bit) != 0 && SpawnManager.CastleCount(b) == 0;
-    }
-
-    private static bool Near(UnitController worker, float range)
-    {
+        UnitController best = null;
+        float near = float.MaxValue;
         foreach (var u in UnitController.activeUnits)
-            if (Fighter(u) && !u.CompareTag(worker.tag) && (u.transform.position - worker.transform.position).sqrMagnitude < range * range) return true;
-        return false;
-    }
-
-    // 가장 가까운 안전한 거점. 캘 자원이 있는 곳을 먼저 고른다.
-    private static BaseController Safe(BaseController from)
-    {
-        BaseController best = null;
-        float score = float.MaxValue;
-        foreach (var b in BaseController.activeBases)
         {
-            if (b == null || b == from || !b.isConstructed || !b.CompareTag(from.tag) || pushed.Contains(b) || EnemyPower(b, NEAR) > 0f) continue;
-            float d = (b.transform.position - from.transform.position).magnitude + (b.HasIronNear || b.HasOilNear ? 0f : 1000f);
-            if (d < score) { score = d; best = b; }
+            if (u == null || u.isDead || u.IsStaticUnit || u.CompareTag(b.tag) || !worker.CanHit(u) ||
+                (u.transform.position - b.transform.position).sqrMagnitude >= LEASH * LEASH) continue;
+            float d = (u.transform.position - worker.transform.position).sqrMagnitude;
+            if (d < near) { near = d; best = u; }
         }
         return best;
-    }
-
-    private static void Return(WorkerAbility w)
-    {
-        var home = w.evacuatedFrom;
-        if (home == null) return;
-        if (!home.gameObject.activeInHierarchy || !home.CompareTag(w.tag)) { w.evacuatedFrom = null; return; }
-        if (pushed.Contains(home) || EnemyPower(home, CLEAR) > 0f) return;
-        w.evacuatedFrom = null;
-        if (w.assignedBase != home) Move(w, home);
-    }
-
-    private static void Move(WorkerAbility w, BaseController to)
-    {
-        var want = w.targetResourceType;
-        if (to.GetAvailableResource(want) == null) want = want == ResourceType.Iron ? ResourceType.Oil : ResourceType.Iron;
-        w.TransferBase(to);
-        w.SetStateToMine(want);
     }
 }

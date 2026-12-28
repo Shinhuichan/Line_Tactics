@@ -89,6 +89,7 @@ public abstract class TeamTactics : MonoBehaviour
         {
             tacticsTimer = 0f;
             DecideTacticalState();
+            ExpansionScout.Drive(brain);
             UpdateFrontline(); 
         }
     }

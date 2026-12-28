@@ -56,8 +56,40 @@ public static class StatsDatabase
     public static string RaceName(UnitRace race) =>
         race == UnitRace.Demonic ? "데모닉" : race == UnitRace.Angelic ? "엔젤릭" : "휴머닉";
 
+    // 게임 버전이 바뀌면 기록실의 종족 요약·유닛 기록·최근 경기를 처음부터 다시 쌓는다. 업적과 해금은 따로라 남는다.
+    public static void Expire()
+    {
+        int seen = PlayerPrefs.GetInt("lt.rec.build", 0);
+        if (seen == RecordUpload.GAME_BUILD) return;
+        if (seen != 0) // 버전을 적기 전부터 쌓인 기록은 다음 버전까지 둔다
+        {
+            try
+            {
+                if (File.Exists(FilePath))
+                {
+                    File.Delete(FilePath + ".prev");
+                    File.Move(FilePath, FilePath + ".prev"); // 직전 버전의 것 하나만 남겨 둔다
+                }
+                File.Delete(FilePath + ".bak");
+            }
+            catch (Exception e) when (e is IOException || e is UnauthorizedAccessException)
+            {
+                Debug.LogWarning($"지난 기록을 치우지 못했습니다: {e.Message}");
+                return;
+            }
+            for (int i = 0; i < 3; i++)
+            {
+                PlayerPrefs.DeleteKey("lt.rec.fast." + i);
+                PlayerPrefs.DeleteKey("lt.rec.kill." + i);
+            }
+        }
+        PlayerPrefs.SetInt("lt.rec.build", RecordUpload.GAME_BUILD);
+        PlayerPrefs.Save();
+    }
+
     public static Data Load()
     {
+        Expire();
         try
         {
             if (!File.Exists(FilePath)) return new Data();

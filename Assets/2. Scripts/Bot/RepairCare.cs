@@ -195,7 +195,7 @@ public static class RepairCare
         float nearest = 30f * 30f;
         foreach (var w in workers)
         {
-            if (!w.Free || !w.CanRepair || w.evacuatedFrom != null) continue;
+            if (!w.Free || !w.CanRepair || w.defending != null) continue;
             float d = (w.transform.position - at).sqrMagnitude;
             if (w.currentState == WorkerState.Idle) d *= 0.25f;
             if (d < nearest) { nearest = d; best = w; }

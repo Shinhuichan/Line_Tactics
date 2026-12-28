@@ -1,7 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-// 봇의 일꾼 살림: 죽은 만큼 다시 뽑고, 거점이 늘면 더 뽑고, 거점마다 나눠 배치한다. 대피는 Game/WorkerShelter.cs.
+// 봇의 일꾼 살림: 죽은 만큼 다시 뽑고, 거점이 늘면 더 뽑고, 거점마다 나눠 배치한다. 방어는 Game/WorkerShelter.cs.
 // 직접 조작하는 플레이어에게는 쓰지 않는다(일꾼은 직접 뽑는다).
 public class WorkerCare
 {
@@ -196,7 +196,7 @@ public class WorkerCare
         foreach (var w in workers)
         {
             if (move <= 0) break;
-            if (w.assignedBase != most || Busy(w) || w.shelter != null || w.evacuatedFrom != null) continue;
+            if (w.assignedBase != most || Busy(w) || w.shelter != null || w.defending != null) continue;
             Send(w, least);
             move--;
         }
