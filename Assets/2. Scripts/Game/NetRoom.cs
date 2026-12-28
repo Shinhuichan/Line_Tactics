@@ -48,6 +48,10 @@ public sealed class NetRoom : IDisposable
     public int Seat { get; private set; } // 내 자리
     // 자리마다 한 글자: 0 BOT(닫힘), 1 비어 있음, 2 들어옴, 3 종족 고름, 4 준비
     public string Layout { get; private set; } = "0000";
+    // 2대2에서 편 대표가 맡을 갈래(0 = 위쪽, 1 = 아래쪽). 팀원은 반대쪽이다. 방장이 판마다 뽑아 대기실에서부터 보여 준다.
+    public readonly int[] Lanes = new int[2];
+    public bool SeatTop(int seat) => (seat >= 2 ? 1 - Lanes[seat % 2] : Lanes[seat % 2]) == 0;
+    private void DrawLanes() { Lanes[0] = draw.Next(2); Lanes[1] = draw.Next(2); }
     public bool Has(int seat) => Layout[seat] >= '2';
     public int BotRivalRace = -1; // 방장: 상대 편 대표가 BOT일 때의 종족. -1 무작위
     // 2대2에서 편의 종족을 고르는 사람. 상대 편은 1번 자리, 그 자리가 BOT이면 3번
@@ -151,6 +155,7 @@ public sealed class NetRoom : IDisposable
             room.listener = new TcpListener(IPAddress.Any, port);
             room.listener.Start();
             room.Status = "상대를 기다립니다";
+            room.DrawLanes();
             room.Layout = room.MakeLayout();
         }
         catch (SocketException) { room.Fail("방을 만들 수 없습니다. 같은 PC에 방이 이미 열려 있는지 확인하세요", End.Refused); }
@@ -299,7 +304,7 @@ public sealed class NetRoom : IDisposable
         Send(peer, "SEAT " + seat);
     }
 
-    // 상대 편에 사람이 3번 자리에만 있으면 대표 자리로 옮긴다. 위·아래는 판마다 무작위라 달라지는 것이 없다.
+    // 상대 편에 사람이 3번 자리에만 있으면 대표 자리로 옮긴다. 대기실에서 본 위·아래는 그대로 맡는다.
     public void Compact()
     {
         if (Me != Role.Host) return;
@@ -309,6 +314,7 @@ public sealed class NetRoom : IDisposable
             if (At(captain) != null || At(mate) == null) continue;
             open[captain] = true;
             open[mate] = false;
+            Lanes[captain] = 1 - Lanes[captain];
             Reseat(At(mate), captain);
             Refresh();
         }
@@ -372,6 +378,9 @@ public sealed class NetRoom : IDisposable
     {
         Playing = false;
         lastOver = over;
+        if (Me != Role.Host) return;
+        DrawLanes(); // 다음 판의 위·아래
+        Refresh();
     }
 
     // 앱이 뒤로 갔다가 돌아왔다(휴대폰). 그동안 듣지 못한 것을 끊김으로 보지 않는다. 정말 끊겼으면 읽을 때 드러난다.
@@ -590,6 +599,8 @@ public sealed class NetRoom : IDisposable
                 Layout = part[5];
                 HostWatching = part.Length > 6 && part[6] == "1";
                 if (Me == Role.Guest) MyReady = Layout[Seat] == '4';
+                if (part.Length > 7 && part[7].Length == 2)
+                    for (int s = 0; s < 2; s++) Lanes[s] = part[7][s] == '1' ? 1 : 0;
                 break;
             case "SEAT": if (First() >= 0 && First() < SEATS) Seat = First(); break;
             case "REVEAL":
@@ -610,7 +621,7 @@ public sealed class NetRoom : IDisposable
                 break;
             case "START": Playing = true; MyAgain = hostAgain = false; Match.Enqueue(line); break;
             case "OVER": Playing = false; Match.Enqueue(line); break;
-            case "SNAP": case "STATS": case "CUE": case "TOAST": case "PING": case "GO": Match.Enqueue(line); break;
+            case "SNAP": case "STATS": case "CUE": case "TOAST": case "PING": case "GO": case "SKINS": Match.Enqueue(line); break;
         }
         return true;
     }
@@ -690,7 +701,7 @@ public sealed class NetRoom : IDisposable
         return true;
     }
 
-    private string RoomLine() => $"ROOM {(HasGuest ? 1 : 0)} {Watchers} {(DelayWatchers ? 1 : 0)} {(TeamGame ? 1 : 0)} {Layout} {(HostWatching ? 1 : 0)}";
+    private string RoomLine() => $"ROOM {(HasGuest ? 1 : 0)} {Watchers} {(DelayWatchers ? 1 : 0)} {(TeamGame ? 1 : 0)} {Layout} {(HostWatching ? 1 : 0)} {Lanes[0]}{Lanes[1]}";
 
     private void Broadcast(string line)
     {

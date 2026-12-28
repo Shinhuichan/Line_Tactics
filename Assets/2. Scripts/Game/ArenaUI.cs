@@ -363,7 +363,8 @@ public class ArenaUI : MonoBehaviour
         if (net >= 0)
         {
             count = 0;
-            string who = net == 0 ? Sides.Color(0) + " 팀 BOT" : net == 1 ? Sides.Color(1) + " 팀 BOT 1" : net == 2 ? Sides.Color(0) + " 팀 BOT (팀원)" : Sides.Color(1) + " 팀 BOT 2";
+            var room = Versus.Room; // 2대2는 대기실처럼 위·아래로 부른다
+            string who = Sides.Color(net % 2) + " 팀" + (room != null && room.TeamGame ? room.SeatTop(net) ? " 위" : " 아래" : "") + " BOT";
             Ltk.Text(panel, 12f, 16f, 532f, 36f, who, 26f, Ltk.Ink, TextAlignmentOptions.Center);
         }
         for (int i = 0; i < count; i++)

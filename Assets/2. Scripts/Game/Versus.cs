@@ -241,6 +241,7 @@ public static partial class Versus
     private static void OnLoaded(Scene scene, LoadSceneMode mode)
     {
         Me = Side.None; // 장면이 바뀌면 경기는 끝난 것이다. 새 경기는 Tick이 시작한다.
+        LineTacticsArt.Skins.ClearShown(); // 앞 판에서 방장이 알려 준 스킨
         reloading = false;
         SceneManager.MoveGameObjectToScene(new GameObject("[Versus]", typeof(VersusRunner)), scene);
     }
@@ -485,8 +486,8 @@ public static partial class Versus
         if (Room.TeamGame)
         {
             Room.Compact();
-            lanes[0] = UnityEngine.Random.Range(0, 2);
-            lanes[1] = UnityEngine.Random.Range(0, 2);
+            lanes[0] = Room.Lanes[0]; // 대기실에서 보여 준 위·아래 그대로
+            lanes[1] = Room.Lanes[1];
         }
         Room.Begin(StartLine, StartLine(-1));
         Launch(Side.Host, Room.HostRace, Room.GuestRace, Room.TeamGame, 0, lanes[0], lanes[1]);
@@ -662,6 +663,7 @@ public static partial class Versus
         tick++;
         SendSnapshots(true);
         // 관전 화면은 한 번 걸러 보낸다. 사이는 받는 쪽이 부드럽게 잇는다.
+        if (tick % 10 == 1) SendSkins(); // 팀원 자리를 BOT이 이어받는 일이 있어 가끔 다시 알린다
         if (tick % 2 != 0) return;
         Room.ToWatchers("SNAP " + NetSnapshot.Write(false));
         if (tick % 50 == 0) Room.ToWatchers("STATS " + NetSnapshot.WriteStats()); // 5초마다 기록과 전투력 흐름
@@ -714,6 +716,42 @@ public static partial class Versus
         }
     }
 
+    // 방장이 배정한 BOT은 방장의 스킨을 입는다. 손님·관전 화면은 방장의 선택을 몰라 알려 준다.
+    // BOT 자리(방장 화면 기준)와 방장이 종족마다 고른 스킨
+    private static void SendSkins()
+    {
+        var bots = new char[Seats.COUNT];
+        for (int s = 0; s < Seats.COUNT; s++) bots[s] = (s < 2 || LaneMap.Team) && !Seats.Human[s] ? '1' : '0';
+        var line = new System.Text.StringBuilder("SKINS ").Append(bots);
+        for (int race = 0; race < 3; race++)
+        {
+            string skin = LineTacticsArt.Skins.On((UnitRace)race);
+            line.Append(' ').Append(skin.Length > 0 ? skin : "-");
+        }
+        Room.ToPlayers(line.ToString());
+        Room.ToWatchers(line.ToString());
+    }
+
+    private static void WearSkins(string[] part)
+    {
+        if (part.Length != 5 || part[1].Length != Seats.COUNT) return;
+        LineTacticsArt.Skins.ClearShown();
+        for (int seat = 0; seat < Seats.COUNT; seat++)
+        {
+            if (part[1][seat] != '1') continue;
+            // 방장 화면의 자리를 이 화면의 편과 자리로 바꾼다.
+            int side = seat % 2;
+            string tag = (side == 0) != Flipped ? "Player" : "Enemy";
+            bool mate = seat >= 2;
+            if (Me == Side.Guest && Seats.IsMate(mySeat) && side == mySeat % 2) mate = !mate;
+            for (int race = 0; race < 3; race++)
+            {
+                string skin = Array.IndexOf(LineTacticsArt.Skins.All, part[2 + race]) >= 0 ? part[2 + race] : "";
+                LineTacticsArt.Skins.Show(tag, (UnitRace)race, skin, mate);
+            }
+        }
+    }
+
     private static void SendSnapshots(bool droppable)
     {
         for (int s = Refereeing ? 0 : 1; s < Seats.COUNT; s++)
@@ -752,6 +790,7 @@ public static partial class Versus
                     Signals.Raise((Signals.Kind)kind, new Vector3(Num(part[2]), Num(part[3]), 0f), from);
                     break;
                 case "GO": Loading = false; break;
+                case "SKINS": if (Active) WearSkins(part); break;
                 case "PING":
                     if (Active && part.Length == 5 && int.TryParse(part[1], out int ping) && int.TryParse(part[2], out int sender))
                         Pings.Add(ping, sender, new Vector2(Num(part[3]), Num(part[4])));
