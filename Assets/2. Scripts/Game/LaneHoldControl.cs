@@ -34,17 +34,18 @@ public class LaneHoldControl : MonoBehaviour
         if (source == null) return;
 
         float x = LaneMap.LANE_X, z = road.position.z;
-        var path = new[] { new Vector2(0, -LaneMap.END), new Vector2(x, -LaneMap.BEND), new Vector2(x, LaneMap.BEND), new Vector2(0, LaneMap.END) };
-        if (LaneMap.Team) // 팀전: 갈래는 곧게, 같은 편의 두 왕성 사이에는 뒷길
+        float home = LaneMap.HomeOffset;
+        var path = new[] { new Vector2(home, -LaneMap.END), new Vector2(x, -LaneMap.BEND),
+            new Vector2(x, LaneMap.BEND), new Vector2(home, LaneMap.END) };
+        if (LaneMap.Team) // 팀전: 같은 편의 두 왕성 사이에는 뒷길
         {
-            path = new[] { new Vector2(x, -LaneMap.END), new Vector2(x, LaneMap.END) };
             for (int end = -1; end <= 1; end += 2)
             {
                 var back = Instantiate(road.gameObject, ground.transform).GetComponent<SpriteRenderer>();
                 back.transform.position = new Vector3(0f, end * LaneMap.END, z - 0.0002f);
                 back.transform.rotation = Quaternion.Euler(0f, 0f, 90f);
                 back.transform.localScale = new Vector3(0.55f, 1f, 1f);
-                back.size = new Vector2(source.size.x, 2f * x);
+                back.size = new Vector2(source.size.x, 2f * home);
             }
         }
         for (int side = -1; side <= 1; side += 2)

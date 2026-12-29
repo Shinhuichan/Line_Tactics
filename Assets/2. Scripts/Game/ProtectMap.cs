@@ -7,8 +7,8 @@ public static class ProtectMap
     public const int GATE = 0, A = 1, B = 2, C = 3, D = 4, E = 5, F = 6, TOWER = 7, FRONT = 8,
                      J4 = 9, J5 = 10, G1 = 11, G3 = 12, G4 = 13, G5 = 14, ENTRY = 15;
 
-    private static readonly float X = LaneMap.LANE_X, Y = LaneMap.BEND, END = LaneMap.END;
-    private const float SIDE = 21f, MID = -10f, EDGE = 2.7f;
+    private static readonly float X = LaneMap.LANE_X, Y = LaneMap.BEND, END = LaneMap.SOLO_END;
+    private const float SIDE = LaneMap.LANE_X + 9f, MID = -10f * (LaneMap.BEND / 21f), EDGE = 2.7f;
 
     public static readonly Vector2[] Nodes =
     {

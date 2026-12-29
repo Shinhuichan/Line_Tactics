@@ -1,18 +1,21 @@
 ﻿using UnityEngine;
 
-// 두 갈래 길: 본진(y=±LaneMap.END)에서 갈라져 x=±12를 지난다. 지상 유닛은 이 길을 따라 걷는다.
+// 두 갈래 길: 본진(y=±LaneMap.END)에서 갈라져 x=±LaneMap.LANE_X를 지난다. 지상 유닛은 이 길을 따라 걷는다.
 public static class RoadPath
 {
     public static bool Enabled = true;
-    private const float HALF_WIDTH = 3f, NEAR = 7f, END = LaneMap.END, BEND = LaneMap.BEND, STEP = 4f;
+    private const float HALF_WIDTH = 3f, NEAR = 7f, BEND = LaneMap.BEND, STEP = 4f;
 
-    public static float X(int side, float y) => side * LaneMap.LANE_X * (LaneMap.Team ? 1f : Mathf.Clamp01((END - Mathf.Abs(y)) / (END - BEND)));
+    private static float END => LaneMap.END;
+    public static float X(int side, float y) => side * Mathf.Lerp(LaneMap.LANE_X, LaneMap.HomeOffset,
+        (Mathf.Abs(y) - BEND) / (END - BEND));
 
     private static int SideOf(float x) => x < -LaneMap.CENTER ? -1 : x > LaneMap.CENTER ? 1 : 0;
 
     // 지상 유닛이 설 수 있는 곳: 길(가운데 선에서 EDGE 이내)과 거점 원 안. 그 밖은 풀밭이다.
     private const float EDGE = 2.7f, SPOT = 7f, HOME = 8f;
-    private static readonly Vector2[] Path = { new Vector2(0f, -END), new Vector2(1f, -BEND), new Vector2(1f, BEND), new Vector2(0f, END) };
+    private static Vector2 Point(int side, int i) => new Vector2(
+        side * (i == 0 || i == 3 ? LaneMap.HomeOffset : LaneMap.LANE_X), LaneMap.Rows[i < 2 ? i : i + 1]);
 
     // 길 밖의 지점은 가장 가까운 길 위(또는 거점 원 안)로 당긴다.
     public static Vector3 Clamp(Vector3 p, bool cross = false)
@@ -25,9 +28,9 @@ public static class RoadPath
         if (cross && Within(at, new Vector2(Mathf.Clamp(at.x, -LaneMap.LANE_X, LaneMap.LANE_X), 0f), EDGE, ref best, ref nearest)) return p;
         for (int side = -1; side <= 1; side += 2)
         {
-            for (int i = 0; i + 1 < Path.Length; i++)
+            for (int i = 0; i < 3; i++)
             {
-                Vector2 a = new Vector2((LaneMap.Team ? 1f : Path[i].x) * side * LaneMap.LANE_X, Path[i].y), b = new Vector2((LaneMap.Team ? 1f : Path[i + 1].x) * side * LaneMap.LANE_X, Path[i + 1].y);
+                Vector2 a = Point(side, i), b = Point(side, i + 1);
                 Vector2 d = b - a;
                 float t = Mathf.Clamp01(((at.x - a.x) * d.x + (at.y - a.y) * d.y) / (d.x * d.x + d.y * d.y));
                 if (Within(at, a + d * t, EDGE, ref best, ref nearest)) return p;
@@ -41,8 +44,8 @@ public static class RoadPath
             }
             // 팀전: 갈래 끝의 두 왕성 터와, 같은 편 왕성을 잇는 뒷길
             for (int end = -1; end <= 1; end += 2)
-                if (Within(at, new Vector2(side * LaneMap.LANE_X, end * END), HOME, ref best, ref nearest)) return p;
-            if (Within(at, new Vector2(Mathf.Clamp(at.x, -LaneMap.LANE_X, LaneMap.LANE_X), side * END), EDGE, ref best, ref nearest)) return p;
+                if (Within(at, new Vector2(side * LaneMap.TEAM_X, end * END), HOME, ref best, ref nearest)) return p;
+            if (Within(at, new Vector2(Mathf.Clamp(at.x, -LaneMap.TEAM_X, LaneMap.TEAM_X), side * END), EDGE, ref best, ref nearest)) return p;
         }
         return new Vector3(best.x, best.y, p.z);
     }
@@ -62,7 +65,7 @@ public static class RoadPath
     // 중앙 거점 원 바깥의 연결 길 위인가(갈래와 겹치지 않는 부분)
     public static bool InCross(Vector3 p) => !Protect.Active && !Lab.Active && Mathf.Abs(p.x) < LaneMap.LANE_X - SPOT && Mathf.Abs(p.y) <= HALF_WIDTH;
 
-    private static bool InHomeLink(Vector3 p) => Mathf.Abs(p.x) < LaneMap.LANE_X - HALF_WIDTH && Mathf.Abs(Mathf.Abs(p.y) - END) <= HALF_WIDTH;
+    private static bool InHomeLink(Vector3 p) => Mathf.Abs(p.x) < LaneMap.TEAM_X - HALF_WIDTH && Mathf.Abs(Mathf.Abs(p.y) - END) <= HALF_WIDTH;
 
     private static Vector3 Along(Vector3 from, float goalX, float roadY) =>
         new Vector3(Mathf.MoveTowards(from.x, goalX, STEP), Mathf.MoveTowards(from.y, roadY, 2f), from.z);
@@ -95,7 +98,7 @@ public static class RoadPath
         {
             if (InHomeLink(to) && from.y * to.y > 0f) return to;
             int exit = toSide != 0 ? toSide : preferred;
-            return Along(from, exit * LaneMap.LANE_X, from.y >= 0f ? END : -END);
+            return Along(from, exit * LaneMap.TEAM_X, from.y >= 0f ? END : -END);
         }
         if (cross && InCross(to)) // 감시탑 쪽으로: 중앙 거점 줄까지 간 뒤 연결 길로 꺾는다.
         {
@@ -112,7 +115,7 @@ public static class RoadPath
         if (cross && fromSide != 0 && toSide != 0 && fromSide != toSide)
         {
             float home = from.y + to.y >= 0f ? END : -END;
-            if (Mathf.Abs(from.y) + Mathf.Abs(to.y) + 2f * LaneMap.LANE_X < Mathf.Abs(home - from.y) + Mathf.Abs(home - to.y) + 8f)
+            if (Mathf.Abs(from.y) + Mathf.Abs(to.y) + 2f * LaneMap.LANE_X < Mathf.Abs(home - from.y) + Mathf.Abs(home - to.y) + 2f * (LaneMap.TEAM_X - HOME))
                 return Mathf.Abs(from.y) <= HALF_WIDTH ? Across(from, toSide * LaneMap.LANE_X)
                     : Next(from, new Vector3(fromSide * LaneMap.LANE_X, 0f, to.z), fromSide);
         }
@@ -122,8 +125,8 @@ public static class RoadPath
             if (LaneMap.Team) // 팀전은 뒷길로 건넌다.
             {
                 float back = from.y + to.y >= 0f ? END : -END;
-                return Mathf.Abs(from.y - back) <= HALF_WIDTH ? Along(from, toSide * LaneMap.LANE_X, back)
-                    : Next(from, new Vector3(fromSide * LaneMap.LANE_X, back, to.z), fromSide);
+                return Mathf.Abs(from.y - back) <= HALF_WIDTH ? Along(from, toSide * LaneMap.TEAM_X, back)
+                    : Next(from, new Vector3(fromSide * LaneMap.TEAM_X, back, to.z), fromSide);
             }
             toSide = fromSide;
             to = new Vector3(0f, from.y + to.y >= 0f ? END : -END, to.z);

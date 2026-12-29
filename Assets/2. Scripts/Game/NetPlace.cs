@@ -5,7 +5,7 @@ using UnityEngine;
 public static class NetPlace
 {
     public const int NONE = -1, COUNT = 10;
-    private static readonly float[] ROWS = { -LaneMap.END, -LaneMap.BEND, 0f, LaneMap.BEND, LaneMap.END };
+    private static System.ReadOnlySpan<float> ROWS => LaneMap.Rows;
     private const float NEAR = 5f; // 본진은 장면 값(±36)과 늘인 값(±39.4) 어느 쪽에 있어도 찾는다
 
     private static float Forward(string team) => team == "Enemy" ? -1f : 1f;

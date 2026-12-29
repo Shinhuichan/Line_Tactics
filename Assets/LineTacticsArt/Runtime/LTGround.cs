@@ -48,6 +48,8 @@ namespace LineTacticsArt
             var renderer = go.AddComponent<SpriteRenderer>();
             renderer.sprite = sprite;
             renderer.drawMode = SpriteDrawMode.Tiled;
+            // 길이만 바뀌어도 자갈과 풀 무늬의 크기는 그대로 유지한다.
+            renderer.tileMode = SpriteTileMode.Continuous;
             renderer.size = size;
             renderer.sharedMaterial = like.sharedMaterial;
             renderer.sortingOrder = like.sortingOrder;

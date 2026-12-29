@@ -11,7 +11,7 @@ public static class ArmySquads
 
     // 거점 자리: 0 = 내 본진, 1~3 = 갈래의 거점, 4 = 적 본진
     public const int LAST_STEP = 4;
-    private static readonly float[] STEP_Y = { -LaneMap.END, -LaneMap.BEND, 0f, LaneMap.BEND, LaneMap.END };
+    private static System.ReadOnlySpan<float> STEP_Y => LaneMap.Rows;
 
     // 그 편에서 본 자리. 상대 편은 앞뒤가 뒤집힌다.
     public static Vector3 Point(int lane, int step, string team = "Player") =>

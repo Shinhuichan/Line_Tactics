@@ -6,14 +6,30 @@ using UnityEngine;
 // 맵 전체 매장량은 그대로다.
 public static class LaneMap
 {
-    public const float LANE_X = 12f;
-    // 거점 원 사이의 길목이 모두 같은 길이(7)가 되도록 정한 거점 줄과 본진 위치
-    public const float BEND = 21f, END = 39.4f;
+    // 원의 반경은 유지하고 가장자리 사이의 거리만 늘린다.
+    public const float SPOT_RADIUS = 7f, HOME_RADIUS = 8f, ROAD_SCALE = 1.5f;
+    private const float OLD_X = 12f, OLD_BEND = 21f, OLD_RISE = 39.4f - OLD_BEND;
+    public const float LANE_X = SPOT_RADIUS + (OLD_X - SPOT_RADIUS) * ROAD_SCALE;
+    public const float TEAM_X = HOME_RADIUS + (OLD_X - HOME_RADIUS) * ROAD_SCALE;
+    public const float BEND = 2f * SPOT_RADIUS + (OLD_BEND - 2f * SPOT_RADIUS) * ROAD_SCALE;
+    private static float EndFor(float oldX, float newX)
+    {
+        float radii = HOME_RADIUS + SPOT_RADIUS;
+        float length = radii + (Mathf.Sqrt(OLD_RISE * OLD_RISE + oldX * oldX) - radii) * ROAD_SCALE;
+        return BEND + Mathf.Sqrt(length * length - newX * newX);
+    }
+    public static readonly float SOLO_END = EndFor(OLD_X, LANE_X);
+    private static readonly float TeamEnd = EndFor(0f, LANE_X - TEAM_X);
+    public static float END => Team ? TeamEnd : SOLO_END;
+    public static float HomeOffset => Team ? TEAM_X : 0f;
+    private static readonly float[] SoloRows = { -SOLO_END, -BEND, 0f, BEND, SOLO_END };
+    private static readonly float[] TeamRows = { -TeamEnd, -BEND, 0f, BEND, TeamEnd };
+    public static System.ReadOnlySpan<float> Rows => Team ? TeamRows : SoloRows;
     private const float SCENE_BEND = 18f, SCENE_END = 36f; // 씬 파일에 놓인 값
     public const float CENTER = 3f;     // 이 안쪽은 어느 갈래도 아니다(본진 앞)
     public const int LEFT = 0, RIGHT = 1;
 
-    // 2대2 팀전 맵: 편마다 왕성이 둘이고 한 갈래씩 맡는다. 길은 곧게 뻗고, 두 왕성 사이를 뒷길이 잇는다.
+    // 2대2 팀전 맵: 편마다 왕성이 둘이고 한 갈래씩 맡는다. 길은 거의 곧게 뻗고, 두 왕성 사이를 뒷길이 잇는다.
     public static bool Team;
 
     // 팀전에서 편마다 본진(플레이어·기존 BOT)이 맡는 갈래. 판마다 무작위이고 팀원은 반대쪽이다.
@@ -39,7 +55,7 @@ public static class LaneMap
     public static bool MainCastleDown(string tag) => Team && CastleOf(tag, MainLane(tag)) == null;
 
     public static Vector3 HomeOf(string tag, int lane) => new Vector3(HomeX(lane), tag == "Player" ? -END : END, 0f);
-    public static float HomeX(int lane) => !Team ? 0f : lane == LEFT ? -LANE_X : LANE_X;
+    public static float HomeX(int lane) => lane == LEFT ? -HomeOffset : HomeOffset;
 
     public static int LaneOf(float x) => x < -CENTER ? LEFT : x > CENTER ? RIGHT : -1;
     public static string Name(int lane) => lane == LEFT ? "위쪽" : "아래쪽"; // 가로 화면 기준
@@ -146,17 +162,17 @@ public static class LaneMap
         {
             Vector3 p = node.transform.position;
             if (Mathf.Abs(p.x) > 8f || Mathf.Abs(p.y) < END - 8f) continue;
-            var other = Object.Instantiate(node.gameObject, new Vector3(p.x + LANE_X, p.y, p.z), node.transform.rotation, node.transform.parent);
+            var other = Object.Instantiate(node.gameObject, new Vector3(p.x + TEAM_X, p.y, p.z), node.transform.rotation, node.transform.parent);
             other.name = node.name + "_R";
-            node.transform.position = new Vector3(p.x - LANE_X, p.y, p.z);
+            node.transform.position = new Vector3(p.x - TEAM_X, p.y, p.z);
         }
         foreach (var castle in Object.FindObjectsByType<BaseController>(FindObjectsSortMode.None))
         {
             if (castle.isOutpost) continue;
             Vector3 p = castle.transform.position;
-            var other = Object.Instantiate(castle.gameObject, new Vector3(LANE_X, p.y, p.z), castle.transform.rotation);
+            var other = Object.Instantiate(castle.gameObject, new Vector3(TEAM_X, p.y, p.z), castle.transform.rotation);
             other.name = castle.name + "_R";
-            castle.transform.position = new Vector3(-LANE_X, p.y, p.z);
+            castle.transform.position = new Vector3(-TEAM_X, p.y, p.z);
         }
     }
 

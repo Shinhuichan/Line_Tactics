@@ -53,7 +53,7 @@ public static class RoadWorks
         {
             if (segments != null) return segments;
             segments = new List<Segment>();
-            float[] rows = { -LaneMap.END, -LaneMap.BEND, 0f, LaneMap.BEND, LaneMap.END };
+            var rows = LaneMap.Rows;
             for (int lane = 0; lane < 2; lane++)
             {
                 float x = lane == LaneMap.LEFT ? -LaneMap.LANE_X : LaneMap.LANE_X;
@@ -62,9 +62,9 @@ public static class RoadWorks
                     var seg = new Segment
                     {
                         lane = lane,
-                        // 1대1은 두 갈래가 왕성 하나(x 0)로 모이고, 2대2는 갈래마다 왕성이 있어 끝까지 곧다.
-                        a = new Vector3(i == 0 && !LaneMap.Team ? 0f : x, rows[i], 0f),
-                        b = new Vector3(i + 1 == rows.Length - 1 && !LaneMap.Team ? 0f : x, rows[i + 1], 0f),
+                        // 1대1은 두 갈래가 왕성 하나(x 0)로 모이고, 2대2는 갈래마다 왕성이 있어 본진과 거점의 가로 위치가 조금 다르다.
+                        a = new Vector3(i == 0 ? LaneMap.HomeX(lane) : x, rows[i], 0f),
+                        b = new Vector3(i + 1 == rows.Length - 1 ? LaneMap.HomeX(lane) : x, rows[i + 1], 0f),
                     };
                     Vector3 d = seg.b - seg.a;
                     float length = d.magnitude;

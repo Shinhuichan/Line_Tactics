@@ -7,7 +7,7 @@ public static class MiniMap
     public const int ZOOMED = 0, ALWAYS = 1, HIDDEN = 2;
     private const string KEY = "lt.minimap";
     // 가로축은 월드 y(길 방향), 세로축은 월드 x(갈래 방향)
-    private const float HALF_Y = 46f, HALF_X = 21f;
+    private const float HALF_Y = 56f, HALF_X = 25f;
     // HUD 좌표. 직접 플레이: 왼쪽 위 자원 창(10~110) 바로 아래.
     // 관전: 아래 조작 창이 없으므로 왼쪽 맨 아래. 왼쪽 정보판(130~630)과 유닛 정보창(바닥에서 290~450) 모두와 떨어진다.
     public static Rect Area => new Rect(24f, Spectator.Active ? ScreenFit.Safe.height / ScreenFit.HudScale - 124f : 120f, 320f, 100f);
@@ -114,16 +114,12 @@ public static class MiniMap
         for (int side = -1; side <= 1; side += 2)
         {
             float x = side * LaneMap.LANE_X;
+            float home = side * LaneMap.HomeOffset;
             if (LaneMap.Team)
-            {
-                Line(Place(x, -LaneMap.END), Place(x, LaneMap.END), road);
-                Line(Place(0f, side * LaneMap.END), Place(-LaneMap.LANE_X, side * LaneMap.END), road);
-                Line(Place(0f, side * LaneMap.END), Place(LaneMap.LANE_X, side * LaneMap.END), road);
-                continue;
-            }
-            Line(Place(0f, -LaneMap.END), Place(x, -LaneMap.BEND), road);
+                Line(Place(-LaneMap.TEAM_X, side * LaneMap.END), Place(LaneMap.TEAM_X, side * LaneMap.END), road);
+            Line(Place(home, -LaneMap.END), Place(x, -LaneMap.BEND), road);
             Line(Place(x, -LaneMap.BEND), Place(x, LaneMap.BEND), road);
-            Line(Place(x, LaneMap.BEND), Place(0f, LaneMap.END), road);
+            Line(Place(x, LaneMap.BEND), Place(home, LaneMap.END), road);
         }
 
         if (Protect.Active)
