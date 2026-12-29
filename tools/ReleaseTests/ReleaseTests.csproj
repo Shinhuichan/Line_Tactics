@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <DefineConstants>RELEASE_TEST</DefineConstants>
+    <NoWarn>0649;0414</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../Assets/2. Scripts/Game/ReleasePolicy.cs" />
+    <Compile Include="../../Assets/2. Scripts/Editor/ReleaseUpload.cs" />
+  </ItemGroup>
+</Project>

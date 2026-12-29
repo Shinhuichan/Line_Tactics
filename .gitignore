@@ -79,3 +79,6 @@ crashlytics-build.properties
 /[Aa]ssets/Resources/record_upload.txt.meta
 /[Aa]ssets/Resources/build_number.txt
 /[Aa]ssets/Resources/build_number.txt.meta
+/tools/ReleaseTests/bin/
+/tools/ReleaseTests/obj/
+!/tools/ReleaseTests/ReleaseTests.csproj
