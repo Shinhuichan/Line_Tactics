@@ -12,8 +12,10 @@ public class UpdateNotice : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void Boot()
     {
+#if !LT_BALANCE
         if (Application.platform != RuntimePlatform.Android && Application.platform != RuntimePlatform.WindowsPlayer) return;
         DontDestroyOnLoad(new GameObject("[UpdateNotice]", typeof(UpdateNotice)));
+#endif
     }
 
     private IEnumerator Start()

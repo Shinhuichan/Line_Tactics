@@ -118,7 +118,9 @@ public class GameManager : SingletonBehaviour<GameManager>
         isGameStarted = true;
         playTimeTimer = 0f; 
         Time.timeScale = 1f;
+#if !LT_BALANCE
         VersusIntro.Show();
+#endif
         if (!Lab.Active && !Versus.Active && !Arena.Enabled && !Challenge.Active && !Practice.Active && !Modes.Active && !LaneMap.Team && Difficulty.Current == Difficulty.Level.Hard)
             Achievements.Begin();
 
@@ -146,6 +148,10 @@ public class GameManager : SingletonBehaviour<GameManager>
         if (isGameOver) return;
         isGameOver = true;
         PlayerWon = isPlayerWin;
+#if LT_BALANCE
+        Time.timeScale = 0f;
+        return;
+#else
         if (Lab.Active) // 실험실은 전적과 업적에 넣지 않는다.
         {
             Achievements.Fresh.Clear();
@@ -175,5 +181,6 @@ public class GameManager : SingletonBehaviour<GameManager>
         Time.timeScale = 0f; // 결과 화면(GameHUD)이 뜨는 동안 전장을 멈춘다.
 
         Debug.Log(isPlayerWin ? "승리!" : "패배...");
+#endif
     }
 }

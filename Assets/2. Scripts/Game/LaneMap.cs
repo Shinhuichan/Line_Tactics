@@ -7,7 +7,14 @@ using UnityEngine;
 public static class LaneMap
 {
     // 원의 반경은 유지하고 가장자리 사이의 거리만 늘린다.
-    public const float SPOT_RADIUS = 7f, HOME_RADIUS = 8f, ROAD_SCALE = 1.5f;
+    public const float SPOT_RADIUS = 7f, HOME_RADIUS = 8f;
+#if LT_BALANCE && LT_SHORT
+    public const float ROAD_SCALE = 1f;
+#elif LT_BALANCE && LT_LONG
+    public const float ROAD_SCALE = 2f;
+#else
+    public const float ROAD_SCALE = 1.5f;
+#endif
     private const float OLD_X = 12f, OLD_BEND = 21f, OLD_RISE = 39.4f - OLD_BEND;
     public const float LANE_X = SPOT_RADIUS + (OLD_X - SPOT_RADIUS) * ROAD_SCALE;
     public const float TEAM_X = HOME_RADIUS + (OLD_X - HOME_RADIUS) * ROAD_SCALE;
@@ -63,8 +70,13 @@ public static class LaneMap
     public static void Apply(List<ConstructionSpot> spots)
     {
         if (spots == null) return;
+#if LT_BALANCE && !UNITY_EDITOR
+        PlayerMain = Team ? BalanceTrial.Lane(false) : LEFT;
+        EnemyMain = Team ? BalanceTrial.Lane(true) : LEFT;
+#else
         PlayerMain = Team ? Random.Range(0, 2) : LEFT;
         EnemyMain = Team ? Random.Range(0, 2) : LEFT;
+#endif
         var centers = spots.FindAll(s => s != null && Mathf.Abs(s.transform.position.x) <= CENTER);
         if (centers.Count == 0) return;
         var nodes = Object.FindObjectsByType<ResourceNode>(FindObjectsSortMode.None);

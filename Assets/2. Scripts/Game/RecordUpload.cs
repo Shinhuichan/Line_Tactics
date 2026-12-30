@@ -54,14 +54,19 @@ public class RecordUpload : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void Boot()
     {
+#if !LT_BALANCE
         var go = new GameObject("[RecordUpload]", typeof(RecordUpload));
         DontDestroyOnLoad(go);
         current = go.GetComponent<RecordUpload>();
+#endif
     }
 
     // 한 판의 기록을 압축해 보낼 줄에 세운다.
     public static void Queue(string mode, string log)
     {
+#if LT_BALANCE
+        return;
+#else
         if (!Versions.TryGetValue(mode, out int version)) return;
         try
         {
@@ -89,6 +94,7 @@ public class RecordUpload : MonoBehaviour
         }
         catch (Exception e) when (e is IOException || e is UnauthorizedAccessException) { Debug.LogWarning("기록을 남기지 못했습니다: " + e.Message); }
         if (current != null) current.next = 0f;
+#endif
     }
 
     private static byte[] Pack(string log, string info)
