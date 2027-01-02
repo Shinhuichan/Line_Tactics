@@ -95,7 +95,7 @@ public class StrategyDirector : MonoBehaviour
         plan = forced >= 0 ? StrategyBook.Of(race)[forced % StrategyBook.Of(race).Length]
                            : StrategyBook.For(race, Level)[pool[Random.Range(0, pool.Length)]];
         // 보통·어려움은 전략 부품(통째 전략이 있으면 쉬움까지)을 이어 붙인다. 번호를 정해 준 판, 도전, 특별 모드는 위의 전략표대로 한다.
-        if (forced < 0 && (Level != Difficulty.Level.Easy || PartBot.Has(race)) && !Challenge.Active && !Modes.Active && (PartBot.Teams & (1 << team)) != 0)
+        if (forced < 0 && (Level >= Difficulty.Level.Normal || PartBot.Has(race)) && !Challenge.Active && !Modes.Active && (PartBot.Teams & (1 << team)) != 0)
             plan = PartBot.Begin(team, race);
         phase = 0;
         watchTimer = lastSwitch = 0f;
@@ -125,7 +125,7 @@ public class StrategyDirector : MonoBehaviour
             phase = now;
             // 쉬움은 고른 전략을 그대로 이어 간다. 보통은 단계가 바뀔 때, 어려움은 그 사이에도 상대를 보고 갈아탄다.
             if (PartBot.On(team)) Adopt(PartBot.Next(team, race, phase), gameTime);
-            else if (Level != Difficulty.Level.Easy) Adopt(CounterPlan(), gameTime);
+            else if (Level >= Difficulty.Level.Normal) Adopt(CounterPlan(), gameTime);
             brain.SwitchStrategy(StrategyBook.Build(plan, phase, race), "단계 전환");
         }
 
@@ -157,7 +157,7 @@ public class StrategyDirector : MonoBehaviour
         {
             judgeTimer = 0f;
             JudgeBattle();
-            if (Level != Difficulty.Level.Easy) BotSquads.Think(team, brain.State, Regrouping(team), attackLane[team], plan.finisher == "사냥");
+            if (Level >= Difficulty.Level.Normal) BotSquads.Think(team, brain.State, Regrouping(team), attackLane[team], plan.finisher == "사냥");
         }
 
         played += Time.deltaTime;
@@ -170,7 +170,7 @@ public class StrategyDirector : MonoBehaviour
         attacking[team] = attackNow;
 
         airTimer += Time.deltaTime;
-        if (airTimer >= 20f && Level != Difficulty.Level.Easy)
+        if (airTimer >= 20f && Level >= Difficulty.Level.Normal)
         {
             airTimer = 0f;
             AnswerAir();
@@ -183,7 +183,7 @@ public class StrategyDirector : MonoBehaviour
     // 싸움터의 전력을 보고, 불리하면 물러나 다시 모이고 크게 앞서면 밀고 나간다. (쉬움은 하지 않는다)
     private void JudgeBattle()
     {
-        if (Level == Difficulty.Level.Easy) return;
+        if (Level < Difficulty.Level.Normal) return;
 
         Vector3 front = Vector3.zero;
         int fighting = 0, army = 0;
@@ -272,7 +272,7 @@ public class StrategyDirector : MonoBehaviour
     // 거점마다 따로 판단한다: 둘레 전력이 상대의 절반 아래면 그 거점만 버틴다. 상대가 물러나면 푼다.
     private void DecideHold()
     {
-        bool allowed = Level != Difficulty.Level.Easy && brain.State != TacticalState.Attack;
+        bool allowed = Level >= Difficulty.Level.Novice && brain.State != TacticalState.Attack;
         float theirAir = ArmyPower.Air(team == 1 ? "Player" : "Enemy", team), myAir = ArmyPower.Air(MyTag);
         foreach (var home in BaseController.activeBases)
         {
@@ -324,9 +324,9 @@ public class StrategyDirector : MonoBehaviour
     private void ChooseLanes()
     {
         split[team] = false; // 두 갈래로 나누면 각개격파돼 모든 난이도가 한 갈래로 몬다.
-        if (Level == Difficulty.Level.Normal) attackLane[team] = 1 - attackLane[team];
+        if (Level == Difficulty.Level.Normal || Level == Difficulty.Level.Expert) attackLane[team] = 1 - attackLane[team];
         // 말려 죽이기는 상대 병력이 적은 갈래로 돌아간다.
-        if (plan.finisher == "말려 죽이기" && Level != Difficulty.Level.Easy)
+        if (plan.finisher == "말려 죽이기" && Level >= Difficulty.Level.Normal)
         {
             int left = 0, right = 0;
             foreach (var u in UnitController.activeUnits)
@@ -348,7 +348,7 @@ public class StrategyDirector : MonoBehaviour
     // 확인한 적 확장 거점이 있는 갈래를 노린다. 그 갈래에 본 병력이 훨씬 많으면 돌아간다.
     private void AimAtExpansions()
     {
-        if (Level == Difficulty.Level.Easy) return;
+        if (Level < Difficulty.Level.Normal) return;
         var score = new int[2];
         bool found = false;
         foreach (var b in BaseController.activeBases)

@@ -167,7 +167,7 @@ public class StatsUI : MonoBehaviour
         for (int i = 0; i < ROWS && page * ROWS + i < list.Count; i++)
         {
             var m = list[page * ROWS + i];
-            var level = m.difficulty == "Easy" ? "쉬움" : m.difficulty == "Hard" ? "어려움" : m.difficulty == "Normal" ? "보통" : m.difficulty;
+            var level = System.Enum.TryParse(m.difficulty, out Difficulty.Level saved) ? Difficulty.Name(saved) : m.difficulty;
             string[] cells =
             {
                 m.when, ModeName(m.mode), m.version, $"{RaceName(m.race[0])} vs {RaceName(m.race[1])}", level,

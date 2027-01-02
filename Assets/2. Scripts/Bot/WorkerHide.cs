@@ -15,7 +15,7 @@ public static class WorkerHide
 
     public static bool Wants(int team, BaseController b)
     {
-        if (Difficulty.Of(team) == Difficulty.Level.Easy || !b.isConstructed) return false;
+        if (!Difficulty.Smart(team) || !b.isConstructed) return false;
         if (!WorkerShelter.Pushed(b)) { hidden.Remove(b); return false; }
         if (hidden.Contains(b)) return true;
         float army = 0f, theirs = 0f;

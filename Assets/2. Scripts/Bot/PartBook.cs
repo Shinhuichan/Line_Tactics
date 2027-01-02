@@ -721,8 +721,8 @@ public static class PartBook
     };
 }
 
-// 모의 순환에서 고른 통째 전략. Lines[종족][순위][초반, 중반, 후반]. 순위 1~4 어려움, 5~8 보통, 9~12 쉬움.
-// 비어 있는 종족은 PartBook의 부품(어려움·보통)과 StrategyBook(쉬움)을 쓴다.
+// 모의 순환에서 고른 통째 전략. Lines[종족][순위][초반, 중반, 후반]. 순위 1~4는 5단계, 5~8은 4단계 … 17~20은 1단계.
+// 비어 있는 종족은 PartBook의 부품(3~5단계)과 StrategyBook(1·2단계)을 쓴다.
 public static class BotBook
 {
     // <lines>

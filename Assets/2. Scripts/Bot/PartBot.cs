@@ -13,7 +13,6 @@ public static class PartBot
     public static int Teams = 3; // 모의 시험에서 한쪽만 켜서 비교한다. 1 = 내 편, 2 = 적
     private static readonly Part[][] cur = { new Part[3], new Part[3] };
     private static readonly int[] stage = { -1, -1 };
-    private static readonly Part[][] line = new Part[2][]; // 이번 판에 끝까지 쓰는 통째 전략
 
     private static readonly UnitType[][] ANTI_AIR =
     {
@@ -28,7 +27,6 @@ public static class PartBot
         stage[0] = stage[1] = -1;
         Array.Clear(cur[0], 0, 3);
         Array.Clear(cur[1], 0, 3);
-        line[0] = line[1] = null;
     }
 
     public static string OpeningKind(int team) => On(team) && cur[team][0] != null ? cur[team][0].kind : "";
@@ -53,41 +51,34 @@ public static class PartBot
         return false;
     }
 
-    // 난이도의 네 순위에서 하나를 고른다. 목록이 짧으면 있는 것 중 가장 아래 넷에서 고른다.
-    private static Part[] Line(int team, int race)
+    // 단계마다 쓰는 통째 전략의 네 순위(5단계 1~4위, 4단계 5~8위 … 1단계 17~20위)에서 그 시기의 부품을 모은다.
+    // 목록이 짧으면 있는 것 중 가장 아래 넷을 쓴다.
+    private static List<Part> Window(int team, int race, int st)
     {
         var lines = BotBook.Lines[race];
-        if (lines.Length == 0) return null;
-        var level = Difficulty.Of(team);
-        int start = level == Difficulty.Level.Hard ? 0 : level == Difficulty.Level.Normal ? SHORTLIST : SHORTLIST * 2;
+        int start = ((int)Difficulty.Level.Hard - (int)Difficulty.Of(team)) * SHORTLIST;
         start = Math.Min(start, Math.Max(0, lines.Length - SHORTLIST));
-        return lines[UnityEngine.Random.Range(start, Math.Min(start + SHORTLIST, lines.Length))];
+        return lines.Skip(start).Take(SHORTLIST).Select(l => l[st]).ToList();
     }
 
     private static Part Choose(int team, int race, int st)
     {
-        if (st == 0 || line[team] == null) line[team] = Line(team, race);
-        if (line[team] != null)
-        {
-            for (int k = 0; k <= st; k++) cur[team][k] = line[team][k];
-            stage[team] = st;
-            return line[team][st];
-        }
         // 직접 지휘를 오간 판은 앞 단계가 비어 있을 수 있다.
         Part previous = null;
         for (int k = st - 1; k >= 0 && previous == null; k--) previous = cur[team][k];
-        var all = PartBook.All.Where(p => p.race == race && p.stage == st).ToList();
+        bool book = BotBook.Lines[race].Length > 0;
+        var all = book ? Window(team, race, st) : PartBook.All.Where(p => p.race == race && p.stage == st).ToList();
         var level = Difficulty.Of(team);
         int foe = RaceIndex(team == 1 ? GameManager.I.playerRace : GameManager.I.enemyRace);
         // 상대 종족 기준 순위. 어려움은 위쪽 묶음, 보통은 그다음 묶음이라 서로 다른 전략을 쓴다.
-        var ranked = all.Where(p => !PartBook.Extra.Contains(p.name)).OrderByDescending(p => p.rate[foe]).ToList();
+        var ranked = book ? all : all.Where(p => !PartBook.Extra.Contains(p.name)).OrderByDescending(p => p.rate[foe]).ToList();
         int size = SHORTLIST;
-        int start = level == Difficulty.Level.Hard ? 0 : size;
+        int start = book || level == Difficulty.Level.Hard ? 0 : size;
 
         var candidates = ranked.Where(p => previous == null || Fits(previous, p)).ToList();
         if (candidates.Count == 0) candidates = ranked;
         // 비행 적을 봤으면 그것을 칠 수 있는 부품에서 고른다.
-        if (st > 0 && SeesAir(team))
+        if (st > 0 && level >= Difficulty.Level.Normal && SeesAir(team))
         {
             var ready = candidates.Where(p => p.units.Intersect(ANTI_AIR[race]).Any()).ToList();
             if (ready.Count > 0) candidates = ready;
@@ -97,7 +88,7 @@ public static class PartBot
         if (shortlist.Count == 0) shortlist = candidates.Where(p => ranked.IndexOf(p) >= start).Take(SHORTLIST).ToList();
         if (shortlist.Count == 0) shortlist = candidates.Skip(Math.Max(0, candidates.Count - SHORTLIST)).ToList();
         // 덧붙인 부품은 순위에 끼우지 않고 보통 묶음에 하나 더 얹는다. 기존 부품이 밀려나 유닛 종류가 줄지 않게 한다.
-        if (level != Difficulty.Level.Hard) shortlist.AddRange(all.Where(p => PartBook.Extra.Contains(p.name) && (previous == null || Fits(previous, p))));
+        if (!book && level != Difficulty.Level.Hard) shortlist.AddRange(all.Where(p => PartBook.Extra.Contains(p.name) && (previous == null || Fits(previous, p))));
         var pick = shortlist[UnityEngine.Random.Range(0, shortlist.Count)];
         cur[team][st] = pick;
         stage[team] = st;

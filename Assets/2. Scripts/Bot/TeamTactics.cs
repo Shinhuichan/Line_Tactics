@@ -32,7 +32,7 @@ public abstract class TeamTactics : MonoBehaviour
 
     private bool CastleInDanger()
     {
-        if ((RecallTeams & (1 << brain.Team)) == 0 || Difficulty.Of(brain.Team) == Difficulty.Level.Easy) return false;
+        if ((RecallTeams & (1 << brain.Team)) == 0 || !Difficulty.Smart(brain.Team)) return false;
         float air = ArmyPower.Air(Foe, brain.Team);
         foreach (var castle in BaseController.activeBases)
         {

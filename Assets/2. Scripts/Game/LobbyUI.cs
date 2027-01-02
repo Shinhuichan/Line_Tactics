@@ -348,7 +348,7 @@ public class LobbyUI : MonoBehaviour
         var day = Modes.Of(Modes.Today);
         var panel = Column(510f, 130f, 900f, 780f);
         Ltk.Text(panel, 30f, 24f, 840f, 56f, "오늘의 전장", 44f, Ltk.Ink, TextAlignmentOptions.Center);
-        Ltk.Text(panel, 30f, 90f, 840f, 34f, $"{day.seed / 10000}년 {day.seed / 100 % 100}월 {day.seed % 100}일 · 난이도 보통", 24f, Ltk.Ink, TextAlignmentOptions.Center);
+        Ltk.Text(panel, 30f, 90f, 840f, 34f, $"{day.seed / 10000}년 {day.seed / 100 % 100}월 {day.seed % 100}일 · 난이도 {Difficulty.Name(Difficulty.Level.Normal)}", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 30f, 160f, 840f, 40f, $"내 종족 {Modes.RaceName(day.mine)}   ·   상대 {Modes.RaceName(day.enemy)}", 32f, Ltk.Ink, TextAlignmentOptions.Center);
         Ltk.Text(panel, 60f, 230f, 780f, 80f, Modes.RuleText(day.rule), 28f, Ltk.Purple, TextAlignmentOptions.Center);
         int best = Modes.Best(day.seed);

@@ -664,10 +664,10 @@ public class MenuUI : MonoBehaviour
 
         var right = Ltk.Box(body, 690f, 0f, 678f, 750f, Ltk.Card).transform;
         Section(right, 18f, "적 난이도", Ltk.Red);
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < Difficulty.COUNT; i++)
         {
             var level = (Difficulty.Level)i;
-            Ltk.Button(right, 24f + i * 212f, 80f, 204f, 54f, Difficulty.Name(level),
+            Ltk.Button(right, 24f + i * 127f, 80f, 121f, 54f, Difficulty.Name(level),
                        Difficulty.Current == level ? Ltk.Gold : Ltk.Paper, Ltk.Ink, () => { Difficulty.Current = level; Draw(); }, 22f);
         }
         Section(right, 160f, TouchInput.Active ? "터치 조작" : "단축키", Ltk.Purple);
@@ -792,7 +792,7 @@ public class MenuUI : MonoBehaviour
         GameSettings.EdgeScroll = PlayerPrefs.GetInt("lt.edge", 1) == 1;
         GameSettings.ScreenShake = PlayerPrefs.GetInt("lt.shake", 1) == 1;
         GameSettings.ConfineCursor = PlayerPrefs.GetInt("lt.confine", 1) == 1;
-        Difficulty.Current = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.difficulty", 1), 0, 2);
+        Difficulty.Current = Difficulty.Load("lt.difficulty");
         Apply();
     }
 
@@ -807,7 +807,7 @@ public class MenuUI : MonoBehaviour
         PlayerPrefs.SetInt("lt.edge", GameSettings.EdgeScroll ? 1 : 0);
         PlayerPrefs.SetInt("lt.shake", GameSettings.ScreenShake ? 1 : 0);
         PlayerPrefs.SetInt("lt.confine", GameSettings.ConfineCursor ? 1 : 0);
-        PlayerPrefs.SetInt("lt.difficulty", (int)Difficulty.Current);
+        Difficulty.Save("lt.difficulty", Difficulty.Current);
         PlayerPrefs.Save();
     }
 

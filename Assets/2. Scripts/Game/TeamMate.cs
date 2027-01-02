@@ -132,7 +132,7 @@ public class TeamMate : MonoBehaviour
         if (making != null && (left -= Time.deltaTime) <= 0f) Spawn();
         think -= Time.deltaTime;
         if (think > 0f) return;
-        think = Difficulty.Level.Easy == Level ? 2f : Level == Difficulty.Level.Hard ? 0.5f : 1f;
+        think = Difficulty.Interval(Level);
         Rebuild();
         Economy();
         Command();
@@ -228,18 +228,18 @@ public class TeamMate : MonoBehaviour
 
         Used = used;
         Cap = cap;
-        WantedWorkers = plan.workers + outposts * WORKERS_PER_OUTPOST;
-        int limit = Level == Difficulty.Level.Easy ? 1 : 6;
+        WantedWorkers = Mathf.Min(plan.workers + outposts * WORKERS_PER_OUTPOST, Difficulty.WorkerCap(Level));
+        int limit = Difficulty.OutpostCap(Level);
         if (!building && outposts < limit && workers >= 10 && ConstructionManager.I != null) Expand();
-        if (Level != Difficulty.Level.Easy) Research();
+        if (Level >= Difficulty.Level.Novice) Research();
         if (making != null || Castle == null) return;
 
         var units = SpawnManager.I.UnitsOf(Race);
         UnitData next = null;
-        if (workers < plan.workers + outposts * WORKERS_PER_OUTPOST) next = units.Find(d => d != null && UnitKinds.IsWorker(d.type));
+        if (workers < WantedWorkers) next = units.Find(d => d != null && UnitKinds.IsWorker(d.type));
         if (next == null)
         {
-            if (Level == Difficulty.Level.Easy && army >= Difficulty.EASY_ARMY_POPULATION / 2) return;
+            if (army >= Difficulty.ArmyCap(Level) / 2) return;
             // 전략의 조합에서 비율에 비해 가장 모자란 종류를 뽑는다.
             float least = float.MaxValue;
             foreach (var part in StrategyBook.Parse(Phase.mix))

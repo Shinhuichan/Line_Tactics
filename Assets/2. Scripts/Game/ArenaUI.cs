@@ -81,9 +81,9 @@ public class ArenaUI : MonoBehaviour
         Arena.Speed = Mathf.Clamp(PlayerPrefs.GetFloat("lt.arena.speed", 4f), 1f, 10f);
         for (int t = 0; t < 2; t++)
         {
-            Arena.Levels[t] = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.arena.level" + t, 1), 0, 2);
+            Arena.Levels[t] = Difficulty.Load("lt.arena.level" + t);
             Arena.MateRace[t] = Mathf.Clamp(PlayerPrefs.GetInt("lt.mate.race" + t, -1), -1, 2);
-            Arena.MateLevels[t] = (Difficulty.Level)Mathf.Clamp(PlayerPrefs.GetInt("lt.mate.level" + t, 1), 0, 2);
+            Arena.MateLevels[t] = Difficulty.Load("lt.mate.level" + t);
         }
     }
 
@@ -97,9 +97,9 @@ public class ArenaUI : MonoBehaviour
         PlayerPrefs.SetFloat("lt.arena.speed", Arena.Speed);
         for (int t = 0; t < 2; t++)
         {
-            PlayerPrefs.SetInt("lt.arena.level" + t, (int)Arena.Levels[t]);
+            Difficulty.Save("lt.arena.level" + t, Arena.Levels[t]);
             PlayerPrefs.SetInt("lt.mate.race" + t, Arena.MateRace[t]);
-            PlayerPrefs.SetInt("lt.mate.level" + t, (int)Arena.MateLevels[t]);
+            Difficulty.Save("lt.mate.level" + t, Arena.MateLevels[t]);
         }
         PlayerPrefs.Save();
     }
@@ -175,7 +175,7 @@ public class ArenaUI : MonoBehaviour
     {
         if (net >= 0) NetBots.Level[net] = value;
         else if (seat % 2 == 1) Arena.MateLevels[seat / 2] = value;
-        else if (direct) { Difficulty.Current = value; PlayerPrefs.SetInt("lt.difficulty", (int)value); }
+        else if (direct) { Difficulty.Current = value; Difficulty.Save("lt.difficulty", value); }
         else Arena.Levels[seat / 2] = value;
     }
 
@@ -303,11 +303,11 @@ public class ArenaUI : MonoBehaviour
         if (Challenge.EnemyRace >= 0) Ltk.Text(panel, 14f, y + 34f, 412f, 48f, $"상대 {Challenge.StageName} ({Challenge.Stage + 1}/3)", 24f, Ltk.Ink, TextAlignmentOptions.Center);
         else RaceRow(panel, y + 34f, RaceOf(seat), value => { SetRace(value); DrawLobby(); });
         if (Practice.Active) Ltk.Text(panel, 14f, y + 88f, 412f, 48f, "적은 먼저 공격하지 않습니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
-        else if (Challenge.EasyEnemy) Ltk.Text(panel, 14f, y + 88f, 412f, 48f, "난이도는 쉬움으로 고정입니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
-        else for (int i = 0; i < 3; i++)
+        else if (Challenge.EasyEnemy) Ltk.Text(panel, 14f, y + 88f, 412f, 48f, $"난이도는 {Difficulty.Name(Difficulty.Level.Easy)}로 고정입니다", 22f, Ltk.Purple, TextAlignmentOptions.Center);
+        else for (int i = 0; i < Difficulty.COUNT; i++)
         {
             var level = (Difficulty.Level)i;
-            Ltk.Button(panel, 10f + i * 142f, y + 88f, 136f, 48f, Difficulty.Name(level), LevelOf(seat) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            Ltk.Button(panel, 10f + i * 85f, y + 88f, 80f, 48f, Difficulty.Name(level), LevelOf(seat) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { SetLevel(level); DrawLobby(); }, 22f);
         }
 
@@ -340,10 +340,10 @@ public class ArenaUI : MonoBehaviour
             Ltk.Button(panel, 10f + i * 106f, y + 34f, 100f, 48f, races[i], RaceOf(s) == value ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { seat = s; SetRace(value); Redrawn(); }, 22f);
         }
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < Difficulty.COUNT; i++)
         {
             var level = (Difficulty.Level)i;
-            Ltk.Button(panel, 10f + i * 142f, y + 88f, 136f, 48f, Difficulty.Name(level), LevelOf(s) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            Ltk.Button(panel, 10f + i * 85f, y + 88f, 80f, 48f, Difficulty.Name(level), LevelOf(s) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { seat = s; SetLevel(level); Redrawn(); }, 22f);
         }
     }
@@ -376,10 +376,10 @@ public class ArenaUI : MonoBehaviour
                        () => { seat = s; Redrawn(); }, 20f);
         }
         Ltk.Text(panel, 12f, 72f, 122f, 34f, "난이도", 20f, Ltk.Ink);
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < Difficulty.COUNT; i++)
         {
             var level = (Difficulty.Level)i;
-            Ltk.Button(panel, 140f + i * 135f, 70f, 129f, 38f, Difficulty.Name(level), LevelOf(seat) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
+            Ltk.Button(panel, 140f + i * 81f, 70f, 77f, 38f, Difficulty.Name(level), LevelOf(seat) == level ? Ltk.Gold : Ltk.Card, Ltk.Ink,
                        () => { SetLevel(level); Redrawn(); }, 20f);
         }
         Ltk.Text(panel, 12f, 122f, 76f, 34f, "종족", 20f, Ltk.Ink);

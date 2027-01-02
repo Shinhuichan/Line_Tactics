@@ -108,8 +108,8 @@ public class WorkerCare
         }
         // 부품 전략은 일꾼 수를 직접 정한다.
         int side = team == "Enemy" ? 1 : 0;
-        if (PartBot.On(side)) return hasMain ? Mathf.Min(PartBot.Workers(team), MAX_WORKERS) : 0;
-        return hasMain ? Mathf.Min(target, MAX_WORKERS) : 0;
+        if (PartBot.On(side)) return hasMain ? Mathf.Min(PartBot.Workers(team), Mathf.Min(MAX_WORKERS, Difficulty.WorkerCap(side))) : 0;
+        return hasMain ? Mathf.Min(target, Mathf.Min(MAX_WORKERS, Difficulty.WorkerCap(side))) : 0;
     }
 
     // 필요한 일꾼을 예약한다. true면 일꾼 값을 모으는 중이니 다른 곳에 자원을 쓰지 말라는 뜻.

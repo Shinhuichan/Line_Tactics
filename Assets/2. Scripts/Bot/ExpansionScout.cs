@@ -20,7 +20,7 @@ public static class ExpansionScout
 
     public static bool Refuses(string teamTag, int team, Vector3 at)
     {
-        if (Difficulty.Of(team) == Difficulty.Level.Easy) return false;
+        if (!Difficulty.Smart(team)) return false;
         if (UnitController.activeUnits.Any(u => ArmyPower.Counts(u) && !u.CompareTag(teamTag) &&
                 (u.transform.position - at).sqrMagnitude <= FOE_RADIUS * FOE_RADIUS && FogOfWar.Remembers(team, u))) return true;
         // 상대 병력을 한 번도 못 본 초반에는 정찰을 기다리지 않는다.

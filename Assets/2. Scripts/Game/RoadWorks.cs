@@ -290,7 +290,7 @@ public static class RoadWorks
         bool shrine = Race(team) == UnitRace.Angelic;
         if (now < (shrine ? 300f : 150f)) return;
 
-        int limit = PartBot.On(index) ? PartBot.Road(index) : Difficulty.Of(index) == Difficulty.Level.Easy ? 1 : shrine ? 2 : 3;
+        int limit = PartBot.On(index) ? PartBot.Road(index) : !Difficulty.Smart(index) ? 1 + (int)Difficulty.Of(index) : shrine ? 2 : 3;
         int owned = 0, outposts = 0;
         foreach (var s in Segments) if (s.Occupied && s.work.CompareTag(team)) owned++;
         foreach (var b in BaseController.activeBases) if (b != null && b.isOutpost && b.isConstructed && b.CompareTag(team)) outposts++;

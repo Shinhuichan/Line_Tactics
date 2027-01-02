@@ -364,7 +364,7 @@ public static class StrategyBook
 
     // 그 난이도의 BOT이 고르는 전략표. 보통은 차상위 10종, 쉬움과 어려움은 상위 10종에서 고른다.
     public static Plan[] For(UnitRace race, Difficulty.Level level) =>
-        level != Difficulty.Level.Normal ? Of(race) : race == UnitRace.Demonic ? DemonicSecond : race == UnitRace.Angelic ? AngelicSecond : HumanicSecond;
+        level != Difficulty.Level.Normal && level != Difficulty.Level.Expert ? Of(race) : race == UnitRace.Demonic ? DemonicSecond : race == UnitRace.Angelic ? AngelicSecond : HumanicSecond;
 
     public static Plan[] Of(UnitRace race) => race == UnitRace.Demonic ? Demonic : race == UnitRace.Angelic ? Angelic : Humanic;
 
@@ -373,7 +373,7 @@ public static class StrategyBook
     public static int[] Pool(UnitRace race, Difficulty.Level level)
     {
         bool demonic = race == UnitRace.Demonic, angelic = race == UnitRace.Angelic;
-        if (level == Difficulty.Level.Easy) return angelic ? new[] { 4, 6, 8 } : demonic ? new[] { 2, 6, 8 } : new[] { 2, 4, 6 };
+        if (level <= Difficulty.Level.Novice) return angelic ? new[] { 4, 6, 8 } : demonic ? new[] { 2, 6, 8 } : new[] { 2, 4, 6 };
         if (level == Difficulty.Level.Hard) return angelic ? new[] { 1, 3, 5, 7 } : demonic ? new[] { 0, 4, 7, 9 } : new[] { 3, 5, 7, 9 };
         return new[] { 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 };
     }

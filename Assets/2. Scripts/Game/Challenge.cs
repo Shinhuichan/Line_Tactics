@@ -90,8 +90,12 @@ public class Challenge : MonoBehaviour
         return whole;
     }
 
-    // 이긴 난이도 중 가장 높은 것. 0 = 아직 못 깸, 1 쉬움, 2 보통, 3 어려움
-    public static int Best(int index) => PlayerPrefs.GetInt("lt.challenge2." + index, 0);
+    // 이긴 난이도 중 가장 높은 것. 0 = 아직 못 깸, 1~5 = 그 단계. 예전 기록(쉬움 1, 보통 2, 어려움 3)은 1·3·5단계로 읽는다.
+    public static int Best(int index)
+    {
+        int old = PlayerPrefs.GetInt("lt.challenge2." + index, 0);
+        return PlayerPrefs.GetInt("lt.challenge3." + index, old == 0 ? 0 : old * 2 - 1);
+    }
     public static int Cleared
     {
         get { int n = 0; for (int i = 0; i < All.Length; i++) if (Best(i) > 0) n++; return n; }
@@ -109,7 +113,7 @@ public class Challenge : MonoBehaviour
             Stage = 0;
         }
         if (!won) return;
-        PlayerPrefs.SetInt("lt.challenge2." + Current, Mathf.Max(Best(Current), (int)Difficulty.Of(1) + 1));
+        PlayerPrefs.SetInt("lt.challenge3." + Current, Mathf.Max(Best(Current), (int)Difficulty.Of(1) + 1));
         PlayerPrefs.Save();
     }
 

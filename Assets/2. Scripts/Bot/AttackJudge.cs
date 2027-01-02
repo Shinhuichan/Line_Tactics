@@ -19,7 +19,7 @@ public static class AttackJudge
     private static readonly float[] asked = new float[2];
     private static readonly bool[] peeked = new bool[2], met = new bool[2];
 
-    public static bool Uses(int team) => (Teams & (1 << team)) != 0 && Difficulty.Of(team) != Difficulty.Level.Easy;
+    public static bool Uses(int team) => (Teams & (1 << team)) != 0 && Difficulty.Smart(team);
 
     public static void Reset(int team)
     {

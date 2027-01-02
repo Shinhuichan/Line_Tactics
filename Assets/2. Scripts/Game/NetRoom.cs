@@ -79,7 +79,7 @@ public sealed class NetRoom : IDisposable
     private readonly bool[] left = new bool[SEATS];
     public bool DelayWatchers { get; private set; } = true;
     public bool TeamGame { get; private set; } // 2대2: 두 사람이 각각 아군 BOT과 한 편
-    private const string PROTOCOL = "+n7";      // 주고받는 글의 형식이 바뀌면 올린다
+    private const string PROTOCOL = "+n8";      // 주고받는 글의 형식이 바뀌면 올린다
     public string Token { get; private set; } = ""; // 끊긴 상대가 제자리로 돌아올 때 보이는 표
 
     // ───────── 프로필 아이콘 ─────────

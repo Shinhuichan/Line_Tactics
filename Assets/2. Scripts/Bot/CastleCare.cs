@@ -20,7 +20,7 @@ public static class CastleCare
     {
         int index = team == "Enemy" ? 1 : 0;
         var spawn = SpawnManager.I;
-        if (spawn == null || (Teams & (1 << index)) == 0 || Difficulty.Of(index) == Difficulty.Level.Easy) return;
+        if (spawn == null || (Teams & (1 << index)) == 0 || !Difficulty.Defends(index)) return;
         float now = spawn.MatchSeconds;
         if (next[index] > now + GAP) next[index] = 0f; // 새 판
         bool guarding = BotHelpers.Threatened(team); // 초반 러시는 일찍, 적은 수에도 성채 유닛으로 막는다

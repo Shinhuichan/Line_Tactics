@@ -54,7 +54,7 @@ public static class Modes
     public static bool Running => Race >= 0;
     public static bool Cleared(int race) => PlayerPrefs.GetInt("lt.exp.done." + race, 0) > 0;
 
-    public static Difficulty.Level StepLevel(int step) => step < 2 ? Difficulty.Level.Easy : step < 4 ? Difficulty.Level.Normal : Difficulty.Level.Hard;
+    public static Difficulty.Level StepLevel(int step) => step == 0 ? Difficulty.Level.Easy : step == 1 ? Difficulty.Level.Novice : step < 4 ? Difficulty.Level.Normal : step == 4 ? Difficulty.Level.Expert : Difficulty.Level.Hard;
 
     public static int StepEnemy(int step)
     {
