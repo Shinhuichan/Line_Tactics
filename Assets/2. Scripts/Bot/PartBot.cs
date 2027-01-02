@@ -124,6 +124,14 @@ public static class PartBot
                     : p.kind == "확장" ? $"{worker}:{Math.Max(1, w)},{u0}:2,{u1}:1"
                     : $"{worker}:2,{u0}:2,{worker}:{Math.Max(1, w / 2)},{u1}:2,{worker}:{Math.Max(1, w - w / 2)}";
         }
+        // 확장·수비 초반은 일꾼을 다 뽑기 전에 병력부터 낸다(3단계부터).
+        if (p.stage == 0 && (p.kind == "확장" || p.kind == "수비") && Difficulty.Smart(team))
+        {
+            string worker = StrategyBook.WorkerKey(p.race);
+            int rest = Math.Max(2, p.workers - 3);
+            UnitType u0 = p.units[0], u1 = p.units[p.units.Length > 1 ? 1 : 0];
+            opening = $"{worker}:3,{u0}:3,{worker}:{rest / 2},{u1}:3,{worker}:{rest - rest / 2}";
+        }
         return new StrategyBook.Plan(p.name, finisher, StrategyBook.Counter.Melee, p.workers,
                                      p.expand.Length > 0 || p.stage > 0 ? 8f : 0f, p.kind == "장악" || p.kind == "압박",
                                      opening, phase, phase, phase);
@@ -168,8 +176,8 @@ public static class PartBot
 
     private static int Army(int team) => UnitController.activeUnits.Count(u => u != null && !u.isDead && !u.IsStaticUnit && u.CompareTag(Tag(team)) && !UnitKinds.IsWorker(u.unitType) && !UnitKinds.IsDrone(u.unitType));
 
-    // 확장·수비로 시작한 봇은 병력을 갖추기 전에는 거점을 하나만 두고, 수비병은 하나만 산다.
-    public const int ARMY_BEFORE_SECOND = 6;
+    // 확장·수비로 시작한 봇은 병력을 갖추기 전에는 거점을 짓지 않고(3단계 아래는 둘째부터), 수비병은 하나만 산다.
+    public const int ARMY_BEFORE_OUTPOST = 6;
     public static bool Cautious(int team)
     {
         string kind = OpeningKind(team);
@@ -179,8 +187,8 @@ public static class PartBot
     public static bool MayExpand(int team)
     {
         if (!On(team)) return true;
-        if (Cautious(team) && Army(team) < ARMY_BEFORE_SECOND &&
-            BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.CompareTag(Tag(team)))) return false;
+        if (Cautious(team) && Army(team) < ARMY_BEFORE_OUTPOST &&
+            (Difficulty.Smart(team) || BaseController.activeBases.Exists(b => b != null && b.isOutpost && b.CompareTag(Tag(team))))) return false;
         int owned = BaseController.activeBases.Count(b => b != null && b.isOutpost && b.CompareTag(Tag(team)));
         return owned < Dues(team).Count(t => t <= SpawnManager.I.MatchSeconds);
     }
