@@ -15,6 +15,7 @@ public static class PartBook
         public readonly int[] expand;
         public readonly float pop;
         public readonly float[] rate;
+        public int[] weights; // units 순서의 생산 비중. 없으면 주력 6, 지원 2
 
         public Part(int race, int stage, string name, string kind, UnitType[] units, string[] research, UnitType[] owners,
                     int workers, float pop, int[] expand, int road, int guard, int attack, int squad, float[] rate)
@@ -718,4 +719,13 @@ public static class PartBook
             32, 5f, new[] { 780 }, 2, 3, 900, 1,
             new[] { -3.7f, -5.5f, -2.2f }),
     };
+}
+
+// 모의 순환에서 고른 통째 전략. Lines[종족][순위][초반, 중반, 후반]. 순위 1~4 어려움, 5~8 보통, 9~12 쉬움.
+// 비어 있는 종족은 PartBook의 부품(어려움·보통)과 StrategyBook(쉬움)을 쓴다.
+public static class BotBook
+{
+    // <lines>
+    public static readonly PartBook.Part[][][] Lines = { new PartBook.Part[0][], new PartBook.Part[0][], new PartBook.Part[0][] };
+    // </lines>
 }

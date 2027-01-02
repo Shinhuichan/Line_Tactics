@@ -94,8 +94,8 @@ public class StrategyDirector : MonoBehaviour
         // 번호를 정해 준 판(도전, 모의)은 상위 10종에서, 아니면 난이도의 전략표에서 무작위로 고른다.
         plan = forced >= 0 ? StrategyBook.Of(race)[forced % StrategyBook.Of(race).Length]
                            : StrategyBook.For(race, Level)[pool[Random.Range(0, pool.Length)]];
-        // 보통·어려움은 전략 부품을 이어 붙인다. 번호를 정해 준 판, 도전, 특별 모드는 위의 전략표대로 한다.
-        if (forced < 0 && Level != Difficulty.Level.Easy && !Challenge.Active && !Modes.Active && (PartBot.Teams & (1 << team)) != 0)
+        // 보통·어려움은 전략 부품(통째 전략이 있으면 쉬움까지)을 이어 붙인다. 번호를 정해 준 판, 도전, 특별 모드는 위의 전략표대로 한다.
+        if (forced < 0 && (Level != Difficulty.Level.Easy || PartBot.Has(race)) && !Challenge.Active && !Modes.Active && (PartBot.Teams & (1 << team)) != 0)
             plan = PartBot.Begin(team, race);
         phase = 0;
         watchTimer = lastSwitch = 0f;

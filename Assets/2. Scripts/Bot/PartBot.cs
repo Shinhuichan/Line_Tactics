@@ -13,6 +13,7 @@ public static class PartBot
     public static int Teams = 3; // 모의 시험에서 한쪽만 켜서 비교한다. 1 = 내 편, 2 = 적
     private static readonly Part[][] cur = { new Part[3], new Part[3] };
     private static readonly int[] stage = { -1, -1 };
+    private static readonly Part[][] line = new Part[2][]; // 이번 판에 끝까지 쓰는 통째 전략
 
     private static readonly UnitType[][] ANTI_AIR =
     {
@@ -27,11 +28,14 @@ public static class PartBot
         stage[0] = stage[1] = -1;
         Array.Clear(cur[0], 0, 3);
         Array.Clear(cur[1], 0, 3);
+        line[0] = line[1] = null;
     }
 
     public static string OpeningKind(int team) => On(team) && cur[team][0] != null ? cur[team][0].kind : "";
     public static bool On(int team) => stage[team] >= 0;
-    public static bool Owns(StrategyBook.Plan plan) => PartBook.All.Any(p => p.name == plan.name);
+    public static bool Owns(StrategyBook.Plan plan) => PartBook.All.Any(p => p.name == plan.name) ||
+        BotBook.Lines.Any(race => race.Any(l => l.Any(p => p.name == plan.name)));
+    public static bool Has(UnitRace race) => BotBook.Lines[RaceIndex(race)].Length > 0;
 
     private static int I(string tag) => tag == "Enemy" ? 1 : 0;
     private static string Tag(int team) => team == 1 ? "Enemy" : "Player";
@@ -49,8 +53,26 @@ public static class PartBot
         return false;
     }
 
+    // 난이도의 네 순위에서 하나를 고른다. 목록이 짧으면 있는 것 중 가장 아래 넷에서 고른다.
+    private static Part[] Line(int team, int race)
+    {
+        var lines = BotBook.Lines[race];
+        if (lines.Length == 0) return null;
+        var level = Difficulty.Of(team);
+        int start = level == Difficulty.Level.Hard ? 0 : level == Difficulty.Level.Normal ? SHORTLIST : SHORTLIST * 2;
+        start = Math.Min(start, Math.Max(0, lines.Length - SHORTLIST));
+        return lines[UnityEngine.Random.Range(start, Math.Min(start + SHORTLIST, lines.Length))];
+    }
+
     private static Part Choose(int team, int race, int st)
     {
+        if (st == 0 || line[team] == null) line[team] = Line(team, race);
+        if (line[team] != null)
+        {
+            for (int k = 0; k <= st; k++) cur[team][k] = line[team][k];
+            stage[team] = st;
+            return line[team][st];
+        }
         // 직접 지휘를 오간 판은 앞 단계가 비어 있을 수 있다.
         Part previous = null;
         for (int k = st - 1; k >= 0 && previous == null; k--) previous = cur[team][k];
@@ -84,7 +106,7 @@ public static class PartBot
 
     private static StrategyBook.Plan Make(int team, Part p)
     {
-        string mix = string.Join(",", p.units.Select(u => u + ":" + (SUPPORT.Contains(u) ? 2 : 6)));
+        string mix = string.Join(",", p.units.Select((u, i) => u + ":" + (p.weights != null ? p.weights[i] : SUPPORT.Contains(u) ? 2 : 6)));
         string finisher = p.kind == "압박" || p.kind == "결전" ? "속결" : p.kind == "견제" ? "사냥" :
                           p.kind == "수비" || p.kind == "반격" ? "한 방" : p.kind == "장악" ? "조이기" :
                           p.kind == "공성" ? "말려 죽이기" : "균형";
