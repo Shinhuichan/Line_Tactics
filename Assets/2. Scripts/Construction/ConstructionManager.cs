@@ -647,14 +647,15 @@ public class ConstructionManager : SingletonBehaviour<ConstructionManager>
         {
             if (spot.isOccupied || !spot.Allows(teamTag)) continue;
             float d = Vector3.Distance(origin, spot.transform.position);
-            if (d < near && SafeSpot(teamTag, spot.transform.position)) { near = d; best = spot; }
+            // 가까운 자리를 비워 둔 채 그 너머에 짓지 않는다. 앞자리가 위험하면 다른 갈래의 앞자리를 보거나 기다린다.
+            if (d < near && HasStepTo(teamTag, origin, spot.transform.position) && SafeSpot(teamTag, spot.transform.position)) { near = d; best = spot; }
         }
         return best;
     }
 
     public static bool IsCenter(Vector3 at) => Mathf.Abs(at.y) < CENTER_ROW;
 
-    // 그 갈래에서 중앙보다 가까운 자리를 모두 내가 지었는가
+    // 그 갈래에서 그 자리보다 가까운 자리를 모두 내가 지었는가
     private bool HasStepTo(string teamTag, Vector3 origin, Vector3 center)
     {
         int lane = LaneMap.LaneOf(center.x);
